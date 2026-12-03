@@ -1,0 +1,63 @@
+table dim_calendario
+	lineageTag: e4d3e111-3965-44f7-8684-06536deae0d2
+	dataCategory: Time
+
+	column report_refresh_date
+		dataType: dateTime
+		isKey
+		formatString: yyyy-MM-dd
+		lineageTag: bf7f647e-d5a3-4770-b2b1-790b0d25707c
+		summarizeBy: none
+		sourceColumn: report_refresh_date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column mes_num
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: ce8d8922-099c-437a-8fa8-a65739a77a27
+		summarizeBy: none
+		sourceColumn: mes_num
+
+		annotation SummarizationSetBy = Automatic
+
+	column anio_mes
+		dataType: string
+		lineageTag: a8d9e9dd-03d1-480d-8940-db92abe9bb47
+		summarizeBy: none
+		sourceColumn: anio_mes
+		sortByColumn: mes_num
+
+		annotation SummarizationSetBy = Automatic
+
+	column mes_corto
+		dataType: string
+		lineageTag: 6b7842c6-25e2-4c42-ad19-33fb77d86c56
+		summarizeBy: none
+		sourceColumn: mes_corto
+		sortByColumn: mes_num
+
+		annotation SummarizationSetBy = Automatic
+
+	column trimestre
+		dataType: string
+		lineageTag: 64be9519-7350-41e0-90eb-20ca0e5929f3
+		summarizeBy: none
+		sourceColumn: trimestre
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_calendario = m
+		mode: import
+		source =
+				let
+				  Origen = Csv.Document(File.Contents(RutaDatos & "\dim_calendario.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				  #"Encabezados promovidos" = Table.PromoteHeaders(Origen, [PromoteAllScalars = true]),
+				  #"Tipos" = Table.TransformColumnTypes(#"Encabezados promovidos", {{"report_refresh_date", type date}, {"mes_num", Int64.Type}, {"anio_mes", type text}, {"mes_corto", type text}, {"trimestre", type text}}, "en-US")
+				in
+				  #"Tipos"
+
+	annotation PBI_ResultType = Table

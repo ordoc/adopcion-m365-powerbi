@@ -1,0 +1,111 @@
+table fact_onedrive
+	lineageTag: a18b4563-713b-47e4-8aa4-6d96cb92d9d7
+
+	column report_refresh_date
+		dataType: dateTime
+		isHidden
+		formatString: yyyy-MM-dd
+		lineageTag: 1200601f-0f2c-45ad-b5d5-9106dd370c98
+		summarizeBy: none
+		sourceColumn: report_refresh_date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column user_key
+		dataType: string
+		isHidden
+		lineageTag: e3ab9f9e-ae09-4165-8da6-5400b48433a2
+		summarizeBy: none
+		sourceColumn: user_key
+
+		annotation SummarizationSetBy = Automatic
+
+	column is_deleted
+		dataType: int64
+		formatString: 0
+		lineageTag: 382f9d2f-2492-4dd1-840c-86ad1eb62e63
+		summarizeBy: none
+		sourceColumn: is_deleted
+
+		annotation SummarizationSetBy = Automatic
+
+	column last_activity_date
+		dataType: dateTime
+		formatString: yyyy-MM-dd
+		lineageTag: 801b6c27-8801-41f9-ac8c-d08321b89b72
+		summarizeBy: none
+		sourceColumn: last_activity_date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column file_count
+		dataType: int64
+		formatString: #,0
+		lineageTag: 0f20239f-7e43-4b89-9595-7d0b3a9a9823
+		summarizeBy: sum
+		sourceColumn: file_count
+
+		annotation SummarizationSetBy = Automatic
+
+	column active_file_count
+		dataType: int64
+		formatString: #,0
+		lineageTag: e9b248bb-071c-4499-94b4-37aed5b62962
+		summarizeBy: sum
+		sourceColumn: active_file_count
+
+		annotation SummarizationSetBy = Automatic
+
+	column storage_used_bytes
+		dataType: int64
+		isHidden
+		formatString: #,0
+		lineageTag: 65e4697d-9de2-4d4d-890e-322bd55d80f8
+		summarizeBy: sum
+		sourceColumn: storage_used_bytes
+
+		annotation SummarizationSetBy = Automatic
+
+	column storage_allocated_bytes
+		dataType: int64
+		isHidden
+		formatString: #,0
+		lineageTag: 086be0a2-5c05-4add-a9a0-41ef05f294b4
+		summarizeBy: sum
+		sourceColumn: storage_allocated_bytes
+
+		annotation SummarizationSetBy = Automatic
+
+	column storage_used_gb
+		dataType: double
+		formatString: #,0.0
+		lineageTag: c94d8be9-eb85-470d-8cd3-0e1960e65427
+		summarizeBy: sum
+		sourceColumn: storage_used_gb
+
+		annotation SummarizationSetBy = Automatic
+
+	column activo_30d
+		dataType: int64
+		formatString: 0
+		lineageTag: 37dfd0ee-9141-47a2-8df6-591a9cb4ec2c
+		summarizeBy: sum
+		sourceColumn: activo_30d
+
+		annotation SummarizationSetBy = Automatic
+
+	partition fact_onedrive = m
+		mode: import
+		source =
+				let
+				  Origen = Csv.Document(File.Contents(RutaDatos & "\fact_onedrive.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				  #"Encabezados promovidos" = Table.PromoteHeaders(Origen, [PromoteAllScalars = true]),
+				  #"Tipos" = Table.TransformColumnTypes(#"Encabezados promovidos", {{"report_refresh_date", type date}, {"user_key", type text}, {"is_deleted", Int64.Type}, {"last_activity_date", type date}, {"file_count", Int64.Type}, {"active_file_count", Int64.Type}, {"storage_used_bytes", Int64.Type}, {"storage_allocated_bytes", Int64.Type}, {"storage_used_gb", type number}, {"activo_30d", Int64.Type}}, "en-US")
+				in
+				  #"Tipos"
+
+	annotation PBI_ResultType = Table

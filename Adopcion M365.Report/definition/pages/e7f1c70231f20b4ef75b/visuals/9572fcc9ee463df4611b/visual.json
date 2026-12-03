@@ -1,0 +1,181 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "9572fcc9ee463df4611b",
+  "position": {
+    "x": 16,
+    "y": 470,
+    "z": 21,
+    "height": 240,
+    "width": 618,
+    "tabOrder": 21
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "De Excel y CSV manuales a proceso automático con Graph API",
+                    "textStyle": {
+                      "fontSize": "11pt",
+                      "color": "#2DD4BF",
+                      "fontWeight": "bold"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "• Origen real: migración progresiva en 3 meses (+1.600 usuarios, 15 dominios) con coexistencia y reglas de correo entre servidores legados y el tenant.",
+                    "textStyle": {
+                      "fontSize": "9pt",
+                      "color": "#F1F5F9"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "• Licenciamiento justo a tiempo: cada licencia se asigna y factura el día de migración (Ene: 605 · Feb: 1.200 · Mar: 1.650), evitando gasto en coexistencia.",
+                    "textStyle": {
+                      "fontSize": "9pt",
+                      "color": "#F1F5F9"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "• Organización por áreas: canales de Teams respaldados en SharePoint para archivos de área y sitios de proyectos, con 4 planes de licencia.",
+                    "textStyle": {
+                      "fontSize": "9pt",
+                      "color": "#F1F5F9"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "• Evolución técnica: de control en Excel y CSV manuales a extracción automática vía Microsoft Graph API (Reports.Read.All) y cortes mensuales propios.",
+                    "textStyle": {
+                      "fontSize": "9pt",
+                      "color": "#F1F5F9"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "• Modelo en estrella (dim_area conformada): foto al último corte sin duplicar usuarios entre meses y denominador justo (excluye Solo correo en Teams/OD).",
+                    "textStyle": {
+                      "fontSize": "9pt",
+                      "color": "#F1F5F9"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#24344F'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "10D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#131F35'"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ],
+      "dropShadow": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#030712'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "65D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

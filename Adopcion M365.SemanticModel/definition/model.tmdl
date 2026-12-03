@@ -1,0 +1,27 @@
+model Model
+	culture: es-CO
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+	valueFilterBehavior: independent
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 0
+
+annotation PBI_QueryOrder = ["RutaDatos", "dim_empresa", "dim_area", "dim_calendario", "dim_usuario", "fact_onedrive", "fact_teams", "fact_sharepoint", "fact_licencias_finops", "resumen_gobierno_mes", "_Medidas"]
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table dim_empresa
+ref table dim_area
+ref table dim_calendario
+ref table dim_usuario
+ref table fact_onedrive
+ref table fact_teams
+ref table fact_sharepoint
+ref table fact_licencias_finops
+ref table resumen_gobierno_mes
+ref table _Medidas
+
+ref cultureInfo es-CO

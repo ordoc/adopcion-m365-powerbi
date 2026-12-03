@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "Adopcion M365"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "fde9549e-7290-47bf-9fc7-94dce5634013"
+  }
+}

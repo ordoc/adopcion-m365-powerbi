@@ -1,0 +1,1651 @@
+user_key,owner_principal_name,empresa_id,area,licencia_sku,costo_mensual_usd,tiene_suite_colab,ola_migracion
+USR-0001,usuario0001@holding.vertice.example,EMP-01,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0002,usuario0002@holding.vertice.example,EMP-01,Producción,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0003,usuario0003@holding.vertice.example,EMP-01,Producción,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0004,usuario0004@holding.vertice.example,EMP-01,Logística,Solo correo web (Exchange P1),4.0,0,Etapa 1
+USR-0005,usuario0005@holding.vertice.example,EMP-01,Finanzas,Premium + Power BI (M365 E5),57.0,1,Etapa 1
+USR-0006,usuario0006@holding.vertice.example,EMP-01,Logística,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0007,usuario0007@holding.vertice.example,EMP-01,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0008,usuario0008@holding.vertice.example,EMP-01,Finanzas,Premium + Power BI (M365 E5),57.0,1,Etapa 1
+USR-0009,usuario0009@holding.vertice.example,EMP-01,Producción,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0010,usuario0010@holding.vertice.example,EMP-01,Calidad,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0011,usuario0011@holding.vertice.example,EMP-01,Producción,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0012,usuario0012@holding.vertice.example,EMP-01,Logística,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0013,usuario0013@holding.vertice.example,EMP-01,Logística,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0014,usuario0014@holding.vertice.example,EMP-01,Calidad,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0015,usuario0015@holding.vertice.example,EMP-01,Logística,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0016,usuario0016@holding.vertice.example,EMP-01,TI & Datos,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0017,usuario0017@holding.vertice.example,EMP-01,Comercial,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0018,usuario0018@holding.vertice.example,EMP-01,TI & Datos,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0019,usuario0019@holding.vertice.example,EMP-01,Operaciones,Premium + Power BI (M365 E5),57.0,1,Etapa 1
+USR-0020,usuario0020@holding.vertice.example,EMP-01,Logística,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0021,usuario0021@holding.vertice.example,EMP-01,Operaciones,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0022,usuario0022@holding.vertice.example,EMP-01,Operaciones,Solo correo web (Exchange P1),4.0,0,Etapa 1
+USR-0023,usuario0023@holding.vertice.example,EMP-01,Operaciones,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0024,usuario0024@holding.vertice.example,EMP-01,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0025,usuario0025@holding.vertice.example,EMP-01,Calidad,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0026,usuario0026@holding.vertice.example,EMP-01,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0027,usuario0027@holding.vertice.example,EMP-01,Calidad,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0028,usuario0028@holding.vertice.example,EMP-01,TI & Datos,Premium + Power BI (M365 E5),57.0,1,Etapa 1
+USR-0029,usuario0029@holding.vertice.example,EMP-01,TI & Datos,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0030,usuario0030@holding.vertice.example,EMP-01,Calidad,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0031,usuario0031@holding.vertice.example,EMP-01,Producción,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0032,usuario0032@holding.vertice.example,EMP-01,Comercial,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0033,usuario0033@holding.vertice.example,EMP-01,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0034,usuario0034@holding.vertice.example,EMP-01,Logística,Premium + Power BI (M365 E5),57.0,1,Etapa 1
+USR-0035,usuario0035@holding.vertice.example,EMP-01,Producción,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0036,usuario0036@holding.vertice.example,EMP-01,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0037,usuario0037@holding.vertice.example,EMP-01,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0038,usuario0038@holding.vertice.example,EMP-01,Operaciones,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0039,usuario0039@holding.vertice.example,EMP-01,Producción,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0040,usuario0040@holding.vertice.example,EMP-01,Calidad,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0041,usuario0041@holding.vertice.example,EMP-01,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0042,usuario0042@holding.vertice.example,EMP-01,TI & Datos,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0043,usuario0043@holding.vertice.example,EMP-01,Logística,Premium + Power BI (M365 E5),57.0,1,Etapa 1
+USR-0044,usuario0044@holding.vertice.example,EMP-01,Comercial,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0045,usuario0045@holding.vertice.example,EMP-01,Operaciones,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0046,usuario0046@holding.vertice.example,EMP-01,Operaciones,Premium + Power BI (M365 E5),57.0,1,Etapa 1
+USR-0047,usuario0047@holding.vertice.example,EMP-01,Logística,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0048,usuario0048@holding.vertice.example,EMP-01,Finanzas,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0049,usuario0049@holding.vertice.example,EMP-01,Operaciones,Solo correo web (Exchange P1),4.0,0,Etapa 1
+USR-0050,usuario0050@holding.vertice.example,EMP-01,Producción,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0051,usuario0051@holding.vertice.example,EMP-01,Logística,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0052,usuario0052@holding.vertice.example,EMP-01,Finanzas,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0053,usuario0053@holding.vertice.example,EMP-01,Operaciones,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0054,usuario0054@holding.vertice.example,EMP-01,Finanzas,Premium + Power BI (M365 E5),57.0,1,Etapa 1
+USR-0055,usuario0055@holding.vertice.example,EMP-01,Comercial,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0056,usuario0056@holding.vertice.example,EMP-01,Talento Humano,Premium + Power BI (M365 E5),57.0,1,Etapa 1
+USR-0057,usuario0057@holding.vertice.example,EMP-01,Calidad,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0058,usuario0058@holding.vertice.example,EMP-01,TI & Datos,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0059,usuario0059@holding.vertice.example,EMP-01,TI & Datos,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0060,usuario0060@holding.vertice.example,EMP-01,Producción,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0061,usuario0061@holding.vertice.example,EMP-01,Logística,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0062,usuario0062@holding.vertice.example,EMP-01,Calidad,Solo correo web (Exchange P1),4.0,0,Etapa 1
+USR-0063,usuario0063@holding.vertice.example,EMP-01,Comercial,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0064,usuario0064@holding.vertice.example,EMP-01,Talento Humano,Premium + Power BI (M365 E5),57.0,1,Etapa 1
+USR-0065,usuario0065@holding.vertice.example,EMP-01,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0066,usuario0066@holding.vertice.example,EMP-01,Calidad,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0067,usuario0067@holding.vertice.example,EMP-01,Comercial,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0068,usuario0068@holding.vertice.example,EMP-01,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0069,usuario0069@holding.vertice.example,EMP-01,Logística,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0070,usuario0070@holding.vertice.example,EMP-01,Calidad,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0071,usuario0071@holding.vertice.example,EMP-01,Logística,Premium + Power BI (M365 E5),57.0,1,Etapa 1
+USR-0072,usuario0072@holding.vertice.example,EMP-01,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0073,usuario0073@holding.vertice.example,EMP-01,Finanzas,Solo correo web (Exchange P1),4.0,0,Etapa 1
+USR-0074,usuario0074@holding.vertice.example,EMP-01,Comercial,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0075,usuario0075@holding.vertice.example,EMP-01,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0076,usuario0076@holding.vertice.example,EMP-01,Logística,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0077,usuario0077@holding.vertice.example,EMP-01,Comercial,Premium + Power BI (M365 E5),57.0,1,Etapa 1
+USR-0078,usuario0078@holding.vertice.example,EMP-01,Producción,Premium + Power BI (M365 E5),57.0,1,Etapa 1
+USR-0079,usuario0079@holding.vertice.example,EMP-01,TI & Datos,Premium + Power BI (M365 E5),57.0,1,Etapa 1
+USR-0080,usuario0080@holding.vertice.example,EMP-01,Calidad,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0081,usuario0081@holding.vertice.example,EMP-01,Logística,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0082,usuario0082@holding.vertice.example,EMP-01,Talento Humano,Premium + Power BI (M365 E5),57.0,1,Etapa 1
+USR-0083,usuario0083@holding.vertice.example,EMP-01,Finanzas,Premium + Power BI (M365 E5),57.0,1,Etapa 1
+USR-0084,usuario0084@holding.vertice.example,EMP-01,Operaciones,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0085,usuario0085@holding.vertice.example,EMP-01,Comercial,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0086,usuario0086@holding.vertice.example,EMP-01,Operaciones,Premium + Power BI (M365 E5),57.0,1,Etapa 1
+USR-0087,usuario0087@holding.vertice.example,EMP-01,TI & Datos,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0088,usuario0088@holding.vertice.example,EMP-01,Logística,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0089,usuario0089@holding.vertice.example,EMP-01,TI & Datos,Premium + Power BI (M365 E5),57.0,1,Etapa 1
+USR-0090,usuario0090@holding.vertice.example,EMP-01,TI & Datos,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0091,usuario0091@holding.vertice.example,EMP-01,Logística,Premium + Power BI (M365 E5),57.0,1,Etapa 1
+USR-0092,usuario0092@holding.vertice.example,EMP-01,Producción,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0093,usuario0093@holding.vertice.example,EMP-01,Comercial,Premium + Power BI (M365 E5),57.0,1,Etapa 1
+USR-0094,usuario0094@holding.vertice.example,EMP-01,Calidad,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0095,usuario0095@holding.vertice.example,EMP-01,TI & Datos,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0096,usuario0096@holding.vertice.example,EMP-01,Calidad,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0097,usuario0097@holding.vertice.example,EMP-01,Producción,Premium + Power BI (M365 E5),57.0,1,Etapa 1
+USR-0098,usuario0098@holding.vertice.example,EMP-01,Comercial,Premium + Power BI (M365 E5),57.0,1,Etapa 1
+USR-0099,usuario0099@holding.vertice.example,EMP-01,Calidad,Solo correo web (Exchange P1),4.0,0,Etapa 1
+USR-0100,usuario0100@holding.vertice.example,EMP-01,Calidad,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0101,usuario0101@holding.vertice.example,EMP-01,Finanzas,Premium + Power BI (M365 E5),57.0,1,Etapa 1
+USR-0102,usuario0102@holding.vertice.example,EMP-01,Operaciones,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0103,usuario0103@holding.vertice.example,EMP-01,Calidad,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0104,usuario0104@holding.vertice.example,EMP-01,Comercial,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0105,usuario0105@holding.vertice.example,EMP-01,TI & Datos,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0106,usuario0106@holding.vertice.example,EMP-01,Producción,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0107,usuario0107@holding.vertice.example,EMP-01,Calidad,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0108,usuario0108@holding.vertice.example,EMP-01,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0109,usuario0109@holding.vertice.example,EMP-01,Producción,Premium + Power BI (M365 E5),57.0,1,Etapa 1
+USR-0110,usuario0110@holding.vertice.example,EMP-01,Producción,Premium + Power BI (M365 E5),57.0,1,Etapa 1
+USR-0111,usuario0111@holding.vertice.example,EMP-01,Calidad,Premium + Power BI (M365 E5),57.0,1,Etapa 1
+USR-0112,usuario0112@holding.vertice.example,EMP-01,Operaciones,Premium + Power BI (M365 E5),57.0,1,Etapa 1
+USR-0113,usuario0113@holding.vertice.example,EMP-01,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0114,usuario0114@holding.vertice.example,EMP-01,Comercial,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0115,usuario0115@holding.vertice.example,EMP-01,Calidad,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0116,usuario0116@holding.vertice.example,EMP-01,Operaciones,Premium + Power BI (M365 E5),57.0,1,Etapa 1
+USR-0117,usuario0117@holding.vertice.example,EMP-01,Operaciones,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0118,usuario0118@holding.vertice.example,EMP-01,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0119,usuario0119@holding.vertice.example,EMP-01,TI & Datos,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0120,usuario0120@holding.vertice.example,EMP-01,TI & Datos,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0121,usuario0121@finanzas.vertice.example,EMP-02,Logística,Premium + Power BI (M365 E5),57.0,1,Etapa 1
+USR-0122,usuario0122@finanzas.vertice.example,EMP-02,Operaciones,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0123,usuario0123@finanzas.vertice.example,EMP-02,Operaciones,Premium + Power BI (M365 E5),57.0,1,Etapa 1
+USR-0124,usuario0124@finanzas.vertice.example,EMP-02,Operaciones,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0125,usuario0125@finanzas.vertice.example,EMP-02,Logística,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0126,usuario0126@finanzas.vertice.example,EMP-02,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0127,usuario0127@finanzas.vertice.example,EMP-02,Talento Humano,Premium + Power BI (M365 E5),57.0,1,Etapa 1
+USR-0128,usuario0128@finanzas.vertice.example,EMP-02,Producción,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0129,usuario0129@finanzas.vertice.example,EMP-02,Finanzas,Premium + Power BI (M365 E5),57.0,1,Etapa 1
+USR-0130,usuario0130@finanzas.vertice.example,EMP-02,Comercial,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0131,usuario0131@finanzas.vertice.example,EMP-02,TI & Datos,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0132,usuario0132@finanzas.vertice.example,EMP-02,TI & Datos,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0133,usuario0133@finanzas.vertice.example,EMP-02,Operaciones,Premium + Power BI (M365 E5),57.0,1,Etapa 1
+USR-0134,usuario0134@finanzas.vertice.example,EMP-02,Logística,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0135,usuario0135@finanzas.vertice.example,EMP-02,Producción,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0136,usuario0136@finanzas.vertice.example,EMP-02,Calidad,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0137,usuario0137@finanzas.vertice.example,EMP-02,Operaciones,Premium + Power BI (M365 E5),57.0,1,Etapa 1
+USR-0138,usuario0138@finanzas.vertice.example,EMP-02,Finanzas,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0139,usuario0139@finanzas.vertice.example,EMP-02,Operaciones,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0140,usuario0140@finanzas.vertice.example,EMP-02,Comercial,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0141,usuario0141@finanzas.vertice.example,EMP-02,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0142,usuario0142@finanzas.vertice.example,EMP-02,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0143,usuario0143@finanzas.vertice.example,EMP-02,Calidad,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0144,usuario0144@finanzas.vertice.example,EMP-02,Comercial,Premium + Power BI (M365 E5),57.0,1,Etapa 1
+USR-0145,usuario0145@finanzas.vertice.example,EMP-02,Comercial,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0146,usuario0146@finanzas.vertice.example,EMP-02,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0147,usuario0147@finanzas.vertice.example,EMP-02,TI & Datos,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0148,usuario0148@finanzas.vertice.example,EMP-02,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0149,usuario0149@finanzas.vertice.example,EMP-02,Calidad,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0150,usuario0150@finanzas.vertice.example,EMP-02,Logística,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0151,usuario0151@finanzas.vertice.example,EMP-02,Logística,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0152,usuario0152@finanzas.vertice.example,EMP-02,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0153,usuario0153@finanzas.vertice.example,EMP-02,Talento Humano,Solo correo web (Exchange P1),4.0,0,Etapa 1
+USR-0154,usuario0154@finanzas.vertice.example,EMP-02,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0155,usuario0155@finanzas.vertice.example,EMP-02,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0156,usuario0156@finanzas.vertice.example,EMP-02,Talento Humano,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0157,usuario0157@finanzas.vertice.example,EMP-02,Comercial,Premium + Power BI (M365 E5),57.0,1,Etapa 1
+USR-0158,usuario0158@finanzas.vertice.example,EMP-02,Calidad,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0159,usuario0159@finanzas.vertice.example,EMP-02,TI & Datos,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0160,usuario0160@finanzas.vertice.example,EMP-02,Comercial,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0161,usuario0161@finanzas.vertice.example,EMP-02,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0162,usuario0162@finanzas.vertice.example,EMP-02,TI & Datos,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0163,usuario0163@finanzas.vertice.example,EMP-02,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0164,usuario0164@finanzas.vertice.example,EMP-02,Logística,Premium + Power BI (M365 E5),57.0,1,Etapa 1
+USR-0165,usuario0165@finanzas.vertice.example,EMP-02,Operaciones,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0166,usuario0166@finanzas.vertice.example,EMP-02,Operaciones,Premium + Power BI (M365 E5),57.0,1,Etapa 1
+USR-0167,usuario0167@finanzas.vertice.example,EMP-02,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0168,usuario0168@finanzas.vertice.example,EMP-02,Calidad,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0169,usuario0169@finanzas.vertice.example,EMP-02,Operaciones,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0170,usuario0170@finanzas.vertice.example,EMP-02,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0171,usuario0171@finanzas.vertice.example,EMP-02,Comercial,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0172,usuario0172@finanzas.vertice.example,EMP-02,TI & Datos,Solo correo web (Exchange P1),4.0,0,Etapa 1
+USR-0173,usuario0173@finanzas.vertice.example,EMP-02,Operaciones,Solo correo web (Exchange P1),4.0,0,Etapa 1
+USR-0174,usuario0174@finanzas.vertice.example,EMP-02,Comercial,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0175,usuario0175@finanzas.vertice.example,EMP-02,Finanzas,Premium + Power BI (M365 E5),57.0,1,Etapa 1
+USR-0176,usuario0176@finanzas.vertice.example,EMP-02,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0177,usuario0177@finanzas.vertice.example,EMP-02,TI & Datos,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0178,usuario0178@finanzas.vertice.example,EMP-02,TI & Datos,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0179,usuario0179@finanzas.vertice.example,EMP-02,Operaciones,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0180,usuario0180@finanzas.vertice.example,EMP-02,Finanzas,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0181,usuario0181@finanzas.vertice.example,EMP-02,TI & Datos,Premium + Power BI (M365 E5),57.0,1,Etapa 1
+USR-0182,usuario0182@finanzas.vertice.example,EMP-02,Logística,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0183,usuario0183@finanzas.vertice.example,EMP-02,Producción,Premium + Power BI (M365 E5),57.0,1,Etapa 1
+USR-0184,usuario0184@finanzas.vertice.example,EMP-02,TI & Datos,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0185,usuario0185@finanzas.vertice.example,EMP-02,TI & Datos,Premium + Power BI (M365 E5),57.0,1,Etapa 1
+USR-0186,usuario0186@finanzas.vertice.example,EMP-02,Finanzas,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0187,usuario0187@finanzas.vertice.example,EMP-02,Producción,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0188,usuario0188@finanzas.vertice.example,EMP-02,Operaciones,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0189,usuario0189@finanzas.vertice.example,EMP-02,Operaciones,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0190,usuario0190@finanzas.vertice.example,EMP-02,Logística,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0191,usuario0191@finanzas.vertice.example,EMP-02,Calidad,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0192,usuario0192@finanzas.vertice.example,EMP-02,Calidad,Premium + Power BI (M365 E5),57.0,1,Etapa 1
+USR-0193,usuario0193@finanzas.vertice.example,EMP-02,Comercial,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0194,usuario0194@finanzas.vertice.example,EMP-02,Calidad,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0195,usuario0195@finanzas.vertice.example,EMP-02,Operaciones,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0196,usuario0196@finanzas.vertice.example,EMP-02,Talento Humano,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0197,usuario0197@finanzas.vertice.example,EMP-02,Calidad,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0198,usuario0198@finanzas.vertice.example,EMP-02,TI & Datos,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0199,usuario0199@finanzas.vertice.example,EMP-02,Comercial,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0200,usuario0200@finanzas.vertice.example,EMP-02,Producción,Premium + Power BI (M365 E5),57.0,1,Etapa 1
+USR-0201,usuario0201@finanzas.vertice.example,EMP-02,TI & Datos,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0202,usuario0202@finanzas.vertice.example,EMP-02,Comercial,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0203,usuario0203@finanzas.vertice.example,EMP-02,Comercial,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0204,usuario0204@finanzas.vertice.example,EMP-02,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0205,usuario0205@finanzas.vertice.example,EMP-02,Calidad,Premium + Power BI (M365 E5),57.0,1,Etapa 1
+USR-0206,usuario0206@finanzas.vertice.example,EMP-02,Operaciones,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0207,usuario0207@finanzas.vertice.example,EMP-02,TI & Datos,Solo correo web (Exchange P1),4.0,0,Etapa 1
+USR-0208,usuario0208@finanzas.vertice.example,EMP-02,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0209,usuario0209@finanzas.vertice.example,EMP-02,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0210,usuario0210@finanzas.vertice.example,EMP-02,Operaciones,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0211,usuario0211@finanzas.vertice.example,EMP-02,Logística,Solo correo web (Exchange P1),4.0,0,Etapa 1
+USR-0212,usuario0212@finanzas.vertice.example,EMP-02,Producción,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0213,usuario0213@finanzas.vertice.example,EMP-02,TI & Datos,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0214,usuario0214@finanzas.vertice.example,EMP-02,Operaciones,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0215,usuario0215@finanzas.vertice.example,EMP-02,Producción,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0216,usuario0216@finanzas.vertice.example,EMP-02,Operaciones,Premium + Power BI (M365 E5),57.0,1,Etapa 1
+USR-0217,usuario0217@finanzas.vertice.example,EMP-02,Operaciones,Premium + Power BI (M365 E5),57.0,1,Etapa 1
+USR-0218,usuario0218@finanzas.vertice.example,EMP-02,Logística,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0219,usuario0219@finanzas.vertice.example,EMP-02,TI & Datos,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0220,usuario0220@finanzas.vertice.example,EMP-02,Calidad,Premium + Power BI (M365 E5),57.0,1,Etapa 1
+USR-0221,usuario0221@finanzas.vertice.example,EMP-02,Logística,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0222,usuario0222@finanzas.vertice.example,EMP-02,Comercial,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0223,usuario0223@finanzas.vertice.example,EMP-02,Comercial,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0224,usuario0224@finanzas.vertice.example,EMP-02,TI & Datos,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0225,usuario0225@finanzas.vertice.example,EMP-02,Logística,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0226,usuario0226@finanzas.vertice.example,EMP-02,Calidad,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0227,usuario0227@finanzas.vertice.example,EMP-02,Operaciones,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0228,usuario0228@finanzas.vertice.example,EMP-02,Producción,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0229,usuario0229@finanzas.vertice.example,EMP-02,Producción,Solo correo web (Exchange P1),4.0,0,Etapa 1
+USR-0230,usuario0230@finanzas.vertice.example,EMP-02,Finanzas,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0231,usuario0231@ti.vertice.example,EMP-03,Operaciones,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0232,usuario0232@ti.vertice.example,EMP-03,Calidad,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0233,usuario0233@ti.vertice.example,EMP-03,Calidad,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0234,usuario0234@ti.vertice.example,EMP-03,Operaciones,Solo correo web (Exchange P1),4.0,0,Etapa 1
+USR-0235,usuario0235@ti.vertice.example,EMP-03,Calidad,Premium + Power BI (M365 E5),57.0,1,Etapa 1
+USR-0236,usuario0236@ti.vertice.example,EMP-03,Comercial,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0237,usuario0237@ti.vertice.example,EMP-03,Logística,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0238,usuario0238@ti.vertice.example,EMP-03,Talento Humano,Premium + Power BI (M365 E5),57.0,1,Etapa 1
+USR-0239,usuario0239@ti.vertice.example,EMP-03,Operaciones,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0240,usuario0240@ti.vertice.example,EMP-03,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0241,usuario0241@ti.vertice.example,EMP-03,Operaciones,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0242,usuario0242@ti.vertice.example,EMP-03,Calidad,Solo correo web (Exchange P1),4.0,0,Etapa 1
+USR-0243,usuario0243@ti.vertice.example,EMP-03,Talento Humano,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0244,usuario0244@ti.vertice.example,EMP-03,Operaciones,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0245,usuario0245@ti.vertice.example,EMP-03,Operaciones,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0246,usuario0246@ti.vertice.example,EMP-03,Finanzas,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0247,usuario0247@ti.vertice.example,EMP-03,Calidad,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0248,usuario0248@ti.vertice.example,EMP-03,Producción,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0249,usuario0249@ti.vertice.example,EMP-03,Talento Humano,Premium + Power BI (M365 E5),57.0,1,Etapa 1
+USR-0250,usuario0250@ti.vertice.example,EMP-03,Comercial,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0251,usuario0251@ti.vertice.example,EMP-03,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0252,usuario0252@ti.vertice.example,EMP-03,Comercial,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0253,usuario0253@ti.vertice.example,EMP-03,TI & Datos,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0254,usuario0254@ti.vertice.example,EMP-03,Calidad,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0255,usuario0255@ti.vertice.example,EMP-03,Finanzas,Premium + Power BI (M365 E5),57.0,1,Etapa 1
+USR-0256,usuario0256@ti.vertice.example,EMP-03,Calidad,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0257,usuario0257@ti.vertice.example,EMP-03,Comercial,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0258,usuario0258@ti.vertice.example,EMP-03,Logística,Premium + Power BI (M365 E5),57.0,1,Etapa 1
+USR-0259,usuario0259@ti.vertice.example,EMP-03,Calidad,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0260,usuario0260@ti.vertice.example,EMP-03,Calidad,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0261,usuario0261@ti.vertice.example,EMP-03,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0262,usuario0262@ti.vertice.example,EMP-03,Producción,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0263,usuario0263@ti.vertice.example,EMP-03,Operaciones,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0264,usuario0264@ti.vertice.example,EMP-03,Calidad,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0265,usuario0265@ti.vertice.example,EMP-03,Logística,Solo correo web (Exchange P1),4.0,0,Etapa 1
+USR-0266,usuario0266@ti.vertice.example,EMP-03,Logística,Premium + Power BI (M365 E5),57.0,1,Etapa 1
+USR-0267,usuario0267@ti.vertice.example,EMP-03,Comercial,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0268,usuario0268@ti.vertice.example,EMP-03,Calidad,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0269,usuario0269@ti.vertice.example,EMP-03,Operaciones,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0270,usuario0270@ti.vertice.example,EMP-03,Operaciones,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0271,usuario0271@ti.vertice.example,EMP-03,Finanzas,Premium + Power BI (M365 E5),57.0,1,Etapa 1
+USR-0272,usuario0272@ti.vertice.example,EMP-03,Calidad,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0273,usuario0273@ti.vertice.example,EMP-03,Calidad,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0274,usuario0274@ti.vertice.example,EMP-03,TI & Datos,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0275,usuario0275@ti.vertice.example,EMP-03,TI & Datos,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0276,usuario0276@ti.vertice.example,EMP-03,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0277,usuario0277@ti.vertice.example,EMP-03,Producción,Premium + Power BI (M365 E5),57.0,1,Etapa 1
+USR-0278,usuario0278@ti.vertice.example,EMP-03,Comercial,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0279,usuario0279@ti.vertice.example,EMP-03,Calidad,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0280,usuario0280@ti.vertice.example,EMP-03,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0281,usuario0281@ti.vertice.example,EMP-03,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0282,usuario0282@ti.vertice.example,EMP-03,Finanzas,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0283,usuario0283@ti.vertice.example,EMP-03,Logística,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0284,usuario0284@ti.vertice.example,EMP-03,Producción,Premium + Power BI (M365 E5),57.0,1,Etapa 1
+USR-0285,usuario0285@ti.vertice.example,EMP-03,Calidad,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0286,usuario0286@ti.vertice.example,EMP-03,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0287,usuario0287@ti.vertice.example,EMP-03,Operaciones,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0288,usuario0288@ti.vertice.example,EMP-03,Logística,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0289,usuario0289@ti.vertice.example,EMP-03,Comercial,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0290,usuario0290@ti.vertice.example,EMP-03,Logística,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0291,usuario0291@ti.vertice.example,EMP-03,Comercial,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0292,usuario0292@ti.vertice.example,EMP-03,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0293,usuario0293@ti.vertice.example,EMP-03,Calidad,Premium + Power BI (M365 E5),57.0,1,Etapa 1
+USR-0294,usuario0294@ti.vertice.example,EMP-03,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0295,usuario0295@ti.vertice.example,EMP-03,Calidad,Premium + Power BI (M365 E5),57.0,1,Etapa 1
+USR-0296,usuario0296@ti.vertice.example,EMP-03,TI & Datos,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0297,usuario0297@ti.vertice.example,EMP-03,Finanzas,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0298,usuario0298@ti.vertice.example,EMP-03,Producción,Solo correo web (Exchange P1),4.0,0,Etapa 1
+USR-0299,usuario0299@ti.vertice.example,EMP-03,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0300,usuario0300@ti.vertice.example,EMP-03,Operaciones,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0301,usuario0301@ti.vertice.example,EMP-03,Talento Humano,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0302,usuario0302@ti.vertice.example,EMP-03,Calidad,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0303,usuario0303@ti.vertice.example,EMP-03,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0304,usuario0304@ti.vertice.example,EMP-03,Comercial,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0305,usuario0305@ti.vertice.example,EMP-03,Talento Humano,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0306,usuario0306@ti.vertice.example,EMP-03,Operaciones,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0307,usuario0307@ti.vertice.example,EMP-03,Calidad,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0308,usuario0308@ti.vertice.example,EMP-03,Logística,Premium + Power BI (M365 E5),57.0,1,Etapa 1
+USR-0309,usuario0309@ti.vertice.example,EMP-03,Logística,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0310,usuario0310@ti.vertice.example,EMP-03,TI & Datos,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0311,usuario0311@ti.vertice.example,EMP-03,Logística,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0312,usuario0312@ti.vertice.example,EMP-03,Operaciones,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0313,usuario0313@ti.vertice.example,EMP-03,Producción,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0314,usuario0314@ti.vertice.example,EMP-03,Producción,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0315,usuario0315@ti.vertice.example,EMP-03,Operaciones,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0316,usuario0316@comercial.vertice.example,EMP-04,Logística,Solo correo web (Exchange P1),4.0,0,Etapa 1
+USR-0317,usuario0317@comercial.vertice.example,EMP-04,Comercial,Premium + Power BI (M365 E5),57.0,1,Etapa 1
+USR-0318,usuario0318@comercial.vertice.example,EMP-04,Talento Humano,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0319,usuario0319@comercial.vertice.example,EMP-04,TI & Datos,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0320,usuario0320@comercial.vertice.example,EMP-04,TI & Datos,Solo correo web (Exchange P1),4.0,0,Etapa 1
+USR-0321,usuario0321@comercial.vertice.example,EMP-04,Logística,Premium + Power BI (M365 E5),57.0,1,Etapa 1
+USR-0322,usuario0322@comercial.vertice.example,EMP-04,Calidad,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0323,usuario0323@comercial.vertice.example,EMP-04,Operaciones,Solo correo web (Exchange P1),4.0,0,Etapa 1
+USR-0324,usuario0324@comercial.vertice.example,EMP-04,TI & Datos,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0325,usuario0325@comercial.vertice.example,EMP-04,TI & Datos,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0326,usuario0326@comercial.vertice.example,EMP-04,Talento Humano,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0327,usuario0327@comercial.vertice.example,EMP-04,Operaciones,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0328,usuario0328@comercial.vertice.example,EMP-04,Calidad,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0329,usuario0329@comercial.vertice.example,EMP-04,Logística,Solo correo web (Exchange P1),4.0,0,Etapa 1
+USR-0330,usuario0330@comercial.vertice.example,EMP-04,Producción,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0331,usuario0331@comercial.vertice.example,EMP-04,Producción,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0332,usuario0332@comercial.vertice.example,EMP-04,Calidad,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0333,usuario0333@comercial.vertice.example,EMP-04,Calidad,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0334,usuario0334@comercial.vertice.example,EMP-04,TI & Datos,Premium + Power BI (M365 E5),57.0,1,Etapa 1
+USR-0335,usuario0335@comercial.vertice.example,EMP-04,Calidad,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0336,usuario0336@comercial.vertice.example,EMP-04,Producción,Solo correo web (Exchange P1),4.0,0,Etapa 1
+USR-0337,usuario0337@comercial.vertice.example,EMP-04,Calidad,Premium + Power BI (M365 E5),57.0,1,Etapa 1
+USR-0338,usuario0338@comercial.vertice.example,EMP-04,TI & Datos,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0339,usuario0339@comercial.vertice.example,EMP-04,Operaciones,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0340,usuario0340@comercial.vertice.example,EMP-04,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0341,usuario0341@comercial.vertice.example,EMP-04,TI & Datos,Solo correo web (Exchange P1),4.0,0,Etapa 1
+USR-0342,usuario0342@comercial.vertice.example,EMP-04,TI & Datos,Premium + Power BI (M365 E5),57.0,1,Etapa 1
+USR-0343,usuario0343@comercial.vertice.example,EMP-04,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0344,usuario0344@comercial.vertice.example,EMP-04,Comercial,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0345,usuario0345@comercial.vertice.example,EMP-04,Comercial,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0346,usuario0346@comercial.vertice.example,EMP-04,Calidad,Premium + Power BI (M365 E5),57.0,1,Etapa 1
+USR-0347,usuario0347@comercial.vertice.example,EMP-04,Comercial,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0348,usuario0348@comercial.vertice.example,EMP-04,Calidad,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0349,usuario0349@comercial.vertice.example,EMP-04,Producción,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0350,usuario0350@comercial.vertice.example,EMP-04,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0351,usuario0351@comercial.vertice.example,EMP-04,Operaciones,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0352,usuario0352@comercial.vertice.example,EMP-04,Calidad,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0353,usuario0353@comercial.vertice.example,EMP-04,Operaciones,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0354,usuario0354@comercial.vertice.example,EMP-04,Comercial,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0355,usuario0355@comercial.vertice.example,EMP-04,TI & Datos,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0356,usuario0356@comercial.vertice.example,EMP-04,Calidad,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0357,usuario0357@comercial.vertice.example,EMP-04,TI & Datos,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0358,usuario0358@comercial.vertice.example,EMP-04,Producción,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0359,usuario0359@comercial.vertice.example,EMP-04,Operaciones,Premium + Power BI (M365 E5),57.0,1,Etapa 1
+USR-0360,usuario0360@comercial.vertice.example,EMP-04,Comercial,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0361,usuario0361@comercial.vertice.example,EMP-04,Talento Humano,Premium + Power BI (M365 E5),57.0,1,Etapa 1
+USR-0362,usuario0362@comercial.vertice.example,EMP-04,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0363,usuario0363@comercial.vertice.example,EMP-04,Logística,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0364,usuario0364@comercial.vertice.example,EMP-04,Talento Humano,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0365,usuario0365@comercial.vertice.example,EMP-04,Producción,Solo correo web (Exchange P1),4.0,0,Etapa 1
+USR-0366,usuario0366@comercial.vertice.example,EMP-04,Logística,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0367,usuario0367@comercial.vertice.example,EMP-04,Calidad,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0368,usuario0368@comercial.vertice.example,EMP-04,Comercial,Solo correo web (Exchange P1),4.0,0,Etapa 1
+USR-0369,usuario0369@comercial.vertice.example,EMP-04,Producción,Solo correo web (Exchange P1),4.0,0,Etapa 1
+USR-0370,usuario0370@comercial.vertice.example,EMP-04,Comercial,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0371,usuario0371@comercial.vertice.example,EMP-04,TI & Datos,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0372,usuario0372@comercial.vertice.example,EMP-04,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0373,usuario0373@comercial.vertice.example,EMP-04,Logística,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0374,usuario0374@comercial.vertice.example,EMP-04,Producción,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0375,usuario0375@comercial.vertice.example,EMP-04,Comercial,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0376,usuario0376@comercial.vertice.example,EMP-04,Logística,Premium + Power BI (M365 E5),57.0,1,Etapa 1
+USR-0377,usuario0377@comercial.vertice.example,EMP-04,Calidad,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0378,usuario0378@comercial.vertice.example,EMP-04,Finanzas,Solo correo web (Exchange P1),4.0,0,Etapa 1
+USR-0379,usuario0379@comercial.vertice.example,EMP-04,Logística,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0380,usuario0380@comercial.vertice.example,EMP-04,Finanzas,Premium + Power BI (M365 E5),57.0,1,Etapa 1
+USR-0381,usuario0381@comercial.vertice.example,EMP-04,Finanzas,Solo correo web (Exchange P1),4.0,0,Etapa 1
+USR-0382,usuario0382@comercial.vertice.example,EMP-04,Operaciones,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0383,usuario0383@comercial.vertice.example,EMP-04,Finanzas,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0384,usuario0384@comercial.vertice.example,EMP-04,TI & Datos,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0385,usuario0385@comercial.vertice.example,EMP-04,Comercial,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0386,usuario0386@comercial.vertice.example,EMP-04,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0387,usuario0387@comercial.vertice.example,EMP-04,TI & Datos,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0388,usuario0388@comercial.vertice.example,EMP-04,Comercial,Premium + Power BI (M365 E5),57.0,1,Etapa 1
+USR-0389,usuario0389@comercial.vertice.example,EMP-04,Operaciones,Solo correo web (Exchange P1),4.0,0,Etapa 1
+USR-0390,usuario0390@comercial.vertice.example,EMP-04,Logística,Solo correo web (Exchange P1),4.0,0,Etapa 1
+USR-0391,usuario0391@comercial.vertice.example,EMP-04,Calidad,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0392,usuario0392@comercial.vertice.example,EMP-04,Finanzas,Solo correo web (Exchange P1),4.0,0,Etapa 1
+USR-0393,usuario0393@comercial.vertice.example,EMP-04,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0394,usuario0394@comercial.vertice.example,EMP-04,Calidad,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0395,usuario0395@comercial.vertice.example,EMP-04,TI & Datos,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0396,usuario0396@comercial.vertice.example,EMP-04,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0397,usuario0397@comercial.vertice.example,EMP-04,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0398,usuario0398@comercial.vertice.example,EMP-04,Producción,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0399,usuario0399@comercial.vertice.example,EMP-04,Calidad,Premium + Power BI (M365 E5),57.0,1,Etapa 1
+USR-0400,usuario0400@comercial.vertice.example,EMP-04,Logística,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0401,usuario0401@comercial.vertice.example,EMP-04,Logística,Solo correo web (Exchange P1),4.0,0,Etapa 1
+USR-0402,usuario0402@comercial.vertice.example,EMP-04,Operaciones,Solo correo web (Exchange P1),4.0,0,Etapa 1
+USR-0403,usuario0403@comercial.vertice.example,EMP-04,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0404,usuario0404@comercial.vertice.example,EMP-04,Producción,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0405,usuario0405@comercial.vertice.example,EMP-04,Finanzas,Premium + Power BI (M365 E5),57.0,1,Etapa 1
+USR-0406,usuario0406@comercial.vertice.example,EMP-04,Producción,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0407,usuario0407@comercial.vertice.example,EMP-04,Comercial,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0408,usuario0408@comercial.vertice.example,EMP-04,TI & Datos,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0409,usuario0409@comercial.vertice.example,EMP-04,Calidad,Solo correo web (Exchange P1),4.0,0,Etapa 1
+USR-0410,usuario0410@comercial.vertice.example,EMP-04,Comercial,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0411,usuario0411@comercial.vertice.example,EMP-04,Finanzas,Premium + Power BI (M365 E5),57.0,1,Etapa 1
+USR-0412,usuario0412@comercial.vertice.example,EMP-04,Calidad,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0413,usuario0413@comercial.vertice.example,EMP-04,Logística,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0414,usuario0414@comercial.vertice.example,EMP-04,Logística,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0415,usuario0415@comercial.vertice.example,EMP-04,Operaciones,Solo correo web (Exchange P1),4.0,0,Etapa 1
+USR-0416,usuario0416@comercial.vertice.example,EMP-04,TI & Datos,Premium + Power BI (M365 E5),57.0,1,Etapa 1
+USR-0417,usuario0417@comercial.vertice.example,EMP-04,Producción,Solo correo web (Exchange P1),4.0,0,Etapa 1
+USR-0418,usuario0418@comercial.vertice.example,EMP-04,Operaciones,Solo correo web (Exchange P1),4.0,0,Etapa 1
+USR-0419,usuario0419@comercial.vertice.example,EMP-04,Producción,Solo correo web (Exchange P1),4.0,0,Etapa 1
+USR-0420,usuario0420@comercial.vertice.example,EMP-04,Operaciones,Solo correo web (Exchange P1),4.0,0,Etapa 1
+USR-0421,usuario0421@comercial.vertice.example,EMP-04,Talento Humano,Solo correo web (Exchange P1),4.0,0,Etapa 1
+USR-0422,usuario0422@comercial.vertice.example,EMP-04,Calidad,Premium + Power BI (M365 E5),57.0,1,Etapa 1
+USR-0423,usuario0423@comercial.vertice.example,EMP-04,Operaciones,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0424,usuario0424@comercial.vertice.example,EMP-04,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0425,usuario0425@comercial.vertice.example,EMP-04,Logística,Solo correo web (Exchange P1),4.0,0,Etapa 1
+USR-0426,usuario0426@comercial.vertice.example,EMP-04,Producción,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0427,usuario0427@comercial.vertice.example,EMP-04,TI & Datos,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0428,usuario0428@comercial.vertice.example,EMP-04,Calidad,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0429,usuario0429@comercial.vertice.example,EMP-04,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0430,usuario0430@comercial.vertice.example,EMP-04,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0431,usuario0431@comercial.vertice.example,EMP-04,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0432,usuario0432@comercial.vertice.example,EMP-04,Operaciones,Solo correo web (Exchange P1),4.0,0,Etapa 1
+USR-0433,usuario0433@comercial.vertice.example,EMP-04,Comercial,Premium + Power BI (M365 E5),57.0,1,Etapa 1
+USR-0434,usuario0434@comercial.vertice.example,EMP-04,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0435,usuario0435@comercial.vertice.example,EMP-04,Comercial,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0436,usuario0436@comercial.vertice.example,EMP-04,Finanzas,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0437,usuario0437@comercial.vertice.example,EMP-04,Operaciones,Solo correo web (Exchange P1),4.0,0,Etapa 1
+USR-0438,usuario0438@comercial.vertice.example,EMP-04,TI & Datos,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0439,usuario0439@comercial.vertice.example,EMP-04,Calidad,Premium + Power BI (M365 E5),57.0,1,Etapa 1
+USR-0440,usuario0440@comercial.vertice.example,EMP-04,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0441,usuario0441@comercial.vertice.example,EMP-04,Comercial,Solo correo web (Exchange P1),4.0,0,Etapa 1
+USR-0442,usuario0442@comercial.vertice.example,EMP-04,Logística,Premium + Power BI (M365 E5),57.0,1,Etapa 1
+USR-0443,usuario0443@comercial.vertice.example,EMP-04,Talento Humano,Premium + Power BI (M365 E5),57.0,1,Etapa 1
+USR-0444,usuario0444@comercial.vertice.example,EMP-04,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0445,usuario0445@comercial.vertice.example,EMP-04,Calidad,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0446,usuario0446@comercial.vertice.example,EMP-04,Calidad,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0447,usuario0447@comercial.vertice.example,EMP-04,Logística,Solo correo web (Exchange P1),4.0,0,Etapa 1
+USR-0448,usuario0448@comercial.vertice.example,EMP-04,Producción,Solo correo web (Exchange P1),4.0,0,Etapa 1
+USR-0449,usuario0449@comercial.vertice.example,EMP-04,Finanzas,Solo correo web (Exchange P1),4.0,0,Etapa 1
+USR-0450,usuario0450@comercial.vertice.example,EMP-04,TI & Datos,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0451,usuario0451@comercial.vertice.example,EMP-04,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0452,usuario0452@comercial.vertice.example,EMP-04,Producción,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0453,usuario0453@comercial.vertice.example,EMP-04,Producción,Premium + Power BI (M365 E5),57.0,1,Etapa 1
+USR-0454,usuario0454@comercial.vertice.example,EMP-04,Finanzas,Premium + Power BI (M365 E5),57.0,1,Etapa 1
+USR-0455,usuario0455@comercial.vertice.example,EMP-04,TI & Datos,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0456,usuario0456@alimentos.vertice.example,EMP-05,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0457,usuario0457@alimentos.vertice.example,EMP-05,Comercial,Solo correo web (Exchange P1),4.0,0,Etapa 1
+USR-0458,usuario0458@alimentos.vertice.example,EMP-05,Logística,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0459,usuario0459@alimentos.vertice.example,EMP-05,TI & Datos,Solo correo web (Exchange P1),4.0,0,Etapa 1
+USR-0460,usuario0460@alimentos.vertice.example,EMP-05,Logística,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0461,usuario0461@alimentos.vertice.example,EMP-05,Logística,Solo correo web (Exchange P1),4.0,0,Etapa 1
+USR-0462,usuario0462@alimentos.vertice.example,EMP-05,Producción,Solo correo web (Exchange P1),4.0,0,Etapa 1
+USR-0463,usuario0463@alimentos.vertice.example,EMP-05,Comercial,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0464,usuario0464@alimentos.vertice.example,EMP-05,TI & Datos,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0465,usuario0465@alimentos.vertice.example,EMP-05,Talento Humano,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0466,usuario0466@alimentos.vertice.example,EMP-05,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0467,usuario0467@alimentos.vertice.example,EMP-05,Talento Humano,Premium + Power BI (M365 E5),57.0,1,Etapa 1
+USR-0468,usuario0468@alimentos.vertice.example,EMP-05,Comercial,Solo correo web (Exchange P1),4.0,0,Etapa 1
+USR-0469,usuario0469@alimentos.vertice.example,EMP-05,Operaciones,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0470,usuario0470@alimentos.vertice.example,EMP-05,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0471,usuario0471@alimentos.vertice.example,EMP-05,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0472,usuario0472@alimentos.vertice.example,EMP-05,Operaciones,Premium + Power BI (M365 E5),57.0,1,Etapa 1
+USR-0473,usuario0473@alimentos.vertice.example,EMP-05,Operaciones,Solo correo web (Exchange P1),4.0,0,Etapa 1
+USR-0474,usuario0474@alimentos.vertice.example,EMP-05,Talento Humano,Solo correo web (Exchange P1),4.0,0,Etapa 1
+USR-0475,usuario0475@alimentos.vertice.example,EMP-05,Producción,Solo correo web (Exchange P1),4.0,0,Etapa 1
+USR-0476,usuario0476@alimentos.vertice.example,EMP-05,Operaciones,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0477,usuario0477@alimentos.vertice.example,EMP-05,Logística,Premium + Power BI (M365 E5),57.0,1,Etapa 1
+USR-0478,usuario0478@alimentos.vertice.example,EMP-05,Talento Humano,Solo correo web (Exchange P1),4.0,0,Etapa 1
+USR-0479,usuario0479@alimentos.vertice.example,EMP-05,Producción,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0480,usuario0480@alimentos.vertice.example,EMP-05,Talento Humano,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0481,usuario0481@alimentos.vertice.example,EMP-05,Comercial,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0482,usuario0482@alimentos.vertice.example,EMP-05,Finanzas,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0483,usuario0483@alimentos.vertice.example,EMP-05,Operaciones,Solo correo web (Exchange P1),4.0,0,Etapa 1
+USR-0484,usuario0484@alimentos.vertice.example,EMP-05,Producción,Solo correo web (Exchange P1),4.0,0,Etapa 1
+USR-0485,usuario0485@alimentos.vertice.example,EMP-05,Logística,Solo correo web (Exchange P1),4.0,0,Etapa 1
+USR-0486,usuario0486@alimentos.vertice.example,EMP-05,Operaciones,Solo correo web (Exchange P1),4.0,0,Etapa 1
+USR-0487,usuario0487@alimentos.vertice.example,EMP-05,Talento Humano,Premium + Power BI (M365 E5),57.0,1,Etapa 1
+USR-0488,usuario0488@alimentos.vertice.example,EMP-05,Calidad,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0489,usuario0489@alimentos.vertice.example,EMP-05,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0490,usuario0490@alimentos.vertice.example,EMP-05,Logística,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0491,usuario0491@alimentos.vertice.example,EMP-05,Operaciones,Solo correo web (Exchange P1),4.0,0,Etapa 1
+USR-0492,usuario0492@alimentos.vertice.example,EMP-05,Operaciones,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0493,usuario0493@alimentos.vertice.example,EMP-05,TI & Datos,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0494,usuario0494@alimentos.vertice.example,EMP-05,Calidad,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0495,usuario0495@alimentos.vertice.example,EMP-05,TI & Datos,Solo correo web (Exchange P1),4.0,0,Etapa 1
+USR-0496,usuario0496@alimentos.vertice.example,EMP-05,Talento Humano,Premium + Power BI (M365 E5),57.0,1,Etapa 1
+USR-0497,usuario0497@alimentos.vertice.example,EMP-05,Logística,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0498,usuario0498@alimentos.vertice.example,EMP-05,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0499,usuario0499@alimentos.vertice.example,EMP-05,Finanzas,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0500,usuario0500@alimentos.vertice.example,EMP-05,Logística,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0501,usuario0501@alimentos.vertice.example,EMP-05,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0502,usuario0502@alimentos.vertice.example,EMP-05,Producción,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0503,usuario0503@alimentos.vertice.example,EMP-05,Operaciones,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0504,usuario0504@alimentos.vertice.example,EMP-05,Calidad,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0505,usuario0505@alimentos.vertice.example,EMP-05,TI & Datos,Premium + Power BI (M365 E5),57.0,1,Etapa 1
+USR-0506,usuario0506@alimentos.vertice.example,EMP-05,Comercial,Solo correo web (Exchange P1),4.0,0,Etapa 1
+USR-0507,usuario0507@alimentos.vertice.example,EMP-05,Calidad,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0508,usuario0508@alimentos.vertice.example,EMP-05,TI & Datos,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0509,usuario0509@alimentos.vertice.example,EMP-05,Operaciones,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0510,usuario0510@alimentos.vertice.example,EMP-05,Calidad,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0511,usuario0511@alimentos.vertice.example,EMP-05,Logística,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0512,usuario0512@alimentos.vertice.example,EMP-05,TI & Datos,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0513,usuario0513@alimentos.vertice.example,EMP-05,Operaciones,Solo correo web (Exchange P1),4.0,0,Etapa 1
+USR-0514,usuario0514@alimentos.vertice.example,EMP-05,Finanzas,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0515,usuario0515@alimentos.vertice.example,EMP-05,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0516,usuario0516@alimentos.vertice.example,EMP-05,Comercial,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0517,usuario0517@alimentos.vertice.example,EMP-05,Operaciones,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0518,usuario0518@alimentos.vertice.example,EMP-05,Comercial,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0519,usuario0519@alimentos.vertice.example,EMP-05,Comercial,Premium + Power BI (M365 E5),57.0,1,Etapa 1
+USR-0520,usuario0520@alimentos.vertice.example,EMP-05,Calidad,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0521,usuario0521@alimentos.vertice.example,EMP-05,Talento Humano,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0522,usuario0522@alimentos.vertice.example,EMP-05,Talento Humano,Premium + Power BI (M365 E5),57.0,1,Etapa 1
+USR-0523,usuario0523@alimentos.vertice.example,EMP-05,Comercial,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0524,usuario0524@alimentos.vertice.example,EMP-05,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0525,usuario0525@alimentos.vertice.example,EMP-05,Finanzas,Premium + Power BI (M365 E5),57.0,1,Etapa 1
+USR-0526,usuario0526@alimentos.vertice.example,EMP-05,Operaciones,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0527,usuario0527@alimentos.vertice.example,EMP-05,Producción,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0528,usuario0528@alimentos.vertice.example,EMP-05,Talento Humano,Premium + Power BI (M365 E5),57.0,1,Etapa 1
+USR-0529,usuario0529@alimentos.vertice.example,EMP-05,Logística,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0530,usuario0530@alimentos.vertice.example,EMP-05,Calidad,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0531,usuario0531@alimentos.vertice.example,EMP-05,Producción,Solo correo web (Exchange P1),4.0,0,Etapa 1
+USR-0532,usuario0532@alimentos.vertice.example,EMP-05,Logística,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0533,usuario0533@alimentos.vertice.example,EMP-05,Logística,Solo correo web (Exchange P1),4.0,0,Etapa 1
+USR-0534,usuario0534@alimentos.vertice.example,EMP-05,Comercial,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0535,usuario0535@alimentos.vertice.example,EMP-05,Operaciones,Solo correo web (Exchange P1),4.0,0,Etapa 1
+USR-0536,usuario0536@alimentos.vertice.example,EMP-05,Producción,Solo correo web (Exchange P1),4.0,0,Etapa 1
+USR-0537,usuario0537@alimentos.vertice.example,EMP-05,TI & Datos,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0538,usuario0538@alimentos.vertice.example,EMP-05,TI & Datos,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0539,usuario0539@alimentos.vertice.example,EMP-05,Logística,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0540,usuario0540@alimentos.vertice.example,EMP-05,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0541,usuario0541@alimentos.vertice.example,EMP-05,Comercial,Premium + Power BI (M365 E5),57.0,1,Etapa 1
+USR-0542,usuario0542@alimentos.vertice.example,EMP-05,TI & Datos,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0543,usuario0543@alimentos.vertice.example,EMP-05,Producción,Premium + Power BI (M365 E5),57.0,1,Etapa 1
+USR-0544,usuario0544@alimentos.vertice.example,EMP-05,Comercial,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0545,usuario0545@alimentos.vertice.example,EMP-05,TI & Datos,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0546,usuario0546@alimentos.vertice.example,EMP-05,TI & Datos,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0547,usuario0547@alimentos.vertice.example,EMP-05,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0548,usuario0548@alimentos.vertice.example,EMP-05,Operaciones,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0549,usuario0549@alimentos.vertice.example,EMP-05,Comercial,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0550,usuario0550@alimentos.vertice.example,EMP-05,Calidad,Premium + Power BI (M365 E5),57.0,1,Etapa 1
+USR-0551,usuario0551@alimentos.vertice.example,EMP-05,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0552,usuario0552@alimentos.vertice.example,EMP-05,Operaciones,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0553,usuario0553@alimentos.vertice.example,EMP-05,Comercial,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0554,usuario0554@alimentos.vertice.example,EMP-05,TI & Datos,Premium + Power BI (M365 E5),57.0,1,Etapa 1
+USR-0555,usuario0555@alimentos.vertice.example,EMP-05,Logística,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0556,usuario0556@alimentos.vertice.example,EMP-05,Calidad,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0557,usuario0557@alimentos.vertice.example,EMP-05,TI & Datos,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0558,usuario0558@alimentos.vertice.example,EMP-05,Comercial,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0559,usuario0559@alimentos.vertice.example,EMP-05,Calidad,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0560,usuario0560@alimentos.vertice.example,EMP-05,TI & Datos,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0561,usuario0561@alimentos.vertice.example,EMP-05,Talento Humano,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0562,usuario0562@alimentos.vertice.example,EMP-05,Comercial,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0563,usuario0563@alimentos.vertice.example,EMP-05,Calidad,Solo correo web (Exchange P1),4.0,0,Etapa 1
+USR-0564,usuario0564@alimentos.vertice.example,EMP-05,TI & Datos,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0565,usuario0565@alimentos.vertice.example,EMP-05,Comercial,Solo correo web (Exchange P1),4.0,0,Etapa 1
+USR-0566,usuario0566@alimentos.vertice.example,EMP-05,Logística,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0567,usuario0567@alimentos.vertice.example,EMP-05,Comercial,Solo correo web (Exchange P1),4.0,0,Etapa 1
+USR-0568,usuario0568@alimentos.vertice.example,EMP-05,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0569,usuario0569@alimentos.vertice.example,EMP-05,Talento Humano,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0570,usuario0570@alimentos.vertice.example,EMP-05,Finanzas,Premium + Power BI (M365 E5),57.0,1,Etapa 1
+USR-0571,usuario0571@alimentos.vertice.example,EMP-05,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0572,usuario0572@alimentos.vertice.example,EMP-05,Operaciones,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0573,usuario0573@alimentos.vertice.example,EMP-05,Calidad,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0574,usuario0574@alimentos.vertice.example,EMP-05,Producción,Solo correo web (Exchange P1),4.0,0,Etapa 1
+USR-0575,usuario0575@alimentos.vertice.example,EMP-05,Calidad,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0576,usuario0576@alimentos.vertice.example,EMP-05,Finanzas,Premium + Power BI (M365 E5),57.0,1,Etapa 1
+USR-0577,usuario0577@alimentos.vertice.example,EMP-05,Finanzas,Solo correo web (Exchange P1),4.0,0,Etapa 1
+USR-0578,usuario0578@alimentos.vertice.example,EMP-05,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0579,usuario0579@alimentos.vertice.example,EMP-05,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0580,usuario0580@alimentos.vertice.example,EMP-05,Operaciones,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0581,usuario0581@alimentos.vertice.example,EMP-05,Logística,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0582,usuario0582@alimentos.vertice.example,EMP-05,Calidad,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0583,usuario0583@alimentos.vertice.example,EMP-05,TI & Datos,Solo correo web (Exchange P1),4.0,0,Etapa 1
+USR-0584,usuario0584@alimentos.vertice.example,EMP-05,Logística,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0585,usuario0585@alimentos.vertice.example,EMP-05,TI & Datos,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0586,usuario0586@alimentos.vertice.example,EMP-05,TI & Datos,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0587,usuario0587@alimentos.vertice.example,EMP-05,Operaciones,Solo correo web (Exchange P1),4.0,0,Etapa 1
+USR-0588,usuario0588@alimentos.vertice.example,EMP-05,TI & Datos,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0589,usuario0589@alimentos.vertice.example,EMP-05,TI & Datos,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0590,usuario0590@alimentos.vertice.example,EMP-05,Comercial,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0591,usuario0591@alimentos.vertice.example,EMP-05,Logística,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0592,usuario0592@alimentos.vertice.example,EMP-05,Calidad,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0593,usuario0593@alimentos.vertice.example,EMP-05,Talento Humano,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0594,usuario0594@alimentos.vertice.example,EMP-05,Calidad,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0595,usuario0595@alimentos.vertice.example,EMP-05,Finanzas,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0596,usuario0596@alimentos.vertice.example,EMP-05,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0597,usuario0597@alimentos.vertice.example,EMP-05,Talento Humano,Premium + Power BI (M365 E5),57.0,1,Etapa 1
+USR-0598,usuario0598@alimentos.vertice.example,EMP-05,Calidad,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0599,usuario0599@alimentos.vertice.example,EMP-05,Calidad,Solo correo web (Exchange P1),4.0,0,Etapa 1
+USR-0600,usuario0600@alimentos.vertice.example,EMP-05,Talento Humano,Premium + Power BI (M365 E5),57.0,1,Etapa 1
+USR-0601,usuario0601@alimentos.vertice.example,EMP-05,Producción,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0602,usuario0602@alimentos.vertice.example,EMP-05,Operaciones,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0603,usuario0603@alimentos.vertice.example,EMP-05,Calidad,Estándar escritorio (M365 E3),36.0,1,Etapa 1
+USR-0604,usuario0604@alimentos.vertice.example,EMP-05,Operaciones,Premium + Power BI (M365 E5),57.0,1,Etapa 1
+USR-0605,usuario0605@alimentos.vertice.example,EMP-05,TI & Datos,Básica web (O365 E1),10.0,1,Etapa 1
+USR-0606,usuario0606@logistica.vertice.example,EMP-06,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0607,usuario0607@logistica.vertice.example,EMP-06,Logística,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0608,usuario0608@logistica.vertice.example,EMP-06,Comercial,Premium + Power BI (M365 E5),57.0,1,Etapa 2
+USR-0609,usuario0609@logistica.vertice.example,EMP-06,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0610,usuario0610@logistica.vertice.example,EMP-06,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0611,usuario0611@logistica.vertice.example,EMP-06,Finanzas,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-0612,usuario0612@logistica.vertice.example,EMP-06,Operaciones,Premium + Power BI (M365 E5),57.0,1,Etapa 2
+USR-0613,usuario0613@logistica.vertice.example,EMP-06,Comercial,Premium + Power BI (M365 E5),57.0,1,Etapa 2
+USR-0614,usuario0614@logistica.vertice.example,EMP-06,Finanzas,Básica web (O365 E1),10.0,1,Etapa 2
+USR-0615,usuario0615@logistica.vertice.example,EMP-06,Calidad,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-0616,usuario0616@logistica.vertice.example,EMP-06,TI & Datos,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0617,usuario0617@logistica.vertice.example,EMP-06,Finanzas,Premium + Power BI (M365 E5),57.0,1,Etapa 2
+USR-0618,usuario0618@logistica.vertice.example,EMP-06,Finanzas,Premium + Power BI (M365 E5),57.0,1,Etapa 2
+USR-0619,usuario0619@logistica.vertice.example,EMP-06,TI & Datos,Básica web (O365 E1),10.0,1,Etapa 2
+USR-0620,usuario0620@logistica.vertice.example,EMP-06,Calidad,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-0621,usuario0621@logistica.vertice.example,EMP-06,Finanzas,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-0622,usuario0622@logistica.vertice.example,EMP-06,TI & Datos,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0623,usuario0623@logistica.vertice.example,EMP-06,Logística,Básica web (O365 E1),10.0,1,Etapa 2
+USR-0624,usuario0624@logistica.vertice.example,EMP-06,TI & Datos,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0625,usuario0625@logistica.vertice.example,EMP-06,Comercial,Básica web (O365 E1),10.0,1,Etapa 2
+USR-0626,usuario0626@logistica.vertice.example,EMP-06,Producción,Básica web (O365 E1),10.0,1,Etapa 2
+USR-0627,usuario0627@logistica.vertice.example,EMP-06,Operaciones,Básica web (O365 E1),10.0,1,Etapa 2
+USR-0628,usuario0628@logistica.vertice.example,EMP-06,TI & Datos,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0629,usuario0629@logistica.vertice.example,EMP-06,Operaciones,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-0630,usuario0630@logistica.vertice.example,EMP-06,Calidad,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0631,usuario0631@logistica.vertice.example,EMP-06,Logística,Básica web (O365 E1),10.0,1,Etapa 2
+USR-0632,usuario0632@logistica.vertice.example,EMP-06,Operaciones,Básica web (O365 E1),10.0,1,Etapa 2
+USR-0633,usuario0633@logistica.vertice.example,EMP-06,Calidad,Básica web (O365 E1),10.0,1,Etapa 2
+USR-0634,usuario0634@logistica.vertice.example,EMP-06,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0635,usuario0635@logistica.vertice.example,EMP-06,Operaciones,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-0636,usuario0636@logistica.vertice.example,EMP-06,Comercial,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0637,usuario0637@logistica.vertice.example,EMP-06,Logística,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0638,usuario0638@logistica.vertice.example,EMP-06,Finanzas,Premium + Power BI (M365 E5),57.0,1,Etapa 2
+USR-0639,usuario0639@logistica.vertice.example,EMP-06,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0640,usuario0640@logistica.vertice.example,EMP-06,Comercial,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0641,usuario0641@logistica.vertice.example,EMP-06,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0642,usuario0642@logistica.vertice.example,EMP-06,Talento Humano,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-0643,usuario0643@logistica.vertice.example,EMP-06,Finanzas,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-0644,usuario0644@logistica.vertice.example,EMP-06,Producción,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0645,usuario0645@logistica.vertice.example,EMP-06,Operaciones,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-0646,usuario0646@logistica.vertice.example,EMP-06,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0647,usuario0647@logistica.vertice.example,EMP-06,Operaciones,Básica web (O365 E1),10.0,1,Etapa 2
+USR-0648,usuario0648@logistica.vertice.example,EMP-06,Logística,Básica web (O365 E1),10.0,1,Etapa 2
+USR-0649,usuario0649@logistica.vertice.example,EMP-06,Calidad,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0650,usuario0650@logistica.vertice.example,EMP-06,Calidad,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-0651,usuario0651@logistica.vertice.example,EMP-06,TI & Datos,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0652,usuario0652@logistica.vertice.example,EMP-06,Comercial,Básica web (O365 E1),10.0,1,Etapa 2
+USR-0653,usuario0653@logistica.vertice.example,EMP-06,Operaciones,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0654,usuario0654@logistica.vertice.example,EMP-06,Comercial,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0655,usuario0655@logistica.vertice.example,EMP-06,Producción,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-0656,usuario0656@logistica.vertice.example,EMP-06,Logística,Básica web (O365 E1),10.0,1,Etapa 2
+USR-0657,usuario0657@logistica.vertice.example,EMP-06,Logística,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0658,usuario0658@logistica.vertice.example,EMP-06,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0659,usuario0659@logistica.vertice.example,EMP-06,Finanzas,Básica web (O365 E1),10.0,1,Etapa 2
+USR-0660,usuario0660@logistica.vertice.example,EMP-06,Comercial,Básica web (O365 E1),10.0,1,Etapa 2
+USR-0661,usuario0661@logistica.vertice.example,EMP-06,Producción,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0662,usuario0662@logistica.vertice.example,EMP-06,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0663,usuario0663@logistica.vertice.example,EMP-06,Producción,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0664,usuario0664@logistica.vertice.example,EMP-06,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0665,usuario0665@logistica.vertice.example,EMP-06,TI & Datos,Básica web (O365 E1),10.0,1,Etapa 2
+USR-0666,usuario0666@logistica.vertice.example,EMP-06,Operaciones,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-0667,usuario0667@logistica.vertice.example,EMP-06,Operaciones,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-0668,usuario0668@logistica.vertice.example,EMP-06,Calidad,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0669,usuario0669@logistica.vertice.example,EMP-06,Calidad,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0670,usuario0670@logistica.vertice.example,EMP-06,Calidad,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-0671,usuario0671@logistica.vertice.example,EMP-06,Calidad,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0672,usuario0672@logistica.vertice.example,EMP-06,Producción,Básica web (O365 E1),10.0,1,Etapa 2
+USR-0673,usuario0673@logistica.vertice.example,EMP-06,Operaciones,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-0674,usuario0674@logistica.vertice.example,EMP-06,Talento Humano,Básica web (O365 E1),10.0,1,Etapa 2
+USR-0675,usuario0675@logistica.vertice.example,EMP-06,Logística,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-0676,usuario0676@logistica.vertice.example,EMP-06,Comercial,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-0677,usuario0677@logistica.vertice.example,EMP-06,Logística,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-0678,usuario0678@logistica.vertice.example,EMP-06,Comercial,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0679,usuario0679@logistica.vertice.example,EMP-06,Calidad,Básica web (O365 E1),10.0,1,Etapa 2
+USR-0680,usuario0680@logistica.vertice.example,EMP-06,Logística,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-0681,usuario0681@logistica.vertice.example,EMP-06,Comercial,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0682,usuario0682@logistica.vertice.example,EMP-06,Logística,Básica web (O365 E1),10.0,1,Etapa 2
+USR-0683,usuario0683@logistica.vertice.example,EMP-06,Calidad,Básica web (O365 E1),10.0,1,Etapa 2
+USR-0684,usuario0684@logistica.vertice.example,EMP-06,Talento Humano,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-0685,usuario0685@logistica.vertice.example,EMP-06,Comercial,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-0686,usuario0686@logistica.vertice.example,EMP-06,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0687,usuario0687@logistica.vertice.example,EMP-06,Operaciones,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-0688,usuario0688@logistica.vertice.example,EMP-06,Operaciones,Básica web (O365 E1),10.0,1,Etapa 2
+USR-0689,usuario0689@logistica.vertice.example,EMP-06,TI & Datos,Básica web (O365 E1),10.0,1,Etapa 2
+USR-0690,usuario0690@logistica.vertice.example,EMP-06,TI & Datos,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0691,usuario0691@logistica.vertice.example,EMP-06,TI & Datos,Básica web (O365 E1),10.0,1,Etapa 2
+USR-0692,usuario0692@logistica.vertice.example,EMP-06,Producción,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-0693,usuario0693@logistica.vertice.example,EMP-06,Calidad,Premium + Power BI (M365 E5),57.0,1,Etapa 2
+USR-0694,usuario0694@logistica.vertice.example,EMP-06,Producción,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-0695,usuario0695@logistica.vertice.example,EMP-06,Logística,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0696,usuario0696@logistica.vertice.example,EMP-06,Operaciones,Básica web (O365 E1),10.0,1,Etapa 2
+USR-0697,usuario0697@logistica.vertice.example,EMP-06,Comercial,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0698,usuario0698@logistica.vertice.example,EMP-06,Operaciones,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-0699,usuario0699@logistica.vertice.example,EMP-06,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0700,usuario0700@logistica.vertice.example,EMP-06,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0701,usuario0701@logistica.vertice.example,EMP-06,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0702,usuario0702@logistica.vertice.example,EMP-06,Calidad,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0703,usuario0703@logistica.vertice.example,EMP-06,Logística,Básica web (O365 E1),10.0,1,Etapa 2
+USR-0704,usuario0704@logistica.vertice.example,EMP-06,Producción,Básica web (O365 E1),10.0,1,Etapa 2
+USR-0705,usuario0705@logistica.vertice.example,EMP-06,Producción,Básica web (O365 E1),10.0,1,Etapa 2
+USR-0706,usuario0706@logistica.vertice.example,EMP-06,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0707,usuario0707@logistica.vertice.example,EMP-06,Operaciones,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-0708,usuario0708@logistica.vertice.example,EMP-06,TI & Datos,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0709,usuario0709@logistica.vertice.example,EMP-06,Logística,Básica web (O365 E1),10.0,1,Etapa 2
+USR-0710,usuario0710@logistica.vertice.example,EMP-06,Calidad,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0711,usuario0711@logistica.vertice.example,EMP-06,Calidad,Premium + Power BI (M365 E5),57.0,1,Etapa 2
+USR-0712,usuario0712@logistica.vertice.example,EMP-06,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0713,usuario0713@logistica.vertice.example,EMP-06,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0714,usuario0714@logistica.vertice.example,EMP-06,Producción,Premium + Power BI (M365 E5),57.0,1,Etapa 2
+USR-0715,usuario0715@logistica.vertice.example,EMP-06,TI & Datos,Premium + Power BI (M365 E5),57.0,1,Etapa 2
+USR-0716,usuario0716@logistica.vertice.example,EMP-06,Logística,Básica web (O365 E1),10.0,1,Etapa 2
+USR-0717,usuario0717@logistica.vertice.example,EMP-06,Producción,Básica web (O365 E1),10.0,1,Etapa 2
+USR-0718,usuario0718@logistica.vertice.example,EMP-06,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0719,usuario0719@logistica.vertice.example,EMP-06,Operaciones,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-0720,usuario0720@logistica.vertice.example,EMP-06,Comercial,Básica web (O365 E1),10.0,1,Etapa 2
+USR-0721,usuario0721@logistica.vertice.example,EMP-06,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0722,usuario0722@logistica.vertice.example,EMP-06,Talento Humano,Básica web (O365 E1),10.0,1,Etapa 2
+USR-0723,usuario0723@logistica.vertice.example,EMP-06,Comercial,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-0724,usuario0724@logistica.vertice.example,EMP-06,Talento Humano,Básica web (O365 E1),10.0,1,Etapa 2
+USR-0725,usuario0725@logistica.vertice.example,EMP-06,Calidad,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0726,usuario0726@logistica.vertice.example,EMP-06,Comercial,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0727,usuario0727@logistica.vertice.example,EMP-06,Operaciones,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-0728,usuario0728@logistica.vertice.example,EMP-06,Operaciones,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-0729,usuario0729@logistica.vertice.example,EMP-06,Comercial,Básica web (O365 E1),10.0,1,Etapa 2
+USR-0730,usuario0730@logistica.vertice.example,EMP-06,Comercial,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-0731,usuario0731@logistica.vertice.example,EMP-06,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0732,usuario0732@logistica.vertice.example,EMP-06,Comercial,Básica web (O365 E1),10.0,1,Etapa 2
+USR-0733,usuario0733@logistica.vertice.example,EMP-06,Calidad,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0734,usuario0734@logistica.vertice.example,EMP-06,Operaciones,Básica web (O365 E1),10.0,1,Etapa 2
+USR-0735,usuario0735@logistica.vertice.example,EMP-06,Operaciones,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-0736,usuario0736@logistica.vertice.example,EMP-06,TI & Datos,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0737,usuario0737@logistica.vertice.example,EMP-06,Producción,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0738,usuario0738@logistica.vertice.example,EMP-06,Comercial,Premium + Power BI (M365 E5),57.0,1,Etapa 2
+USR-0739,usuario0739@logistica.vertice.example,EMP-06,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0740,usuario0740@logistica.vertice.example,EMP-06,Producción,Básica web (O365 E1),10.0,1,Etapa 2
+USR-0741,usuario0741@nutricion.vertice.example,EMP-07,TI & Datos,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0742,usuario0742@nutricion.vertice.example,EMP-07,Comercial,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-0743,usuario0743@nutricion.vertice.example,EMP-07,Finanzas,Premium + Power BI (M365 E5),57.0,1,Etapa 2
+USR-0744,usuario0744@nutricion.vertice.example,EMP-07,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0745,usuario0745@nutricion.vertice.example,EMP-07,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0746,usuario0746@nutricion.vertice.example,EMP-07,Finanzas,Básica web (O365 E1),10.0,1,Etapa 2
+USR-0747,usuario0747@nutricion.vertice.example,EMP-07,Comercial,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0748,usuario0748@nutricion.vertice.example,EMP-07,Comercial,Básica web (O365 E1),10.0,1,Etapa 2
+USR-0749,usuario0749@nutricion.vertice.example,EMP-07,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0750,usuario0750@nutricion.vertice.example,EMP-07,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0751,usuario0751@nutricion.vertice.example,EMP-07,Calidad,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0752,usuario0752@nutricion.vertice.example,EMP-07,Calidad,Básica web (O365 E1),10.0,1,Etapa 2
+USR-0753,usuario0753@nutricion.vertice.example,EMP-07,Comercial,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-0754,usuario0754@nutricion.vertice.example,EMP-07,Finanzas,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-0755,usuario0755@nutricion.vertice.example,EMP-07,Calidad,Premium + Power BI (M365 E5),57.0,1,Etapa 2
+USR-0756,usuario0756@nutricion.vertice.example,EMP-07,Producción,Básica web (O365 E1),10.0,1,Etapa 2
+USR-0757,usuario0757@nutricion.vertice.example,EMP-07,TI & Datos,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0758,usuario0758@nutricion.vertice.example,EMP-07,Calidad,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0759,usuario0759@nutricion.vertice.example,EMP-07,Comercial,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-0760,usuario0760@nutricion.vertice.example,EMP-07,Operaciones,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-0761,usuario0761@nutricion.vertice.example,EMP-07,Calidad,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0762,usuario0762@nutricion.vertice.example,EMP-07,Logística,Básica web (O365 E1),10.0,1,Etapa 2
+USR-0763,usuario0763@nutricion.vertice.example,EMP-07,TI & Datos,Premium + Power BI (M365 E5),57.0,1,Etapa 2
+USR-0764,usuario0764@nutricion.vertice.example,EMP-07,Calidad,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0765,usuario0765@nutricion.vertice.example,EMP-07,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0766,usuario0766@nutricion.vertice.example,EMP-07,Producción,Básica web (O365 E1),10.0,1,Etapa 2
+USR-0767,usuario0767@nutricion.vertice.example,EMP-07,Talento Humano,Básica web (O365 E1),10.0,1,Etapa 2
+USR-0768,usuario0768@nutricion.vertice.example,EMP-07,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0769,usuario0769@nutricion.vertice.example,EMP-07,Comercial,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0770,usuario0770@nutricion.vertice.example,EMP-07,TI & Datos,Básica web (O365 E1),10.0,1,Etapa 2
+USR-0771,usuario0771@nutricion.vertice.example,EMP-07,Producción,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-0772,usuario0772@nutricion.vertice.example,EMP-07,Calidad,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0773,usuario0773@nutricion.vertice.example,EMP-07,Calidad,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0774,usuario0774@nutricion.vertice.example,EMP-07,Logística,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0775,usuario0775@nutricion.vertice.example,EMP-07,Calidad,Básica web (O365 E1),10.0,1,Etapa 2
+USR-0776,usuario0776@nutricion.vertice.example,EMP-07,Finanzas,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-0777,usuario0777@nutricion.vertice.example,EMP-07,TI & Datos,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-0778,usuario0778@nutricion.vertice.example,EMP-07,Calidad,Básica web (O365 E1),10.0,1,Etapa 2
+USR-0779,usuario0779@nutricion.vertice.example,EMP-07,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0780,usuario0780@nutricion.vertice.example,EMP-07,Calidad,Básica web (O365 E1),10.0,1,Etapa 2
+USR-0781,usuario0781@nutricion.vertice.example,EMP-07,Talento Humano,Premium + Power BI (M365 E5),57.0,1,Etapa 2
+USR-0782,usuario0782@nutricion.vertice.example,EMP-07,Calidad,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0783,usuario0783@nutricion.vertice.example,EMP-07,Talento Humano,Premium + Power BI (M365 E5),57.0,1,Etapa 2
+USR-0784,usuario0784@nutricion.vertice.example,EMP-07,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0785,usuario0785@nutricion.vertice.example,EMP-07,Producción,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-0786,usuario0786@nutricion.vertice.example,EMP-07,Logística,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-0787,usuario0787@nutricion.vertice.example,EMP-07,TI & Datos,Básica web (O365 E1),10.0,1,Etapa 2
+USR-0788,usuario0788@nutricion.vertice.example,EMP-07,Talento Humano,Básica web (O365 E1),10.0,1,Etapa 2
+USR-0789,usuario0789@nutricion.vertice.example,EMP-07,Operaciones,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-0790,usuario0790@nutricion.vertice.example,EMP-07,TI & Datos,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0791,usuario0791@nutricion.vertice.example,EMP-07,Comercial,Básica web (O365 E1),10.0,1,Etapa 2
+USR-0792,usuario0792@nutricion.vertice.example,EMP-07,Calidad,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0793,usuario0793@nutricion.vertice.example,EMP-07,Calidad,Básica web (O365 E1),10.0,1,Etapa 2
+USR-0794,usuario0794@nutricion.vertice.example,EMP-07,TI & Datos,Premium + Power BI (M365 E5),57.0,1,Etapa 2
+USR-0795,usuario0795@nutricion.vertice.example,EMP-07,Comercial,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0796,usuario0796@nutricion.vertice.example,EMP-07,Comercial,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0797,usuario0797@nutricion.vertice.example,EMP-07,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0798,usuario0798@nutricion.vertice.example,EMP-07,Calidad,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0799,usuario0799@nutricion.vertice.example,EMP-07,Logística,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-0800,usuario0800@nutricion.vertice.example,EMP-07,Operaciones,Básica web (O365 E1),10.0,1,Etapa 2
+USR-0801,usuario0801@nutricion.vertice.example,EMP-07,TI & Datos,Premium + Power BI (M365 E5),57.0,1,Etapa 2
+USR-0802,usuario0802@nutricion.vertice.example,EMP-07,Operaciones,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0803,usuario0803@nutricion.vertice.example,EMP-07,Finanzas,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-0804,usuario0804@nutricion.vertice.example,EMP-07,Producción,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0805,usuario0805@nutricion.vertice.example,EMP-07,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0806,usuario0806@nutricion.vertice.example,EMP-07,Comercial,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0807,usuario0807@nutricion.vertice.example,EMP-07,TI & Datos,Básica web (O365 E1),10.0,1,Etapa 2
+USR-0808,usuario0808@nutricion.vertice.example,EMP-07,Talento Humano,Básica web (O365 E1),10.0,1,Etapa 2
+USR-0809,usuario0809@nutricion.vertice.example,EMP-07,Calidad,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-0810,usuario0810@nutricion.vertice.example,EMP-07,Comercial,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0811,usuario0811@nutricion.vertice.example,EMP-07,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0812,usuario0812@nutricion.vertice.example,EMP-07,Comercial,Básica web (O365 E1),10.0,1,Etapa 2
+USR-0813,usuario0813@nutricion.vertice.example,EMP-07,Calidad,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0814,usuario0814@nutricion.vertice.example,EMP-07,Operaciones,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-0815,usuario0815@nutricion.vertice.example,EMP-07,Producción,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-0816,usuario0816@nutricion.vertice.example,EMP-07,Finanzas,Básica web (O365 E1),10.0,1,Etapa 2
+USR-0817,usuario0817@nutricion.vertice.example,EMP-07,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0818,usuario0818@nutricion.vertice.example,EMP-07,Producción,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0819,usuario0819@nutricion.vertice.example,EMP-07,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0820,usuario0820@nutricion.vertice.example,EMP-07,Talento Humano,Premium + Power BI (M365 E5),57.0,1,Etapa 2
+USR-0821,usuario0821@nutricion.vertice.example,EMP-07,Calidad,Básica web (O365 E1),10.0,1,Etapa 2
+USR-0822,usuario0822@nutricion.vertice.example,EMP-07,Logística,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-0823,usuario0823@nutricion.vertice.example,EMP-07,Comercial,Premium + Power BI (M365 E5),57.0,1,Etapa 2
+USR-0824,usuario0824@nutricion.vertice.example,EMP-07,Talento Humano,Premium + Power BI (M365 E5),57.0,1,Etapa 2
+USR-0825,usuario0825@nutricion.vertice.example,EMP-07,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0826,usuario0826@nutricion.vertice.example,EMP-07,Finanzas,Premium + Power BI (M365 E5),57.0,1,Etapa 2
+USR-0827,usuario0827@nutricion.vertice.example,EMP-07,TI & Datos,Básica web (O365 E1),10.0,1,Etapa 2
+USR-0828,usuario0828@nutricion.vertice.example,EMP-07,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0829,usuario0829@nutricion.vertice.example,EMP-07,TI & Datos,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0830,usuario0830@nutricion.vertice.example,EMP-07,TI & Datos,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0831,usuario0831@nutricion.vertice.example,EMP-07,Calidad,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-0832,usuario0832@nutricion.vertice.example,EMP-07,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0833,usuario0833@nutricion.vertice.example,EMP-07,TI & Datos,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0834,usuario0834@nutricion.vertice.example,EMP-07,Calidad,Básica web (O365 E1),10.0,1,Etapa 2
+USR-0835,usuario0835@nutricion.vertice.example,EMP-07,Finanzas,Premium + Power BI (M365 E5),57.0,1,Etapa 2
+USR-0836,usuario0836@nutricion.vertice.example,EMP-07,Producción,Básica web (O365 E1),10.0,1,Etapa 2
+USR-0837,usuario0837@nutricion.vertice.example,EMP-07,Calidad,Básica web (O365 E1),10.0,1,Etapa 2
+USR-0838,usuario0838@nutricion.vertice.example,EMP-07,Operaciones,Básica web (O365 E1),10.0,1,Etapa 2
+USR-0839,usuario0839@nutricion.vertice.example,EMP-07,Comercial,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0840,usuario0840@nutricion.vertice.example,EMP-07,Comercial,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0841,usuario0841@nutricion.vertice.example,EMP-07,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0842,usuario0842@nutricion.vertice.example,EMP-07,Operaciones,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-0843,usuario0843@nutricion.vertice.example,EMP-07,Calidad,Premium + Power BI (M365 E5),57.0,1,Etapa 2
+USR-0844,usuario0844@nutricion.vertice.example,EMP-07,Operaciones,Premium + Power BI (M365 E5),57.0,1,Etapa 2
+USR-0845,usuario0845@nutricion.vertice.example,EMP-07,Operaciones,Básica web (O365 E1),10.0,1,Etapa 2
+USR-0846,usuario0846@nutricion.vertice.example,EMP-07,Talento Humano,Básica web (O365 E1),10.0,1,Etapa 2
+USR-0847,usuario0847@nutricion.vertice.example,EMP-07,Operaciones,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-0848,usuario0848@nutricion.vertice.example,EMP-07,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0849,usuario0849@nutricion.vertice.example,EMP-07,Calidad,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0850,usuario0850@nutricion.vertice.example,EMP-07,TI & Datos,Premium + Power BI (M365 E5),57.0,1,Etapa 2
+USR-0851,usuario0851@nutricion.vertice.example,EMP-07,Talento Humano,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-0852,usuario0852@nutricion.vertice.example,EMP-07,Logística,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-0853,usuario0853@nutricion.vertice.example,EMP-07,Logística,Básica web (O365 E1),10.0,1,Etapa 2
+USR-0854,usuario0854@nutricion.vertice.example,EMP-07,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0855,usuario0855@nutricion.vertice.example,EMP-07,Producción,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-0856,usuario0856@nutricion.vertice.example,EMP-07,Operaciones,Básica web (O365 E1),10.0,1,Etapa 2
+USR-0857,usuario0857@nutricion.vertice.example,EMP-07,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0858,usuario0858@nutricion.vertice.example,EMP-07,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0859,usuario0859@nutricion.vertice.example,EMP-07,Calidad,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-0860,usuario0860@nutricion.vertice.example,EMP-07,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0861,usuario0861@nutricion.vertice.example,EMP-07,Comercial,Básica web (O365 E1),10.0,1,Etapa 2
+USR-0862,usuario0862@nutricion.vertice.example,EMP-07,TI & Datos,Básica web (O365 E1),10.0,1,Etapa 2
+USR-0863,usuario0863@nutricion.vertice.example,EMP-07,Producción,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0864,usuario0864@nutricion.vertice.example,EMP-07,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0865,usuario0865@nutricion.vertice.example,EMP-07,Operaciones,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-0866,usuario0866@nutricion.vertice.example,EMP-07,Talento Humano,Básica web (O365 E1),10.0,1,Etapa 2
+USR-0867,usuario0867@nutricion.vertice.example,EMP-07,Comercial,Básica web (O365 E1),10.0,1,Etapa 2
+USR-0868,usuario0868@nutricion.vertice.example,EMP-07,Operaciones,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-0869,usuario0869@nutricion.vertice.example,EMP-07,Operaciones,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-0870,usuario0870@nutricion.vertice.example,EMP-07,TI & Datos,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0871,usuario0871@distribucion.vertice.example,EMP-08,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0872,usuario0872@distribucion.vertice.example,EMP-08,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0873,usuario0873@distribucion.vertice.example,EMP-08,Calidad,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-0874,usuario0874@distribucion.vertice.example,EMP-08,Operaciones,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-0875,usuario0875@distribucion.vertice.example,EMP-08,Producción,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-0876,usuario0876@distribucion.vertice.example,EMP-08,Logística,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0877,usuario0877@distribucion.vertice.example,EMP-08,TI & Datos,Premium + Power BI (M365 E5),57.0,1,Etapa 2
+USR-0878,usuario0878@distribucion.vertice.example,EMP-08,TI & Datos,Básica web (O365 E1),10.0,1,Etapa 2
+USR-0879,usuario0879@distribucion.vertice.example,EMP-08,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0880,usuario0880@distribucion.vertice.example,EMP-08,Comercial,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0881,usuario0881@distribucion.vertice.example,EMP-08,Operaciones,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-0882,usuario0882@distribucion.vertice.example,EMP-08,TI & Datos,Básica web (O365 E1),10.0,1,Etapa 2
+USR-0883,usuario0883@distribucion.vertice.example,EMP-08,Producción,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-0884,usuario0884@distribucion.vertice.example,EMP-08,Calidad,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-0885,usuario0885@distribucion.vertice.example,EMP-08,Comercial,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0886,usuario0886@distribucion.vertice.example,EMP-08,Talento Humano,Premium + Power BI (M365 E5),57.0,1,Etapa 2
+USR-0887,usuario0887@distribucion.vertice.example,EMP-08,Operaciones,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-0888,usuario0888@distribucion.vertice.example,EMP-08,Logística,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-0889,usuario0889@distribucion.vertice.example,EMP-08,TI & Datos,Premium + Power BI (M365 E5),57.0,1,Etapa 2
+USR-0890,usuario0890@distribucion.vertice.example,EMP-08,Operaciones,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0891,usuario0891@distribucion.vertice.example,EMP-08,Logística,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-0892,usuario0892@distribucion.vertice.example,EMP-08,Comercial,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-0893,usuario0893@distribucion.vertice.example,EMP-08,Producción,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0894,usuario0894@distribucion.vertice.example,EMP-08,Finanzas,Básica web (O365 E1),10.0,1,Etapa 2
+USR-0895,usuario0895@distribucion.vertice.example,EMP-08,Operaciones,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-0896,usuario0896@distribucion.vertice.example,EMP-08,Producción,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0897,usuario0897@distribucion.vertice.example,EMP-08,Comercial,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0898,usuario0898@distribucion.vertice.example,EMP-08,Logística,Básica web (O365 E1),10.0,1,Etapa 2
+USR-0899,usuario0899@distribucion.vertice.example,EMP-08,Calidad,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0900,usuario0900@distribucion.vertice.example,EMP-08,Comercial,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0901,usuario0901@distribucion.vertice.example,EMP-08,TI & Datos,Premium + Power BI (M365 E5),57.0,1,Etapa 2
+USR-0902,usuario0902@distribucion.vertice.example,EMP-08,Comercial,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-0903,usuario0903@distribucion.vertice.example,EMP-08,Calidad,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0904,usuario0904@distribucion.vertice.example,EMP-08,Logística,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-0905,usuario0905@distribucion.vertice.example,EMP-08,TI & Datos,Básica web (O365 E1),10.0,1,Etapa 2
+USR-0906,usuario0906@distribucion.vertice.example,EMP-08,Logística,Básica web (O365 E1),10.0,1,Etapa 2
+USR-0907,usuario0907@distribucion.vertice.example,EMP-08,Producción,Premium + Power BI (M365 E5),57.0,1,Etapa 2
+USR-0908,usuario0908@distribucion.vertice.example,EMP-08,TI & Datos,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0909,usuario0909@distribucion.vertice.example,EMP-08,Logística,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-0910,usuario0910@distribucion.vertice.example,EMP-08,Operaciones,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-0911,usuario0911@distribucion.vertice.example,EMP-08,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0912,usuario0912@distribucion.vertice.example,EMP-08,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0913,usuario0913@distribucion.vertice.example,EMP-08,Producción,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-0914,usuario0914@distribucion.vertice.example,EMP-08,TI & Datos,Premium + Power BI (M365 E5),57.0,1,Etapa 2
+USR-0915,usuario0915@distribucion.vertice.example,EMP-08,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0916,usuario0916@distribucion.vertice.example,EMP-08,Finanzas,Básica web (O365 E1),10.0,1,Etapa 2
+USR-0917,usuario0917@distribucion.vertice.example,EMP-08,Operaciones,Básica web (O365 E1),10.0,1,Etapa 2
+USR-0918,usuario0918@distribucion.vertice.example,EMP-08,Producción,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-0919,usuario0919@distribucion.vertice.example,EMP-08,Producción,Básica web (O365 E1),10.0,1,Etapa 2
+USR-0920,usuario0920@distribucion.vertice.example,EMP-08,TI & Datos,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0921,usuario0921@distribucion.vertice.example,EMP-08,Finanzas,Premium + Power BI (M365 E5),57.0,1,Etapa 2
+USR-0922,usuario0922@distribucion.vertice.example,EMP-08,Comercial,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0923,usuario0923@distribucion.vertice.example,EMP-08,Comercial,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-0924,usuario0924@distribucion.vertice.example,EMP-08,Logística,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-0925,usuario0925@distribucion.vertice.example,EMP-08,Logística,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0926,usuario0926@distribucion.vertice.example,EMP-08,TI & Datos,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0927,usuario0927@distribucion.vertice.example,EMP-08,Operaciones,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-0928,usuario0928@distribucion.vertice.example,EMP-08,Comercial,Premium + Power BI (M365 E5),57.0,1,Etapa 2
+USR-0929,usuario0929@distribucion.vertice.example,EMP-08,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0930,usuario0930@distribucion.vertice.example,EMP-08,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0931,usuario0931@distribucion.vertice.example,EMP-08,Operaciones,Premium + Power BI (M365 E5),57.0,1,Etapa 2
+USR-0932,usuario0932@distribucion.vertice.example,EMP-08,Comercial,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-0933,usuario0933@distribucion.vertice.example,EMP-08,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0934,usuario0934@distribucion.vertice.example,EMP-08,Calidad,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0935,usuario0935@distribucion.vertice.example,EMP-08,Finanzas,Premium + Power BI (M365 E5),57.0,1,Etapa 2
+USR-0936,usuario0936@distribucion.vertice.example,EMP-08,TI & Datos,Premium + Power BI (M365 E5),57.0,1,Etapa 2
+USR-0937,usuario0937@distribucion.vertice.example,EMP-08,Comercial,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0938,usuario0938@distribucion.vertice.example,EMP-08,TI & Datos,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-0939,usuario0939@distribucion.vertice.example,EMP-08,Producción,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-0940,usuario0940@distribucion.vertice.example,EMP-08,Talento Humano,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-0941,usuario0941@distribucion.vertice.example,EMP-08,Comercial,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0942,usuario0942@distribucion.vertice.example,EMP-08,Operaciones,Básica web (O365 E1),10.0,1,Etapa 2
+USR-0943,usuario0943@distribucion.vertice.example,EMP-08,TI & Datos,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0944,usuario0944@distribucion.vertice.example,EMP-08,Comercial,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0945,usuario0945@distribucion.vertice.example,EMP-08,Producción,Premium + Power BI (M365 E5),57.0,1,Etapa 2
+USR-0946,usuario0946@distribucion.vertice.example,EMP-08,Comercial,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0947,usuario0947@distribucion.vertice.example,EMP-08,Producción,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0948,usuario0948@distribucion.vertice.example,EMP-08,Logística,Premium + Power BI (M365 E5),57.0,1,Etapa 2
+USR-0949,usuario0949@distribucion.vertice.example,EMP-08,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0950,usuario0950@distribucion.vertice.example,EMP-08,Operaciones,Básica web (O365 E1),10.0,1,Etapa 2
+USR-0951,usuario0951@distribucion.vertice.example,EMP-08,Comercial,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0952,usuario0952@distribucion.vertice.example,EMP-08,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0953,usuario0953@distribucion.vertice.example,EMP-08,Talento Humano,Básica web (O365 E1),10.0,1,Etapa 2
+USR-0954,usuario0954@distribucion.vertice.example,EMP-08,Logística,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0955,usuario0955@distribucion.vertice.example,EMP-08,Logística,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-0956,usuario0956@distribucion.vertice.example,EMP-08,Logística,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0957,usuario0957@distribucion.vertice.example,EMP-08,Finanzas,Premium + Power BI (M365 E5),57.0,1,Etapa 2
+USR-0958,usuario0958@distribucion.vertice.example,EMP-08,Calidad,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-0959,usuario0959@distribucion.vertice.example,EMP-08,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0960,usuario0960@distribucion.vertice.example,EMP-08,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0961,usuario0961@distribucion.vertice.example,EMP-08,Operaciones,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-0962,usuario0962@distribucion.vertice.example,EMP-08,Logística,Básica web (O365 E1),10.0,1,Etapa 2
+USR-0963,usuario0963@distribucion.vertice.example,EMP-08,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0964,usuario0964@distribucion.vertice.example,EMP-08,Operaciones,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0965,usuario0965@distribucion.vertice.example,EMP-08,Finanzas,Básica web (O365 E1),10.0,1,Etapa 2
+USR-0966,usuario0966@distribucion.vertice.example,EMP-08,Comercial,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0967,usuario0967@distribucion.vertice.example,EMP-08,Finanzas,Básica web (O365 E1),10.0,1,Etapa 2
+USR-0968,usuario0968@distribucion.vertice.example,EMP-08,TI & Datos,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-0969,usuario0969@distribucion.vertice.example,EMP-08,Calidad,Básica web (O365 E1),10.0,1,Etapa 2
+USR-0970,usuario0970@distribucion.vertice.example,EMP-08,Finanzas,Premium + Power BI (M365 E5),57.0,1,Etapa 2
+USR-0971,usuario0971@distribucion.vertice.example,EMP-08,Calidad,Básica web (O365 E1),10.0,1,Etapa 2
+USR-0972,usuario0972@distribucion.vertice.example,EMP-08,Comercial,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-0973,usuario0973@distribucion.vertice.example,EMP-08,Calidad,Básica web (O365 E1),10.0,1,Etapa 2
+USR-0974,usuario0974@distribucion.vertice.example,EMP-08,Comercial,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0975,usuario0975@distribucion.vertice.example,EMP-08,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0976,usuario0976@distribucion.vertice.example,EMP-08,Producción,Básica web (O365 E1),10.0,1,Etapa 2
+USR-0977,usuario0977@distribucion.vertice.example,EMP-08,Operaciones,Básica web (O365 E1),10.0,1,Etapa 2
+USR-0978,usuario0978@distribucion.vertice.example,EMP-08,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0979,usuario0979@distribucion.vertice.example,EMP-08,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0980,usuario0980@distribucion.vertice.example,EMP-08,Finanzas,Básica web (O365 E1),10.0,1,Etapa 2
+USR-0981,usuario0981@distribucion.vertice.example,EMP-08,Comercial,Básica web (O365 E1),10.0,1,Etapa 2
+USR-0982,usuario0982@distribucion.vertice.example,EMP-08,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0983,usuario0983@distribucion.vertice.example,EMP-08,Operaciones,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-0984,usuario0984@distribucion.vertice.example,EMP-08,Calidad,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-0985,usuario0985@distribucion.vertice.example,EMP-08,Logística,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-0986,usuario0986@distribucion.vertice.example,EMP-08,Producción,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0987,usuario0987@distribucion.vertice.example,EMP-08,Comercial,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-0988,usuario0988@distribucion.vertice.example,EMP-08,Producción,Premium + Power BI (M365 E5),57.0,1,Etapa 2
+USR-0989,usuario0989@distribucion.vertice.example,EMP-08,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0990,usuario0990@distribucion.vertice.example,EMP-08,Comercial,Básica web (O365 E1),10.0,1,Etapa 2
+USR-0991,usuario0991@distribucion.vertice.example,EMP-08,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0992,usuario0992@distribucion.vertice.example,EMP-08,Talento Humano,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-0993,usuario0993@distribucion.vertice.example,EMP-08,Talento Humano,Básica web (O365 E1),10.0,1,Etapa 2
+USR-0994,usuario0994@distribucion.vertice.example,EMP-08,Comercial,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0995,usuario0995@distribucion.vertice.example,EMP-08,Comercial,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0996,usuario0996@caribe.vertice.example,EMP-09,Operaciones,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-0997,usuario0997@caribe.vertice.example,EMP-09,Calidad,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0998,usuario0998@caribe.vertice.example,EMP-09,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-0999,usuario0999@caribe.vertice.example,EMP-09,Comercial,Básica web (O365 E1),10.0,1,Etapa 2
+USR-1000,usuario1000@caribe.vertice.example,EMP-09,TI & Datos,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-1001,usuario1001@caribe.vertice.example,EMP-09,Talento Humano,Básica web (O365 E1),10.0,1,Etapa 2
+USR-1002,usuario1002@caribe.vertice.example,EMP-09,Operaciones,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-1003,usuario1003@caribe.vertice.example,EMP-09,TI & Datos,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-1004,usuario1004@caribe.vertice.example,EMP-09,Operaciones,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-1005,usuario1005@caribe.vertice.example,EMP-09,Calidad,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-1006,usuario1006@caribe.vertice.example,EMP-09,Producción,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-1007,usuario1007@caribe.vertice.example,EMP-09,Comercial,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-1008,usuario1008@caribe.vertice.example,EMP-09,Talento Humano,Básica web (O365 E1),10.0,1,Etapa 2
+USR-1009,usuario1009@caribe.vertice.example,EMP-09,Operaciones,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-1010,usuario1010@caribe.vertice.example,EMP-09,Calidad,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-1011,usuario1011@caribe.vertice.example,EMP-09,Finanzas,Premium + Power BI (M365 E5),57.0,1,Etapa 2
+USR-1012,usuario1012@caribe.vertice.example,EMP-09,Calidad,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-1013,usuario1013@caribe.vertice.example,EMP-09,Producción,Básica web (O365 E1),10.0,1,Etapa 2
+USR-1014,usuario1014@caribe.vertice.example,EMP-09,Producción,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-1015,usuario1015@caribe.vertice.example,EMP-09,Producción,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-1016,usuario1016@caribe.vertice.example,EMP-09,Producción,Básica web (O365 E1),10.0,1,Etapa 2
+USR-1017,usuario1017@caribe.vertice.example,EMP-09,Calidad,Básica web (O365 E1),10.0,1,Etapa 2
+USR-1018,usuario1018@caribe.vertice.example,EMP-09,Operaciones,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-1019,usuario1019@caribe.vertice.example,EMP-09,Producción,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-1020,usuario1020@caribe.vertice.example,EMP-09,Operaciones,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-1021,usuario1021@caribe.vertice.example,EMP-09,Producción,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-1022,usuario1022@caribe.vertice.example,EMP-09,Logística,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-1023,usuario1023@caribe.vertice.example,EMP-09,Producción,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-1024,usuario1024@caribe.vertice.example,EMP-09,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-1025,usuario1025@caribe.vertice.example,EMP-09,Operaciones,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-1026,usuario1026@caribe.vertice.example,EMP-09,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-1027,usuario1027@caribe.vertice.example,EMP-09,Comercial,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-1028,usuario1028@caribe.vertice.example,EMP-09,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-1029,usuario1029@caribe.vertice.example,EMP-09,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-1030,usuario1030@caribe.vertice.example,EMP-09,Logística,Básica web (O365 E1),10.0,1,Etapa 2
+USR-1031,usuario1031@caribe.vertice.example,EMP-09,Operaciones,Básica web (O365 E1),10.0,1,Etapa 2
+USR-1032,usuario1032@caribe.vertice.example,EMP-09,TI & Datos,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-1033,usuario1033@caribe.vertice.example,EMP-09,Talento Humano,Premium + Power BI (M365 E5),57.0,1,Etapa 2
+USR-1034,usuario1034@caribe.vertice.example,EMP-09,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-1035,usuario1035@caribe.vertice.example,EMP-09,Producción,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-1036,usuario1036@caribe.vertice.example,EMP-09,Logística,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-1037,usuario1037@caribe.vertice.example,EMP-09,Operaciones,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-1038,usuario1038@caribe.vertice.example,EMP-09,Finanzas,Premium + Power BI (M365 E5),57.0,1,Etapa 2
+USR-1039,usuario1039@caribe.vertice.example,EMP-09,Logística,Básica web (O365 E1),10.0,1,Etapa 2
+USR-1040,usuario1040@caribe.vertice.example,EMP-09,Calidad,Premium + Power BI (M365 E5),57.0,1,Etapa 2
+USR-1041,usuario1041@caribe.vertice.example,EMP-09,Calidad,Básica web (O365 E1),10.0,1,Etapa 2
+USR-1042,usuario1042@caribe.vertice.example,EMP-09,Comercial,Premium + Power BI (M365 E5),57.0,1,Etapa 2
+USR-1043,usuario1043@caribe.vertice.example,EMP-09,TI & Datos,Básica web (O365 E1),10.0,1,Etapa 2
+USR-1044,usuario1044@caribe.vertice.example,EMP-09,Logística,Básica web (O365 E1),10.0,1,Etapa 2
+USR-1045,usuario1045@caribe.vertice.example,EMP-09,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-1046,usuario1046@caribe.vertice.example,EMP-09,TI & Datos,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-1047,usuario1047@caribe.vertice.example,EMP-09,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-1048,usuario1048@caribe.vertice.example,EMP-09,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-1049,usuario1049@caribe.vertice.example,EMP-09,Logística,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-1050,usuario1050@caribe.vertice.example,EMP-09,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-1051,usuario1051@caribe.vertice.example,EMP-09,Talento Humano,Básica web (O365 E1),10.0,1,Etapa 2
+USR-1052,usuario1052@caribe.vertice.example,EMP-09,Producción,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-1053,usuario1053@caribe.vertice.example,EMP-09,Operaciones,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-1054,usuario1054@caribe.vertice.example,EMP-09,Producción,Básica web (O365 E1),10.0,1,Etapa 2
+USR-1055,usuario1055@caribe.vertice.example,EMP-09,Calidad,Básica web (O365 E1),10.0,1,Etapa 2
+USR-1056,usuario1056@caribe.vertice.example,EMP-09,Finanzas,Básica web (O365 E1),10.0,1,Etapa 2
+USR-1057,usuario1057@caribe.vertice.example,EMP-09,Talento Humano,Básica web (O365 E1),10.0,1,Etapa 2
+USR-1058,usuario1058@caribe.vertice.example,EMP-09,TI & Datos,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-1059,usuario1059@caribe.vertice.example,EMP-09,Calidad,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-1060,usuario1060@caribe.vertice.example,EMP-09,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-1061,usuario1061@caribe.vertice.example,EMP-09,Producción,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-1062,usuario1062@caribe.vertice.example,EMP-09,Calidad,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-1063,usuario1063@caribe.vertice.example,EMP-09,Logística,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-1064,usuario1064@caribe.vertice.example,EMP-09,Finanzas,Básica web (O365 E1),10.0,1,Etapa 2
+USR-1065,usuario1065@caribe.vertice.example,EMP-09,TI & Datos,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-1066,usuario1066@caribe.vertice.example,EMP-09,Talento Humano,Básica web (O365 E1),10.0,1,Etapa 2
+USR-1067,usuario1067@caribe.vertice.example,EMP-09,Comercial,Básica web (O365 E1),10.0,1,Etapa 2
+USR-1068,usuario1068@caribe.vertice.example,EMP-09,TI & Datos,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-1069,usuario1069@caribe.vertice.example,EMP-09,Finanzas,Básica web (O365 E1),10.0,1,Etapa 2
+USR-1070,usuario1070@caribe.vertice.example,EMP-09,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-1071,usuario1071@caribe.vertice.example,EMP-09,Producción,Básica web (O365 E1),10.0,1,Etapa 2
+USR-1072,usuario1072@caribe.vertice.example,EMP-09,Talento Humano,Básica web (O365 E1),10.0,1,Etapa 2
+USR-1073,usuario1073@caribe.vertice.example,EMP-09,Calidad,Básica web (O365 E1),10.0,1,Etapa 2
+USR-1074,usuario1074@caribe.vertice.example,EMP-09,Calidad,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-1075,usuario1075@caribe.vertice.example,EMP-09,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-1076,usuario1076@caribe.vertice.example,EMP-09,Logística,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-1077,usuario1077@caribe.vertice.example,EMP-09,Logística,Básica web (O365 E1),10.0,1,Etapa 2
+USR-1078,usuario1078@caribe.vertice.example,EMP-09,Finanzas,Premium + Power BI (M365 E5),57.0,1,Etapa 2
+USR-1079,usuario1079@caribe.vertice.example,EMP-09,Logística,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-1080,usuario1080@caribe.vertice.example,EMP-09,Operaciones,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-1081,usuario1081@caribe.vertice.example,EMP-09,Comercial,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-1082,usuario1082@caribe.vertice.example,EMP-09,Logística,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-1083,usuario1083@caribe.vertice.example,EMP-09,Talento Humano,Premium + Power BI (M365 E5),57.0,1,Etapa 2
+USR-1084,usuario1084@caribe.vertice.example,EMP-09,Producción,Básica web (O365 E1),10.0,1,Etapa 2
+USR-1085,usuario1085@caribe.vertice.example,EMP-09,Calidad,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-1086,usuario1086@caribe.vertice.example,EMP-09,Calidad,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-1087,usuario1087@caribe.vertice.example,EMP-09,Producción,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-1088,usuario1088@caribe.vertice.example,EMP-09,Operaciones,Premium + Power BI (M365 E5),57.0,1,Etapa 2
+USR-1089,usuario1089@caribe.vertice.example,EMP-09,Logística,Básica web (O365 E1),10.0,1,Etapa 2
+USR-1090,usuario1090@caribe.vertice.example,EMP-09,Logística,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-1091,usuario1091@caribe.vertice.example,EMP-09,Operaciones,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-1092,usuario1092@caribe.vertice.example,EMP-09,TI & Datos,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-1093,usuario1093@caribe.vertice.example,EMP-09,Producción,Básica web (O365 E1),10.0,1,Etapa 2
+USR-1094,usuario1094@caribe.vertice.example,EMP-09,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-1095,usuario1095@caribe.vertice.example,EMP-09,TI & Datos,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-1096,usuario1096@caribe.vertice.example,EMP-09,TI & Datos,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-1097,usuario1097@caribe.vertice.example,EMP-09,Finanzas,Básica web (O365 E1),10.0,1,Etapa 2
+USR-1098,usuario1098@caribe.vertice.example,EMP-09,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-1099,usuario1099@caribe.vertice.example,EMP-09,Operaciones,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-1100,usuario1100@caribe.vertice.example,EMP-09,TI & Datos,Premium + Power BI (M365 E5),57.0,1,Etapa 2
+USR-1101,usuario1101@pacifico.vertice.example,EMP-10,Calidad,Premium + Power BI (M365 E5),57.0,1,Etapa 2
+USR-1102,usuario1102@pacifico.vertice.example,EMP-10,TI & Datos,Básica web (O365 E1),10.0,1,Etapa 2
+USR-1103,usuario1103@pacifico.vertice.example,EMP-10,Logística,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-1104,usuario1104@pacifico.vertice.example,EMP-10,Operaciones,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-1105,usuario1105@pacifico.vertice.example,EMP-10,Finanzas,Premium + Power BI (M365 E5),57.0,1,Etapa 2
+USR-1106,usuario1106@pacifico.vertice.example,EMP-10,Comercial,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-1107,usuario1107@pacifico.vertice.example,EMP-10,Finanzas,Básica web (O365 E1),10.0,1,Etapa 2
+USR-1108,usuario1108@pacifico.vertice.example,EMP-10,TI & Datos,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-1109,usuario1109@pacifico.vertice.example,EMP-10,Producción,Básica web (O365 E1),10.0,1,Etapa 2
+USR-1110,usuario1110@pacifico.vertice.example,EMP-10,Producción,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-1111,usuario1111@pacifico.vertice.example,EMP-10,Talento Humano,Básica web (O365 E1),10.0,1,Etapa 2
+USR-1112,usuario1112@pacifico.vertice.example,EMP-10,Talento Humano,Premium + Power BI (M365 E5),57.0,1,Etapa 2
+USR-1113,usuario1113@pacifico.vertice.example,EMP-10,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-1114,usuario1114@pacifico.vertice.example,EMP-10,Producción,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-1115,usuario1115@pacifico.vertice.example,EMP-10,TI & Datos,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-1116,usuario1116@pacifico.vertice.example,EMP-10,Finanzas,Premium + Power BI (M365 E5),57.0,1,Etapa 2
+USR-1117,usuario1117@pacifico.vertice.example,EMP-10,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-1118,usuario1118@pacifico.vertice.example,EMP-10,Finanzas,Básica web (O365 E1),10.0,1,Etapa 2
+USR-1119,usuario1119@pacifico.vertice.example,EMP-10,TI & Datos,Premium + Power BI (M365 E5),57.0,1,Etapa 2
+USR-1120,usuario1120@pacifico.vertice.example,EMP-10,Producción,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-1121,usuario1121@pacifico.vertice.example,EMP-10,Calidad,Básica web (O365 E1),10.0,1,Etapa 2
+USR-1122,usuario1122@pacifico.vertice.example,EMP-10,Producción,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-1123,usuario1123@pacifico.vertice.example,EMP-10,Logística,Básica web (O365 E1),10.0,1,Etapa 2
+USR-1124,usuario1124@pacifico.vertice.example,EMP-10,Producción,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-1125,usuario1125@pacifico.vertice.example,EMP-10,Producción,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-1126,usuario1126@pacifico.vertice.example,EMP-10,Comercial,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-1127,usuario1127@pacifico.vertice.example,EMP-10,Calidad,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-1128,usuario1128@pacifico.vertice.example,EMP-10,Producción,Básica web (O365 E1),10.0,1,Etapa 2
+USR-1129,usuario1129@pacifico.vertice.example,EMP-10,Comercial,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-1130,usuario1130@pacifico.vertice.example,EMP-10,Logística,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-1131,usuario1131@pacifico.vertice.example,EMP-10,TI & Datos,Premium + Power BI (M365 E5),57.0,1,Etapa 2
+USR-1132,usuario1132@pacifico.vertice.example,EMP-10,Operaciones,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-1133,usuario1133@pacifico.vertice.example,EMP-10,Logística,Básica web (O365 E1),10.0,1,Etapa 2
+USR-1134,usuario1134@pacifico.vertice.example,EMP-10,Calidad,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-1135,usuario1135@pacifico.vertice.example,EMP-10,Operaciones,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-1136,usuario1136@pacifico.vertice.example,EMP-10,Calidad,Premium + Power BI (M365 E5),57.0,1,Etapa 2
+USR-1137,usuario1137@pacifico.vertice.example,EMP-10,Producción,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-1138,usuario1138@pacifico.vertice.example,EMP-10,Operaciones,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-1139,usuario1139@pacifico.vertice.example,EMP-10,Operaciones,Básica web (O365 E1),10.0,1,Etapa 2
+USR-1140,usuario1140@pacifico.vertice.example,EMP-10,Calidad,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-1141,usuario1141@pacifico.vertice.example,EMP-10,Operaciones,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-1142,usuario1142@pacifico.vertice.example,EMP-10,Logística,Básica web (O365 E1),10.0,1,Etapa 2
+USR-1143,usuario1143@pacifico.vertice.example,EMP-10,Calidad,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-1144,usuario1144@pacifico.vertice.example,EMP-10,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-1145,usuario1145@pacifico.vertice.example,EMP-10,Producción,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-1146,usuario1146@pacifico.vertice.example,EMP-10,Producción,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-1147,usuario1147@pacifico.vertice.example,EMP-10,Comercial,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-1148,usuario1148@pacifico.vertice.example,EMP-10,Producción,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-1149,usuario1149@pacifico.vertice.example,EMP-10,Logística,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-1150,usuario1150@pacifico.vertice.example,EMP-10,Logística,Básica web (O365 E1),10.0,1,Etapa 2
+USR-1151,usuario1151@pacifico.vertice.example,EMP-10,Comercial,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-1152,usuario1152@pacifico.vertice.example,EMP-10,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-1153,usuario1153@pacifico.vertice.example,EMP-10,Operaciones,Básica web (O365 E1),10.0,1,Etapa 2
+USR-1154,usuario1154@pacifico.vertice.example,EMP-10,Calidad,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-1155,usuario1155@pacifico.vertice.example,EMP-10,Producción,Premium + Power BI (M365 E5),57.0,1,Etapa 2
+USR-1156,usuario1156@pacifico.vertice.example,EMP-10,Operaciones,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-1157,usuario1157@pacifico.vertice.example,EMP-10,Calidad,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-1158,usuario1158@pacifico.vertice.example,EMP-10,Calidad,Básica web (O365 E1),10.0,1,Etapa 2
+USR-1159,usuario1159@pacifico.vertice.example,EMP-10,TI & Datos,Premium + Power BI (M365 E5),57.0,1,Etapa 2
+USR-1160,usuario1160@pacifico.vertice.example,EMP-10,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-1161,usuario1161@pacifico.vertice.example,EMP-10,Producción,Básica web (O365 E1),10.0,1,Etapa 2
+USR-1162,usuario1162@pacifico.vertice.example,EMP-10,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-1163,usuario1163@pacifico.vertice.example,EMP-10,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-1164,usuario1164@pacifico.vertice.example,EMP-10,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-1165,usuario1165@pacifico.vertice.example,EMP-10,Producción,Básica web (O365 E1),10.0,1,Etapa 2
+USR-1166,usuario1166@pacifico.vertice.example,EMP-10,Operaciones,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-1167,usuario1167@pacifico.vertice.example,EMP-10,TI & Datos,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-1168,usuario1168@pacifico.vertice.example,EMP-10,Logística,Básica web (O365 E1),10.0,1,Etapa 2
+USR-1169,usuario1169@pacifico.vertice.example,EMP-10,Comercial,Premium + Power BI (M365 E5),57.0,1,Etapa 2
+USR-1170,usuario1170@pacifico.vertice.example,EMP-10,Producción,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-1171,usuario1171@pacifico.vertice.example,EMP-10,Comercial,Básica web (O365 E1),10.0,1,Etapa 2
+USR-1172,usuario1172@pacifico.vertice.example,EMP-10,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-1173,usuario1173@pacifico.vertice.example,EMP-10,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-1174,usuario1174@pacifico.vertice.example,EMP-10,Producción,Premium + Power BI (M365 E5),57.0,1,Etapa 2
+USR-1175,usuario1175@pacifico.vertice.example,EMP-10,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-1176,usuario1176@pacifico.vertice.example,EMP-10,TI & Datos,Básica web (O365 E1),10.0,1,Etapa 2
+USR-1177,usuario1177@pacifico.vertice.example,EMP-10,Producción,Básica web (O365 E1),10.0,1,Etapa 2
+USR-1178,usuario1178@pacifico.vertice.example,EMP-10,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-1179,usuario1179@pacifico.vertice.example,EMP-10,Logística,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-1180,usuario1180@pacifico.vertice.example,EMP-10,Comercial,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-1181,usuario1181@pacifico.vertice.example,EMP-10,TI & Datos,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-1182,usuario1182@pacifico.vertice.example,EMP-10,Producción,Básica web (O365 E1),10.0,1,Etapa 2
+USR-1183,usuario1183@pacifico.vertice.example,EMP-10,Comercial,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-1184,usuario1184@pacifico.vertice.example,EMP-10,Talento Humano,Premium + Power BI (M365 E5),57.0,1,Etapa 2
+USR-1185,usuario1185@pacifico.vertice.example,EMP-10,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-1186,usuario1186@pacifico.vertice.example,EMP-10,Calidad,Premium + Power BI (M365 E5),57.0,1,Etapa 2
+USR-1187,usuario1187@pacifico.vertice.example,EMP-10,Comercial,Básica web (O365 E1),10.0,1,Etapa 2
+USR-1188,usuario1188@pacifico.vertice.example,EMP-10,Operaciones,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-1189,usuario1189@pacifico.vertice.example,EMP-10,TI & Datos,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-1190,usuario1190@pacifico.vertice.example,EMP-10,Comercial,Básica web (O365 E1),10.0,1,Etapa 2
+USR-1191,usuario1191@pacifico.vertice.example,EMP-10,Producción,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-1192,usuario1192@pacifico.vertice.example,EMP-10,TI & Datos,Premium + Power BI (M365 E5),57.0,1,Etapa 2
+USR-1193,usuario1193@pacifico.vertice.example,EMP-10,Calidad,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-1194,usuario1194@pacifico.vertice.example,EMP-10,Comercial,Básica web (O365 E1),10.0,1,Etapa 2
+USR-1195,usuario1195@pacifico.vertice.example,EMP-10,Comercial,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-1196,usuario1196@pacifico.vertice.example,EMP-10,Comercial,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-1197,usuario1197@pacifico.vertice.example,EMP-10,Producción,Solo correo web (Exchange P1),4.0,0,Etapa 2
+USR-1198,usuario1198@pacifico.vertice.example,EMP-10,Logística,Básica web (O365 E1),10.0,1,Etapa 2
+USR-1199,usuario1199@pacifico.vertice.example,EMP-10,Comercial,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-1200,usuario1200@pacifico.vertice.example,EMP-10,Calidad,Estándar escritorio (M365 E3),36.0,1,Etapa 2
+USR-1201,usuario1201@centro.vertice.example,EMP-11,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1202,usuario1202@centro.vertice.example,EMP-11,Calidad,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1203,usuario1203@centro.vertice.example,EMP-11,Talento Humano,Solo correo web (Exchange P1),4.0,0,Etapa 3
+USR-1204,usuario1204@centro.vertice.example,EMP-11,Logística,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1205,usuario1205@centro.vertice.example,EMP-11,TI & Datos,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1206,usuario1206@centro.vertice.example,EMP-11,Operaciones,Solo correo web (Exchange P1),4.0,0,Etapa 3
+USR-1207,usuario1207@centro.vertice.example,EMP-11,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1208,usuario1208@centro.vertice.example,EMP-11,Comercial,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1209,usuario1209@centro.vertice.example,EMP-11,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1210,usuario1210@centro.vertice.example,EMP-11,Logística,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1211,usuario1211@centro.vertice.example,EMP-11,Operaciones,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1212,usuario1212@centro.vertice.example,EMP-11,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1213,usuario1213@centro.vertice.example,EMP-11,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1214,usuario1214@centro.vertice.example,EMP-11,Comercial,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1215,usuario1215@centro.vertice.example,EMP-11,Calidad,Solo correo web (Exchange P1),4.0,0,Etapa 3
+USR-1216,usuario1216@centro.vertice.example,EMP-11,Logística,Solo correo web (Exchange P1),4.0,0,Etapa 3
+USR-1217,usuario1217@centro.vertice.example,EMP-11,Producción,Solo correo web (Exchange P1),4.0,0,Etapa 3
+USR-1218,usuario1218@centro.vertice.example,EMP-11,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1219,usuario1219@centro.vertice.example,EMP-11,TI & Datos,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1220,usuario1220@centro.vertice.example,EMP-11,Comercial,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1221,usuario1221@centro.vertice.example,EMP-11,Talento Humano,Premium + Power BI (M365 E5),57.0,1,Etapa 3
+USR-1222,usuario1222@centro.vertice.example,EMP-11,Operaciones,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1223,usuario1223@centro.vertice.example,EMP-11,Producción,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1224,usuario1224@centro.vertice.example,EMP-11,TI & Datos,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1225,usuario1225@centro.vertice.example,EMP-11,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1226,usuario1226@centro.vertice.example,EMP-11,Operaciones,Solo correo web (Exchange P1),4.0,0,Etapa 3
+USR-1227,usuario1227@centro.vertice.example,EMP-11,Comercial,Solo correo web (Exchange P1),4.0,0,Etapa 3
+USR-1228,usuario1228@centro.vertice.example,EMP-11,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1229,usuario1229@centro.vertice.example,EMP-11,Comercial,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1230,usuario1230@centro.vertice.example,EMP-11,Logística,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1231,usuario1231@centro.vertice.example,EMP-11,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1232,usuario1232@centro.vertice.example,EMP-11,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1233,usuario1233@centro.vertice.example,EMP-11,TI & Datos,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1234,usuario1234@centro.vertice.example,EMP-11,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1235,usuario1235@centro.vertice.example,EMP-11,TI & Datos,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1236,usuario1236@centro.vertice.example,EMP-11,Talento Humano,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1237,usuario1237@centro.vertice.example,EMP-11,Operaciones,Solo correo web (Exchange P1),4.0,0,Etapa 3
+USR-1238,usuario1238@centro.vertice.example,EMP-11,Finanzas,Premium + Power BI (M365 E5),57.0,1,Etapa 3
+USR-1239,usuario1239@centro.vertice.example,EMP-11,Operaciones,Solo correo web (Exchange P1),4.0,0,Etapa 3
+USR-1240,usuario1240@centro.vertice.example,EMP-11,Calidad,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1241,usuario1241@centro.vertice.example,EMP-11,TI & Datos,Premium + Power BI (M365 E5),57.0,1,Etapa 3
+USR-1242,usuario1242@centro.vertice.example,EMP-11,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1243,usuario1243@centro.vertice.example,EMP-11,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1244,usuario1244@centro.vertice.example,EMP-11,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1245,usuario1245@centro.vertice.example,EMP-11,Producción,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1246,usuario1246@centro.vertice.example,EMP-11,Operaciones,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1247,usuario1247@centro.vertice.example,EMP-11,Comercial,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1248,usuario1248@centro.vertice.example,EMP-11,Comercial,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1249,usuario1249@centro.vertice.example,EMP-11,Producción,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1250,usuario1250@centro.vertice.example,EMP-11,Operaciones,Solo correo web (Exchange P1),4.0,0,Etapa 3
+USR-1251,usuario1251@centro.vertice.example,EMP-11,Producción,Solo correo web (Exchange P1),4.0,0,Etapa 3
+USR-1252,usuario1252@centro.vertice.example,EMP-11,Producción,Solo correo web (Exchange P1),4.0,0,Etapa 3
+USR-1253,usuario1253@centro.vertice.example,EMP-11,Comercial,Solo correo web (Exchange P1),4.0,0,Etapa 3
+USR-1254,usuario1254@centro.vertice.example,EMP-11,Logística,Solo correo web (Exchange P1),4.0,0,Etapa 3
+USR-1255,usuario1255@centro.vertice.example,EMP-11,TI & Datos,Premium + Power BI (M365 E5),57.0,1,Etapa 3
+USR-1256,usuario1256@centro.vertice.example,EMP-11,TI & Datos,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1257,usuario1257@centro.vertice.example,EMP-11,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1258,usuario1258@centro.vertice.example,EMP-11,Producción,Solo correo web (Exchange P1),4.0,0,Etapa 3
+USR-1259,usuario1259@centro.vertice.example,EMP-11,Calidad,Premium + Power BI (M365 E5),57.0,1,Etapa 3
+USR-1260,usuario1260@centro.vertice.example,EMP-11,Calidad,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1261,usuario1261@centro.vertice.example,EMP-11,Finanzas,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1262,usuario1262@centro.vertice.example,EMP-11,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1263,usuario1263@centro.vertice.example,EMP-11,Talento Humano,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1264,usuario1264@centro.vertice.example,EMP-11,TI & Datos,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1265,usuario1265@centro.vertice.example,EMP-11,TI & Datos,Premium + Power BI (M365 E5),57.0,1,Etapa 3
+USR-1266,usuario1266@centro.vertice.example,EMP-11,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1267,usuario1267@centro.vertice.example,EMP-11,TI & Datos,Premium + Power BI (M365 E5),57.0,1,Etapa 3
+USR-1268,usuario1268@centro.vertice.example,EMP-11,Comercial,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1269,usuario1269@centro.vertice.example,EMP-11,Calidad,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1270,usuario1270@centro.vertice.example,EMP-11,TI & Datos,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1271,usuario1271@centro.vertice.example,EMP-11,Operaciones,Solo correo web (Exchange P1),4.0,0,Etapa 3
+USR-1272,usuario1272@centro.vertice.example,EMP-11,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1273,usuario1273@centro.vertice.example,EMP-11,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1274,usuario1274@centro.vertice.example,EMP-11,Calidad,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1275,usuario1275@centro.vertice.example,EMP-11,Calidad,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1276,usuario1276@centro.vertice.example,EMP-11,Comercial,Premium + Power BI (M365 E5),57.0,1,Etapa 3
+USR-1277,usuario1277@centro.vertice.example,EMP-11,Calidad,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1278,usuario1278@centro.vertice.example,EMP-11,Logística,Solo correo web (Exchange P1),4.0,0,Etapa 3
+USR-1279,usuario1279@centro.vertice.example,EMP-11,Talento Humano,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1280,usuario1280@centro.vertice.example,EMP-11,Logística,Solo correo web (Exchange P1),4.0,0,Etapa 3
+USR-1281,usuario1281@centro.vertice.example,EMP-11,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1282,usuario1282@centro.vertice.example,EMP-11,Operaciones,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1283,usuario1283@centro.vertice.example,EMP-11,Operaciones,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1284,usuario1284@centro.vertice.example,EMP-11,Comercial,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1285,usuario1285@centro.vertice.example,EMP-11,Logística,Solo correo web (Exchange P1),4.0,0,Etapa 3
+USR-1286,usuario1286@centro.vertice.example,EMP-11,Operaciones,Solo correo web (Exchange P1),4.0,0,Etapa 3
+USR-1287,usuario1287@centro.vertice.example,EMP-11,Operaciones,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1288,usuario1288@centro.vertice.example,EMP-11,Operaciones,Solo correo web (Exchange P1),4.0,0,Etapa 3
+USR-1289,usuario1289@centro.vertice.example,EMP-11,Comercial,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1290,usuario1290@centro.vertice.example,EMP-11,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1291,usuario1291@centro.vertice.example,EMP-11,Talento Humano,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1292,usuario1292@centro.vertice.example,EMP-11,Operaciones,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1293,usuario1293@centro.vertice.example,EMP-11,Logística,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1294,usuario1294@centro.vertice.example,EMP-11,Operaciones,Solo correo web (Exchange P1),4.0,0,Etapa 3
+USR-1295,usuario1295@centro.vertice.example,EMP-11,Operaciones,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1296,usuario1296@centro.vertice.example,EMP-11,Logística,Solo correo web (Exchange P1),4.0,0,Etapa 3
+USR-1297,usuario1297@centro.vertice.example,EMP-11,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1298,usuario1298@centro.vertice.example,EMP-11,Producción,Premium + Power BI (M365 E5),57.0,1,Etapa 3
+USR-1299,usuario1299@centro.vertice.example,EMP-11,Producción,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1300,usuario1300@centro.vertice.example,EMP-11,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1301,usuario1301@centro.vertice.example,EMP-11,Talento Humano,Premium + Power BI (M365 E5),57.0,1,Etapa 3
+USR-1302,usuario1302@centro.vertice.example,EMP-11,Producción,Solo correo web (Exchange P1),4.0,0,Etapa 3
+USR-1303,usuario1303@centro.vertice.example,EMP-11,Logística,Solo correo web (Exchange P1),4.0,0,Etapa 3
+USR-1304,usuario1304@centro.vertice.example,EMP-11,Finanzas,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1305,usuario1305@centro.vertice.example,EMP-11,Comercial,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1306,usuario1306@centro.vertice.example,EMP-11,Talento Humano,Premium + Power BI (M365 E5),57.0,1,Etapa 3
+USR-1307,usuario1307@centro.vertice.example,EMP-11,Talento Humano,Solo correo web (Exchange P1),4.0,0,Etapa 3
+USR-1308,usuario1308@centro.vertice.example,EMP-11,Talento Humano,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1309,usuario1309@centro.vertice.example,EMP-11,Comercial,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1310,usuario1310@centro.vertice.example,EMP-11,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1311,usuario1311@occidente.vertice.example,EMP-12,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1312,usuario1312@occidente.vertice.example,EMP-12,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1313,usuario1313@occidente.vertice.example,EMP-12,Logística,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1314,usuario1314@occidente.vertice.example,EMP-12,TI & Datos,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1315,usuario1315@occidente.vertice.example,EMP-12,TI & Datos,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1316,usuario1316@occidente.vertice.example,EMP-12,Logística,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1317,usuario1317@occidente.vertice.example,EMP-12,Logística,Solo correo web (Exchange P1),4.0,0,Etapa 3
+USR-1318,usuario1318@occidente.vertice.example,EMP-12,Finanzas,Premium + Power BI (M365 E5),57.0,1,Etapa 3
+USR-1319,usuario1319@occidente.vertice.example,EMP-12,Operaciones,Solo correo web (Exchange P1),4.0,0,Etapa 3
+USR-1320,usuario1320@occidente.vertice.example,EMP-12,TI & Datos,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1321,usuario1321@occidente.vertice.example,EMP-12,Comercial,Premium + Power BI (M365 E5),57.0,1,Etapa 3
+USR-1322,usuario1322@occidente.vertice.example,EMP-12,Talento Humano,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1323,usuario1323@occidente.vertice.example,EMP-12,Finanzas,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1324,usuario1324@occidente.vertice.example,EMP-12,Calidad,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1325,usuario1325@occidente.vertice.example,EMP-12,Calidad,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1326,usuario1326@occidente.vertice.example,EMP-12,Producción,Solo correo web (Exchange P1),4.0,0,Etapa 3
+USR-1327,usuario1327@occidente.vertice.example,EMP-12,TI & Datos,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1328,usuario1328@occidente.vertice.example,EMP-12,TI & Datos,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1329,usuario1329@occidente.vertice.example,EMP-12,Finanzas,Premium + Power BI (M365 E5),57.0,1,Etapa 3
+USR-1330,usuario1330@occidente.vertice.example,EMP-12,Logística,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1331,usuario1331@occidente.vertice.example,EMP-12,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1332,usuario1332@occidente.vertice.example,EMP-12,Calidad,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1333,usuario1333@occidente.vertice.example,EMP-12,Comercial,Solo correo web (Exchange P1),4.0,0,Etapa 3
+USR-1334,usuario1334@occidente.vertice.example,EMP-12,Logística,Solo correo web (Exchange P1),4.0,0,Etapa 3
+USR-1335,usuario1335@occidente.vertice.example,EMP-12,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1336,usuario1336@occidente.vertice.example,EMP-12,TI & Datos,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1337,usuario1337@occidente.vertice.example,EMP-12,Talento Humano,Premium + Power BI (M365 E5),57.0,1,Etapa 3
+USR-1338,usuario1338@occidente.vertice.example,EMP-12,Operaciones,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1339,usuario1339@occidente.vertice.example,EMP-12,Producción,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1340,usuario1340@occidente.vertice.example,EMP-12,Producción,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1341,usuario1341@occidente.vertice.example,EMP-12,Talento Humano,Premium + Power BI (M365 E5),57.0,1,Etapa 3
+USR-1342,usuario1342@occidente.vertice.example,EMP-12,Operaciones,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1343,usuario1343@occidente.vertice.example,EMP-12,Logística,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1344,usuario1344@occidente.vertice.example,EMP-12,Operaciones,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1345,usuario1345@occidente.vertice.example,EMP-12,Logística,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1346,usuario1346@occidente.vertice.example,EMP-12,Logística,Solo correo web (Exchange P1),4.0,0,Etapa 3
+USR-1347,usuario1347@occidente.vertice.example,EMP-12,Producción,Solo correo web (Exchange P1),4.0,0,Etapa 3
+USR-1348,usuario1348@occidente.vertice.example,EMP-12,Comercial,Solo correo web (Exchange P1),4.0,0,Etapa 3
+USR-1349,usuario1349@occidente.vertice.example,EMP-12,Producción,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1350,usuario1350@occidente.vertice.example,EMP-12,TI & Datos,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1351,usuario1351@occidente.vertice.example,EMP-12,Logística,Solo correo web (Exchange P1),4.0,0,Etapa 3
+USR-1352,usuario1352@occidente.vertice.example,EMP-12,Calidad,Solo correo web (Exchange P1),4.0,0,Etapa 3
+USR-1353,usuario1353@occidente.vertice.example,EMP-12,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1354,usuario1354@occidente.vertice.example,EMP-12,Operaciones,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1355,usuario1355@occidente.vertice.example,EMP-12,Producción,Solo correo web (Exchange P1),4.0,0,Etapa 3
+USR-1356,usuario1356@occidente.vertice.example,EMP-12,Finanzas,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1357,usuario1357@occidente.vertice.example,EMP-12,Logística,Solo correo web (Exchange P1),4.0,0,Etapa 3
+USR-1358,usuario1358@occidente.vertice.example,EMP-12,Logística,Solo correo web (Exchange P1),4.0,0,Etapa 3
+USR-1359,usuario1359@occidente.vertice.example,EMP-12,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1360,usuario1360@occidente.vertice.example,EMP-12,Comercial,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1361,usuario1361@occidente.vertice.example,EMP-12,Operaciones,Solo correo web (Exchange P1),4.0,0,Etapa 3
+USR-1362,usuario1362@occidente.vertice.example,EMP-12,Logística,Solo correo web (Exchange P1),4.0,0,Etapa 3
+USR-1363,usuario1363@occidente.vertice.example,EMP-12,Logística,Solo correo web (Exchange P1),4.0,0,Etapa 3
+USR-1364,usuario1364@occidente.vertice.example,EMP-12,Producción,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1365,usuario1365@occidente.vertice.example,EMP-12,Calidad,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1366,usuario1366@occidente.vertice.example,EMP-12,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1367,usuario1367@occidente.vertice.example,EMP-12,Finanzas,Solo correo web (Exchange P1),4.0,0,Etapa 3
+USR-1368,usuario1368@occidente.vertice.example,EMP-12,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1369,usuario1369@occidente.vertice.example,EMP-12,Producción,Solo correo web (Exchange P1),4.0,0,Etapa 3
+USR-1370,usuario1370@occidente.vertice.example,EMP-12,Calidad,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1371,usuario1371@occidente.vertice.example,EMP-12,Logística,Premium + Power BI (M365 E5),57.0,1,Etapa 3
+USR-1372,usuario1372@occidente.vertice.example,EMP-12,Comercial,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1373,usuario1373@occidente.vertice.example,EMP-12,Producción,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1374,usuario1374@occidente.vertice.example,EMP-12,Comercial,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1375,usuario1375@occidente.vertice.example,EMP-12,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1376,usuario1376@occidente.vertice.example,EMP-12,Logística,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1377,usuario1377@occidente.vertice.example,EMP-12,Operaciones,Solo correo web (Exchange P1),4.0,0,Etapa 3
+USR-1378,usuario1378@occidente.vertice.example,EMP-12,Logística,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1379,usuario1379@occidente.vertice.example,EMP-12,Logística,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1380,usuario1380@occidente.vertice.example,EMP-12,TI & Datos,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1381,usuario1381@occidente.vertice.example,EMP-12,Finanzas,Premium + Power BI (M365 E5),57.0,1,Etapa 3
+USR-1382,usuario1382@occidente.vertice.example,EMP-12,Calidad,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1383,usuario1383@occidente.vertice.example,EMP-12,Calidad,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1384,usuario1384@occidente.vertice.example,EMP-12,Calidad,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1385,usuario1385@occidente.vertice.example,EMP-12,Producción,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1386,usuario1386@occidente.vertice.example,EMP-12,Calidad,Solo correo web (Exchange P1),4.0,0,Etapa 3
+USR-1387,usuario1387@occidente.vertice.example,EMP-12,Calidad,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1388,usuario1388@occidente.vertice.example,EMP-12,Logística,Solo correo web (Exchange P1),4.0,0,Etapa 3
+USR-1389,usuario1389@occidente.vertice.example,EMP-12,Operaciones,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1390,usuario1390@occidente.vertice.example,EMP-12,TI & Datos,Premium + Power BI (M365 E5),57.0,1,Etapa 3
+USR-1391,usuario1391@occidente.vertice.example,EMP-12,TI & Datos,Premium + Power BI (M365 E5),57.0,1,Etapa 3
+USR-1392,usuario1392@occidente.vertice.example,EMP-12,Producción,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1393,usuario1393@occidente.vertice.example,EMP-12,Operaciones,Solo correo web (Exchange P1),4.0,0,Etapa 3
+USR-1394,usuario1394@occidente.vertice.example,EMP-12,Logística,Solo correo web (Exchange P1),4.0,0,Etapa 3
+USR-1395,usuario1395@occidente.vertice.example,EMP-12,TI & Datos,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1396,usuario1396@occidente.vertice.example,EMP-12,Calidad,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1397,usuario1397@occidente.vertice.example,EMP-12,TI & Datos,Premium + Power BI (M365 E5),57.0,1,Etapa 3
+USR-1398,usuario1398@occidente.vertice.example,EMP-12,Producción,Solo correo web (Exchange P1),4.0,0,Etapa 3
+USR-1399,usuario1399@occidente.vertice.example,EMP-12,Comercial,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1400,usuario1400@occidente.vertice.example,EMP-12,Operaciones,Solo correo web (Exchange P1),4.0,0,Etapa 3
+USR-1401,usuario1401@occidente.vertice.example,EMP-12,Logística,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1402,usuario1402@occidente.vertice.example,EMP-12,Comercial,Premium + Power BI (M365 E5),57.0,1,Etapa 3
+USR-1403,usuario1403@occidente.vertice.example,EMP-12,Producción,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1404,usuario1404@occidente.vertice.example,EMP-12,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1405,usuario1405@occidente.vertice.example,EMP-12,Logística,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1406,usuario1406@agro.vertice.example,EMP-13,Talento Humano,Premium + Power BI (M365 E5),57.0,1,Etapa 3
+USR-1407,usuario1407@agro.vertice.example,EMP-13,TI & Datos,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1408,usuario1408@agro.vertice.example,EMP-13,Talento Humano,Premium + Power BI (M365 E5),57.0,1,Etapa 3
+USR-1409,usuario1409@agro.vertice.example,EMP-13,Operaciones,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1410,usuario1410@agro.vertice.example,EMP-13,Comercial,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1411,usuario1411@agro.vertice.example,EMP-13,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1412,usuario1412@agro.vertice.example,EMP-13,Operaciones,Solo correo web (Exchange P1),4.0,0,Etapa 3
+USR-1413,usuario1413@agro.vertice.example,EMP-13,Finanzas,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1414,usuario1414@agro.vertice.example,EMP-13,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1415,usuario1415@agro.vertice.example,EMP-13,TI & Datos,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1416,usuario1416@agro.vertice.example,EMP-13,Comercial,Premium + Power BI (M365 E5),57.0,1,Etapa 3
+USR-1417,usuario1417@agro.vertice.example,EMP-13,Logística,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1418,usuario1418@agro.vertice.example,EMP-13,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1419,usuario1419@agro.vertice.example,EMP-13,Producción,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1420,usuario1420@agro.vertice.example,EMP-13,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1421,usuario1421@agro.vertice.example,EMP-13,Calidad,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1422,usuario1422@agro.vertice.example,EMP-13,Logística,Solo correo web (Exchange P1),4.0,0,Etapa 3
+USR-1423,usuario1423@agro.vertice.example,EMP-13,Logística,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1424,usuario1424@agro.vertice.example,EMP-13,TI & Datos,Premium + Power BI (M365 E5),57.0,1,Etapa 3
+USR-1425,usuario1425@agro.vertice.example,EMP-13,Logística,Solo correo web (Exchange P1),4.0,0,Etapa 3
+USR-1426,usuario1426@agro.vertice.example,EMP-13,Operaciones,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1427,usuario1427@agro.vertice.example,EMP-13,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1428,usuario1428@agro.vertice.example,EMP-13,Calidad,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1429,usuario1429@agro.vertice.example,EMP-13,Calidad,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1430,usuario1430@agro.vertice.example,EMP-13,Calidad,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1431,usuario1431@agro.vertice.example,EMP-13,Comercial,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1432,usuario1432@agro.vertice.example,EMP-13,Comercial,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1433,usuario1433@agro.vertice.example,EMP-13,Producción,Premium + Power BI (M365 E5),57.0,1,Etapa 3
+USR-1434,usuario1434@agro.vertice.example,EMP-13,TI & Datos,Solo correo web (Exchange P1),4.0,0,Etapa 3
+USR-1435,usuario1435@agro.vertice.example,EMP-13,Talento Humano,Premium + Power BI (M365 E5),57.0,1,Etapa 3
+USR-1436,usuario1436@agro.vertice.example,EMP-13,TI & Datos,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1437,usuario1437@agro.vertice.example,EMP-13,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1438,usuario1438@agro.vertice.example,EMP-13,Finanzas,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1439,usuario1439@agro.vertice.example,EMP-13,Comercial,Premium + Power BI (M365 E5),57.0,1,Etapa 3
+USR-1440,usuario1440@agro.vertice.example,EMP-13,TI & Datos,Premium + Power BI (M365 E5),57.0,1,Etapa 3
+USR-1441,usuario1441@agro.vertice.example,EMP-13,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1442,usuario1442@agro.vertice.example,EMP-13,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1443,usuario1443@agro.vertice.example,EMP-13,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1444,usuario1444@agro.vertice.example,EMP-13,Operaciones,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1445,usuario1445@agro.vertice.example,EMP-13,Calidad,Premium + Power BI (M365 E5),57.0,1,Etapa 3
+USR-1446,usuario1446@agro.vertice.example,EMP-13,Finanzas,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1447,usuario1447@agro.vertice.example,EMP-13,Operaciones,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1448,usuario1448@agro.vertice.example,EMP-13,Calidad,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1449,usuario1449@agro.vertice.example,EMP-13,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1450,usuario1450@agro.vertice.example,EMP-13,Operaciones,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1451,usuario1451@agro.vertice.example,EMP-13,Finanzas,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1452,usuario1452@agro.vertice.example,EMP-13,Calidad,Premium + Power BI (M365 E5),57.0,1,Etapa 3
+USR-1453,usuario1453@agro.vertice.example,EMP-13,Calidad,Solo correo web (Exchange P1),4.0,0,Etapa 3
+USR-1454,usuario1454@agro.vertice.example,EMP-13,Comercial,Premium + Power BI (M365 E5),57.0,1,Etapa 3
+USR-1455,usuario1455@agro.vertice.example,EMP-13,Calidad,Solo correo web (Exchange P1),4.0,0,Etapa 3
+USR-1456,usuario1456@agro.vertice.example,EMP-13,Calidad,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1457,usuario1457@agro.vertice.example,EMP-13,Comercial,Solo correo web (Exchange P1),4.0,0,Etapa 3
+USR-1458,usuario1458@agro.vertice.example,EMP-13,Comercial,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1459,usuario1459@agro.vertice.example,EMP-13,Finanzas,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1460,usuario1460@agro.vertice.example,EMP-13,Logística,Solo correo web (Exchange P1),4.0,0,Etapa 3
+USR-1461,usuario1461@agro.vertice.example,EMP-13,Logística,Solo correo web (Exchange P1),4.0,0,Etapa 3
+USR-1462,usuario1462@agro.vertice.example,EMP-13,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1463,usuario1463@agro.vertice.example,EMP-13,TI & Datos,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1464,usuario1464@agro.vertice.example,EMP-13,TI & Datos,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1465,usuario1465@agro.vertice.example,EMP-13,Logística,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1466,usuario1466@agro.vertice.example,EMP-13,Logística,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1467,usuario1467@agro.vertice.example,EMP-13,Calidad,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1468,usuario1468@agro.vertice.example,EMP-13,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1469,usuario1469@agro.vertice.example,EMP-13,TI & Datos,Premium + Power BI (M365 E5),57.0,1,Etapa 3
+USR-1470,usuario1470@agro.vertice.example,EMP-13,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1471,usuario1471@agro.vertice.example,EMP-13,Calidad,Premium + Power BI (M365 E5),57.0,1,Etapa 3
+USR-1472,usuario1472@agro.vertice.example,EMP-13,Operaciones,Solo correo web (Exchange P1),4.0,0,Etapa 3
+USR-1473,usuario1473@agro.vertice.example,EMP-13,Operaciones,Solo correo web (Exchange P1),4.0,0,Etapa 3
+USR-1474,usuario1474@agro.vertice.example,EMP-13,Calidad,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1475,usuario1475@agro.vertice.example,EMP-13,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1476,usuario1476@agro.vertice.example,EMP-13,Operaciones,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1477,usuario1477@agro.vertice.example,EMP-13,Comercial,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1478,usuario1478@agro.vertice.example,EMP-13,Producción,Solo correo web (Exchange P1),4.0,0,Etapa 3
+USR-1479,usuario1479@agro.vertice.example,EMP-13,Logística,Solo correo web (Exchange P1),4.0,0,Etapa 3
+USR-1480,usuario1480@agro.vertice.example,EMP-13,TI & Datos,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1481,usuario1481@agro.vertice.example,EMP-13,Calidad,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1482,usuario1482@agro.vertice.example,EMP-13,Logística,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1483,usuario1483@agro.vertice.example,EMP-13,Producción,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1484,usuario1484@agro.vertice.example,EMP-13,Logística,Solo correo web (Exchange P1),4.0,0,Etapa 3
+USR-1485,usuario1485@agro.vertice.example,EMP-13,Calidad,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1486,usuario1486@agro.vertice.example,EMP-13,TI & Datos,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1487,usuario1487@agro.vertice.example,EMP-13,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1488,usuario1488@agro.vertice.example,EMP-13,TI & Datos,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1489,usuario1489@agro.vertice.example,EMP-13,Talento Humano,Premium + Power BI (M365 E5),57.0,1,Etapa 3
+USR-1490,usuario1490@agro.vertice.example,EMP-13,Operaciones,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1491,usuario1491@agro.vertice.example,EMP-13,Operaciones,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1492,usuario1492@agro.vertice.example,EMP-13,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1493,usuario1493@agro.vertice.example,EMP-13,Calidad,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1494,usuario1494@agro.vertice.example,EMP-13,Calidad,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1495,usuario1495@agro.vertice.example,EMP-13,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1496,usuario1496@agro.vertice.example,EMP-13,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1497,usuario1497@agro.vertice.example,EMP-13,TI & Datos,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1498,usuario1498@agro.vertice.example,EMP-13,Comercial,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1499,usuario1499@agro.vertice.example,EMP-13,Logística,Solo correo web (Exchange P1),4.0,0,Etapa 3
+USR-1500,usuario1500@agro.vertice.example,EMP-13,Producción,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1501,usuario1501@agro.vertice.example,EMP-13,Logística,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1502,usuario1502@agro.vertice.example,EMP-13,TI & Datos,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1503,usuario1503@agro.vertice.example,EMP-13,Talento Humano,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1504,usuario1504@agro.vertice.example,EMP-13,Calidad,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1505,usuario1505@agro.vertice.example,EMP-13,Producción,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1506,usuario1506@empaques.vertice.example,EMP-14,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1507,usuario1507@empaques.vertice.example,EMP-14,Comercial,Solo correo web (Exchange P1),4.0,0,Etapa 3
+USR-1508,usuario1508@empaques.vertice.example,EMP-14,Logística,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1509,usuario1509@empaques.vertice.example,EMP-14,Logística,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1510,usuario1510@empaques.vertice.example,EMP-14,Operaciones,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1511,usuario1511@empaques.vertice.example,EMP-14,TI & Datos,Solo correo web (Exchange P1),4.0,0,Etapa 3
+USR-1512,usuario1512@empaques.vertice.example,EMP-14,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1513,usuario1513@empaques.vertice.example,EMP-14,Comercial,Premium + Power BI (M365 E5),57.0,1,Etapa 3
+USR-1514,usuario1514@empaques.vertice.example,EMP-14,Calidad,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1515,usuario1515@empaques.vertice.example,EMP-14,Logística,Solo correo web (Exchange P1),4.0,0,Etapa 3
+USR-1516,usuario1516@empaques.vertice.example,EMP-14,Comercial,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1517,usuario1517@empaques.vertice.example,EMP-14,Logística,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1518,usuario1518@empaques.vertice.example,EMP-14,Finanzas,Premium + Power BI (M365 E5),57.0,1,Etapa 3
+USR-1519,usuario1519@empaques.vertice.example,EMP-14,Calidad,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1520,usuario1520@empaques.vertice.example,EMP-14,Operaciones,Solo correo web (Exchange P1),4.0,0,Etapa 3
+USR-1521,usuario1521@empaques.vertice.example,EMP-14,Producción,Solo correo web (Exchange P1),4.0,0,Etapa 3
+USR-1522,usuario1522@empaques.vertice.example,EMP-14,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1523,usuario1523@empaques.vertice.example,EMP-14,Finanzas,Premium + Power BI (M365 E5),57.0,1,Etapa 3
+USR-1524,usuario1524@empaques.vertice.example,EMP-14,Talento Humano,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1525,usuario1525@empaques.vertice.example,EMP-14,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1526,usuario1526@empaques.vertice.example,EMP-14,TI & Datos,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1527,usuario1527@empaques.vertice.example,EMP-14,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1528,usuario1528@empaques.vertice.example,EMP-14,Logística,Solo correo web (Exchange P1),4.0,0,Etapa 3
+USR-1529,usuario1529@empaques.vertice.example,EMP-14,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1530,usuario1530@empaques.vertice.example,EMP-14,TI & Datos,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1531,usuario1531@empaques.vertice.example,EMP-14,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1532,usuario1532@empaques.vertice.example,EMP-14,Finanzas,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1533,usuario1533@empaques.vertice.example,EMP-14,TI & Datos,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1534,usuario1534@empaques.vertice.example,EMP-14,Comercial,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1535,usuario1535@empaques.vertice.example,EMP-14,Finanzas,Solo correo web (Exchange P1),4.0,0,Etapa 3
+USR-1536,usuario1536@empaques.vertice.example,EMP-14,Producción,Solo correo web (Exchange P1),4.0,0,Etapa 3
+USR-1537,usuario1537@empaques.vertice.example,EMP-14,Operaciones,Solo correo web (Exchange P1),4.0,0,Etapa 3
+USR-1538,usuario1538@empaques.vertice.example,EMP-14,Logística,Solo correo web (Exchange P1),4.0,0,Etapa 3
+USR-1539,usuario1539@empaques.vertice.example,EMP-14,Comercial,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1540,usuario1540@empaques.vertice.example,EMP-14,TI & Datos,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1541,usuario1541@empaques.vertice.example,EMP-14,Producción,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1542,usuario1542@empaques.vertice.example,EMP-14,Calidad,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1543,usuario1543@empaques.vertice.example,EMP-14,Finanzas,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1544,usuario1544@empaques.vertice.example,EMP-14,Comercial,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1545,usuario1545@empaques.vertice.example,EMP-14,Logística,Solo correo web (Exchange P1),4.0,0,Etapa 3
+USR-1546,usuario1546@empaques.vertice.example,EMP-14,Operaciones,Solo correo web (Exchange P1),4.0,0,Etapa 3
+USR-1547,usuario1547@empaques.vertice.example,EMP-14,Logística,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1548,usuario1548@empaques.vertice.example,EMP-14,Talento Humano,Premium + Power BI (M365 E5),57.0,1,Etapa 3
+USR-1549,usuario1549@empaques.vertice.example,EMP-14,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1550,usuario1550@empaques.vertice.example,EMP-14,Operaciones,Solo correo web (Exchange P1),4.0,0,Etapa 3
+USR-1551,usuario1551@empaques.vertice.example,EMP-14,Calidad,Solo correo web (Exchange P1),4.0,0,Etapa 3
+USR-1552,usuario1552@empaques.vertice.example,EMP-14,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1553,usuario1553@empaques.vertice.example,EMP-14,Calidad,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1554,usuario1554@empaques.vertice.example,EMP-14,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1555,usuario1555@empaques.vertice.example,EMP-14,Producción,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1556,usuario1556@empaques.vertice.example,EMP-14,Calidad,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1557,usuario1557@empaques.vertice.example,EMP-14,Logística,Solo correo web (Exchange P1),4.0,0,Etapa 3
+USR-1558,usuario1558@empaques.vertice.example,EMP-14,Comercial,Solo correo web (Exchange P1),4.0,0,Etapa 3
+USR-1559,usuario1559@empaques.vertice.example,EMP-14,Calidad,Premium + Power BI (M365 E5),57.0,1,Etapa 3
+USR-1560,usuario1560@empaques.vertice.example,EMP-14,TI & Datos,Solo correo web (Exchange P1),4.0,0,Etapa 3
+USR-1561,usuario1561@empaques.vertice.example,EMP-14,Comercial,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1562,usuario1562@empaques.vertice.example,EMP-14,Logística,Solo correo web (Exchange P1),4.0,0,Etapa 3
+USR-1563,usuario1563@empaques.vertice.example,EMP-14,Producción,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1564,usuario1564@empaques.vertice.example,EMP-14,Operaciones,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1565,usuario1565@empaques.vertice.example,EMP-14,Producción,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1566,usuario1566@empaques.vertice.example,EMP-14,Finanzas,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1567,usuario1567@empaques.vertice.example,EMP-14,Finanzas,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1568,usuario1568@empaques.vertice.example,EMP-14,Comercial,Premium + Power BI (M365 E5),57.0,1,Etapa 3
+USR-1569,usuario1569@empaques.vertice.example,EMP-14,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1570,usuario1570@empaques.vertice.example,EMP-14,Logística,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1571,usuario1571@empaques.vertice.example,EMP-14,Producción,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1572,usuario1572@empaques.vertice.example,EMP-14,Producción,Premium + Power BI (M365 E5),57.0,1,Etapa 3
+USR-1573,usuario1573@empaques.vertice.example,EMP-14,Logística,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1574,usuario1574@empaques.vertice.example,EMP-14,Finanzas,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1575,usuario1575@empaques.vertice.example,EMP-14,Calidad,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1576,usuario1576@empaques.vertice.example,EMP-14,TI & Datos,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1577,usuario1577@empaques.vertice.example,EMP-14,Calidad,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1578,usuario1578@empaques.vertice.example,EMP-14,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1579,usuario1579@empaques.vertice.example,EMP-14,Calidad,Premium + Power BI (M365 E5),57.0,1,Etapa 3
+USR-1580,usuario1580@empaques.vertice.example,EMP-14,Calidad,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1581,usuario1581@empaques.vertice.example,EMP-14,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1582,usuario1582@empaques.vertice.example,EMP-14,Calidad,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1583,usuario1583@empaques.vertice.example,EMP-14,Finanzas,Premium + Power BI (M365 E5),57.0,1,Etapa 3
+USR-1584,usuario1584@empaques.vertice.example,EMP-14,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1585,usuario1585@empaques.vertice.example,EMP-14,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1586,usuario1586@servicios.vertice.example,EMP-15,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1587,usuario1587@servicios.vertice.example,EMP-15,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1588,usuario1588@servicios.vertice.example,EMP-15,Finanzas,Premium + Power BI (M365 E5),57.0,1,Etapa 3
+USR-1589,usuario1589@servicios.vertice.example,EMP-15,Producción,Solo correo web (Exchange P1),4.0,0,Etapa 3
+USR-1590,usuario1590@servicios.vertice.example,EMP-15,Logística,Premium + Power BI (M365 E5),57.0,1,Etapa 3
+USR-1591,usuario1591@servicios.vertice.example,EMP-15,Comercial,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1592,usuario1592@servicios.vertice.example,EMP-15,TI & Datos,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1593,usuario1593@servicios.vertice.example,EMP-15,Logística,Solo correo web (Exchange P1),4.0,0,Etapa 3
+USR-1594,usuario1594@servicios.vertice.example,EMP-15,Logística,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1595,usuario1595@servicios.vertice.example,EMP-15,Producción,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1596,usuario1596@servicios.vertice.example,EMP-15,Producción,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1597,usuario1597@servicios.vertice.example,EMP-15,Producción,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1598,usuario1598@servicios.vertice.example,EMP-15,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1599,usuario1599@servicios.vertice.example,EMP-15,Comercial,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1600,usuario1600@servicios.vertice.example,EMP-15,Producción,Solo correo web (Exchange P1),4.0,0,Etapa 3
+USR-1601,usuario1601@servicios.vertice.example,EMP-15,TI & Datos,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1602,usuario1602@servicios.vertice.example,EMP-15,Operaciones,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1603,usuario1603@servicios.vertice.example,EMP-15,Calidad,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1604,usuario1604@servicios.vertice.example,EMP-15,Logística,Solo correo web (Exchange P1),4.0,0,Etapa 3
+USR-1605,usuario1605@servicios.vertice.example,EMP-15,Operaciones,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1606,usuario1606@servicios.vertice.example,EMP-15,Calidad,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1607,usuario1607@servicios.vertice.example,EMP-15,Calidad,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1608,usuario1608@servicios.vertice.example,EMP-15,Logística,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1609,usuario1609@servicios.vertice.example,EMP-15,Finanzas,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1610,usuario1610@servicios.vertice.example,EMP-15,Logística,Solo correo web (Exchange P1),4.0,0,Etapa 3
+USR-1611,usuario1611@servicios.vertice.example,EMP-15,Calidad,Premium + Power BI (M365 E5),57.0,1,Etapa 3
+USR-1612,usuario1612@servicios.vertice.example,EMP-15,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1613,usuario1613@servicios.vertice.example,EMP-15,Comercial,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1614,usuario1614@servicios.vertice.example,EMP-15,Logística,Solo correo web (Exchange P1),4.0,0,Etapa 3
+USR-1615,usuario1615@servicios.vertice.example,EMP-15,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1616,usuario1616@servicios.vertice.example,EMP-15,Operaciones,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1617,usuario1617@servicios.vertice.example,EMP-15,Comercial,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1618,usuario1618@servicios.vertice.example,EMP-15,Comercial,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1619,usuario1619@servicios.vertice.example,EMP-15,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1620,usuario1620@servicios.vertice.example,EMP-15,Finanzas,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1621,usuario1621@servicios.vertice.example,EMP-15,Logística,Solo correo web (Exchange P1),4.0,0,Etapa 3
+USR-1622,usuario1622@servicios.vertice.example,EMP-15,Operaciones,Solo correo web (Exchange P1),4.0,0,Etapa 3
+USR-1623,usuario1623@servicios.vertice.example,EMP-15,Logística,Solo correo web (Exchange P1),4.0,0,Etapa 3
+USR-1624,usuario1624@servicios.vertice.example,EMP-15,TI & Datos,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1625,usuario1625@servicios.vertice.example,EMP-15,Comercial,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1626,usuario1626@servicios.vertice.example,EMP-15,Producción,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1627,usuario1627@servicios.vertice.example,EMP-15,Calidad,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1628,usuario1628@servicios.vertice.example,EMP-15,TI & Datos,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1629,usuario1629@servicios.vertice.example,EMP-15,TI & Datos,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1630,usuario1630@servicios.vertice.example,EMP-15,Finanzas,Premium + Power BI (M365 E5),57.0,1,Etapa 3
+USR-1631,usuario1631@servicios.vertice.example,EMP-15,Calidad,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1632,usuario1632@servicios.vertice.example,EMP-15,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1633,usuario1633@servicios.vertice.example,EMP-15,Talento Humano,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1634,usuario1634@servicios.vertice.example,EMP-15,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1635,usuario1635@servicios.vertice.example,EMP-15,Comercial,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1636,usuario1636@servicios.vertice.example,EMP-15,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1637,usuario1637@servicios.vertice.example,EMP-15,Finanzas,Premium + Power BI (M365 E5),57.0,1,Etapa 3
+USR-1638,usuario1638@servicios.vertice.example,EMP-15,Comercial,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1639,usuario1639@servicios.vertice.example,EMP-15,Logística,Solo correo web (Exchange P1),4.0,0,Etapa 3
+USR-1640,usuario1640@servicios.vertice.example,EMP-15,Logística,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1641,usuario1641@servicios.vertice.example,EMP-15,Talento Humano,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1642,usuario1642@servicios.vertice.example,EMP-15,Logística,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1643,usuario1643@servicios.vertice.example,EMP-15,TI & Datos,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1644,usuario1644@servicios.vertice.example,EMP-15,TI & Datos,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1645,usuario1645@servicios.vertice.example,EMP-15,Finanzas,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1646,usuario1646@servicios.vertice.example,EMP-15,Finanzas,Básica web (O365 E1),10.0,1,Etapa 3
+USR-1647,usuario1647@servicios.vertice.example,EMP-15,Comercial,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1648,usuario1648@servicios.vertice.example,EMP-15,Producción,Solo correo web (Exchange P1),4.0,0,Etapa 3
+USR-1649,usuario1649@servicios.vertice.example,EMP-15,TI & Datos,Estándar escritorio (M365 E3),36.0,1,Etapa 3
+USR-1650,usuario1650@servicios.vertice.example,EMP-15,Finanzas,Solo correo web (Exchange P1),4.0,0,Etapa 3

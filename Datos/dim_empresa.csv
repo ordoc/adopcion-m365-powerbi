@@ -1,0 +1,16 @@
+empresa_id,empresa_nombre,dominio,ola_migracion,segmento,usuarios_plan
+EMP-01,Vértice Holding,holding.vertice.example,Etapa 1,Corporativo,120
+EMP-02,Vértice Finanzas,finanzas.vertice.example,Etapa 1,Corporativo,110
+EMP-03,Vértice Tecnología,ti.vertice.example,Etapa 1,Corporativo,85
+EMP-04,Vértice Comercial,comercial.vertice.example,Etapa 1,Comercial,140
+EMP-05,Vértice Alimentos,alimentos.vertice.example,Etapa 1,Industrial,150
+EMP-06,Vértice Logística,logistica.vertice.example,Etapa 2,Operaciones,135
+EMP-07,Vértice Nutrición,nutricion.vertice.example,Etapa 2,Industrial,130
+EMP-08,Vértice Distribución,distribucion.vertice.example,Etapa 2,Comercial,125
+EMP-09,Vértice Caribe,caribe.vertice.example,Etapa 2,Regional,105
+EMP-10,Vértice Pacífico,pacifico.vertice.example,Etapa 2,Regional,100
+EMP-11,Vértice Centro,centro.vertice.example,Etapa 3,Regional,110
+EMP-12,Vértice Occidente,occidente.vertice.example,Etapa 3,Regional,95
+EMP-13,Vértice Agro,agro.vertice.example,Etapa 3,Campo,100
+EMP-14,Vértice Empaques,empaques.vertice.example,Etapa 3,Industrial,80
+EMP-15,Vértice Servicios,servicios.vertice.example,Etapa 3,Operaciones,65

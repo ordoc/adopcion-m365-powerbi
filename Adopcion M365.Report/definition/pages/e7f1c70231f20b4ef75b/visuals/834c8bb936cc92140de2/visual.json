@@ -1,0 +1,181 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "834c8bb936cc92140de2",
+  "position": {
+    "x": 646,
+    "y": 470,
+    "z": 22,
+    "height": 240,
+    "width": 618,
+    "tabOrder": 22
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Privacidad por diseño y controles de calidad (29 / 29)",
+                    "textStyle": {
+                      "fontSize": "11pt",
+                      "color": "#34D399",
+                      "fontWeight": "bold"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "• 100% datos sintéticos reproducibles (semilla fija): Grupo Empresarial Vértice, 15 dominios .example (RFC 2606) y 8 áreas corporativas.",
+                    "textStyle": {
+                      "fontSize": "9pt",
+                      "color": "#F1F5F9"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "• Esquema oficial Microsoft Graph (getOneDriveUsageAccountDetail, getTeamsUserActivityUserDetail, getSharePointSiteUsageDetail).",
+                    "textStyle": {
+                      "fontSize": "9pt",
+                      "color": "#F1F5F9"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "• Validaciones automáticas (qa_m365.py): 0 llaves huérfanas, 0 duplicados, Solo correo con 0 uso en OneDrive/Teams y espacio usado <= cuota.",
+                    "textStyle": {
+                      "fontSize": "9pt",
+                      "color": "#F1F5F9"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "• Conciliación de licencias: optimización E5 (Power BI) y E3 + cuentas retiradas que siguen facturando, cuadrado al dólar entre detalle y resumen.",
+                    "textStyle": {
+                      "fontSize": "9pt",
+                      "color": "#F1F5F9"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "• Gobierno accionable: detecta cuentas retiradas (Is Deleted = 1) con datos retenidos y sitios de proyectos sin uso > 90 días para archivado.",
+                    "textStyle": {
+                      "fontSize": "9pt",
+                      "color": "#F1F5F9"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#24344F'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "10D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#131F35'"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ],
+      "dropShadow": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#030712'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "65D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

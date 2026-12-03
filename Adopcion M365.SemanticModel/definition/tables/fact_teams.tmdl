@@ -1,0 +1,80 @@
+table fact_teams
+	lineageTag: fdbc487b-ffd0-4fd7-94e2-5a2b67ed8d02
+
+	column report_refresh_date
+		dataType: dateTime
+		isHidden
+		formatString: yyyy-MM-dd
+		lineageTag: f90430ba-f9b2-4dbf-8b05-cc102e543a76
+		summarizeBy: none
+		sourceColumn: report_refresh_date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column user_key
+		dataType: string
+		isHidden
+		lineageTag: 2ae4180e-090b-44cc-ae05-e67ba7050947
+		summarizeBy: none
+		sourceColumn: user_key
+
+		annotation SummarizationSetBy = Automatic
+
+	column team_chat_messages
+		dataType: int64
+		formatString: #,0
+		lineageTag: f670c5f7-cebf-4222-8fd0-cd43ecd81b86
+		summarizeBy: sum
+		sourceColumn: team_chat_messages
+
+		annotation SummarizationSetBy = Automatic
+
+	column private_chat_messages
+		dataType: int64
+		formatString: #,0
+		lineageTag: 63c44126-f9c0-4838-b446-9ed4fda7b25e
+		summarizeBy: sum
+		sourceColumn: private_chat_messages
+
+		annotation SummarizationSetBy = Automatic
+
+	column calls
+		dataType: int64
+		formatString: #,0
+		lineageTag: 26b78105-e72a-485b-a976-4db18cd9e69e
+		summarizeBy: sum
+		sourceColumn: calls
+
+		annotation SummarizationSetBy = Automatic
+
+	column meetings
+		dataType: int64
+		formatString: #,0
+		lineageTag: caeb2992-8822-4e2e-a954-308c0404f7a2
+		summarizeBy: sum
+		sourceColumn: meetings
+
+		annotation SummarizationSetBy = Automatic
+
+	column activo_30d
+		dataType: int64
+		formatString: 0
+		lineageTag: f4abdb82-9116-48a1-ac3a-25d52007a3f4
+		summarizeBy: sum
+		sourceColumn: activo_30d
+
+		annotation SummarizationSetBy = Automatic
+
+	partition fact_teams = m
+		mode: import
+		source =
+				let
+				  Origen = Csv.Document(File.Contents(RutaDatos & "\fact_teams.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				  #"Encabezados promovidos" = Table.PromoteHeaders(Origen, [PromoteAllScalars = true]),
+				  #"Tipos" = Table.TransformColumnTypes(#"Encabezados promovidos", {{"report_refresh_date", type date}, {"user_key", type text}, {"team_chat_messages", Int64.Type}, {"private_chat_messages", Int64.Type}, {"calls", Int64.Type}, {"meetings", Int64.Type}, {"activo_30d", Int64.Type}}, "en-US")
+				in
+				  #"Tipos"
+
+	annotation PBI_ResultType = Table

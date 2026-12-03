@@ -1,0 +1,64 @@
+table dim_empresa
+	lineageTag: 0d4e82bb-c74d-435b-b3b3-3be1175322fc
+
+	column empresa_id
+		dataType: string
+		isHidden
+		lineageTag: ffc8aaa9-ee38-477f-b4cc-316aef99efea
+		summarizeBy: none
+		sourceColumn: empresa_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column empresa_nombre
+		dataType: string
+		lineageTag: 5e1e5c5c-fce9-462e-b8f2-074470fd706f
+		summarizeBy: none
+		sourceColumn: empresa_nombre
+
+		annotation SummarizationSetBy = Automatic
+
+	column dominio
+		dataType: string
+		lineageTag: caa19fea-81d8-49bf-add1-64d77d5419b9
+		summarizeBy: none
+		sourceColumn: dominio
+
+		annotation SummarizationSetBy = Automatic
+
+	column ola_migracion
+		dataType: string
+		lineageTag: 0cd476cc-84a2-4f4b-92ac-1328669cda77
+		summarizeBy: none
+		sourceColumn: ola_migracion
+
+		annotation SummarizationSetBy = Automatic
+
+	column segmento
+		dataType: string
+		lineageTag: 26c4fc3b-382e-4bc0-91aa-34b0864fc63d
+		summarizeBy: none
+		sourceColumn: segmento
+
+		annotation SummarizationSetBy = Automatic
+
+	column usuarios_plan
+		dataType: int64
+		formatString: #,0
+		lineageTag: c9e0ff56-b60f-4649-b8be-e785e6ec4424
+		summarizeBy: none
+		sourceColumn: usuarios_plan
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_empresa = m
+		mode: import
+		source =
+				let
+				  Origen = Csv.Document(File.Contents(RutaDatos & "\dim_empresa.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				  #"Encabezados promovidos" = Table.PromoteHeaders(Origen, [PromoteAllScalars = true]),
+				  #"Tipos" = Table.TransformColumnTypes(#"Encabezados promovidos", {{"empresa_id", type text}, {"empresa_nombre", type text}, {"dominio", type text}, {"ola_migracion", type text}, {"segmento", type text}, {"usuarios_plan", Int64.Type}}, "en-US")
+				in
+				  #"Tipos"
+
+	annotation PBI_ResultType = Table

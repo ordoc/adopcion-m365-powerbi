@@ -1,0 +1,8 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
+  "name": "5d8a7942b6eb19b8dd6b",
+  "displayName": "Colaboración",
+  "displayOption": "FitToPage",
+  "height": 720,
+  "width": 1280
+}

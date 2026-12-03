@@ -1,0 +1,39 @@
+table dim_area
+	lineageTag: f6c7d131-f8f3-4d54-8a6a-f07b40cdea5a
+
+	column area_id
+		dataType: string
+		isHidden
+		lineageTag: 7f2cb0f3-26a1-400c-85a8-37129f1f0d53
+		summarizeBy: none
+		sourceColumn: area_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column area
+		dataType: string
+		lineageTag: 70d70887-7be5-4fdd-b94e-5d69a2f58b8e
+		summarizeBy: none
+		sourceColumn: area
+
+		annotation SummarizationSetBy = Automatic
+
+	column perfil_area
+		dataType: string
+		lineageTag: fe697c8f-3795-4fd5-8101-dc31dd9d8190
+		summarizeBy: none
+		sourceColumn: perfil_area
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_area = m
+		mode: import
+		source =
+				let
+				  Origen = Csv.Document(File.Contents(RutaDatos & "\dim_area.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				  #"Encabezados promovidos" = Table.PromoteHeaders(Origen, [PromoteAllScalars = true]),
+				  #"Tipos" = Table.TransformColumnTypes(#"Encabezados promovidos", {{"area_id", type text}, {"area", type text}, {"perfil_area", type text}}, "en-US")
+				in
+				  #"Tipos"
+
+	annotation PBI_ResultType = Table

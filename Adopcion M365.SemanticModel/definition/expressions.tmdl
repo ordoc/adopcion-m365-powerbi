@@ -1,0 +1,4 @@
+expression RutaDatos = "C:\adopcion-m365-powerbi\Datos" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: a0747b20-d07b-4263-9050-a3a2c0b5ed53
+
+	annotation PBI_ResultType = Text

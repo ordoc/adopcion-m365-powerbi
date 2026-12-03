@@ -1,0 +1,108 @@
+table fact_licencias_finops
+	lineageTag: 131891f4-3f25-4004-b794-6ed05520b128
+
+	column report_refresh_date
+		dataType: dateTime
+		isHidden
+		formatString: yyyy-MM-dd
+		lineageTag: 7b18e164-34a1-467c-8806-2a4397adb338
+		summarizeBy: none
+		sourceColumn: report_refresh_date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column user_key
+		dataType: string
+		isHidden
+		lineageTag: a2a3e24d-c3b7-4b66-8deb-9b7226ad47db
+		summarizeBy: none
+		sourceColumn: user_key
+
+		annotation SummarizationSetBy = Automatic
+
+	column licencia_sku
+		dataType: string
+		isHidden
+		lineageTag: f61e2c86-1fff-4c8e-823a-e9cab5276a1b
+		summarizeBy: none
+		sourceColumn: licencia_sku
+
+		annotation SummarizationSetBy = Automatic
+
+	column tiene_suite_colab
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: c0b57e92-d862-4a0e-b6a0-e390c08de8dd
+		summarizeBy: none
+		sourceColumn: tiene_suite_colab
+
+		annotation SummarizationSetBy = Automatic
+
+	column costo_mensual_usd
+		dataType: double
+		formatString: $#,0
+		lineageTag: 97b80fb4-deaf-4334-ba1c-9c35546bcd3a
+		summarizeBy: sum
+		sourceColumn: costo_mensual_usd
+
+		annotation SummarizationSetBy = Automatic
+
+	column is_deleted
+		dataType: int64
+		formatString: 0
+		lineageTag: cad6a909-8125-42b8-893d-a400b9d64fe6
+		summarizeBy: none
+		sourceColumn: is_deleted
+
+		annotation SummarizationSetBy = Automatic
+
+	column activo_global_30d
+		dataType: int64
+		formatString: 0
+		lineageTag: 8f2c7760-0318-4185-8400-203f1a0f3d1a
+		summarizeBy: sum
+		sourceColumn: activo_global_30d
+
+		annotation SummarizationSetBy = Automatic
+
+	column inactivo_60d
+		dataType: int64
+		formatString: 0
+		lineageTag: 66543ce8-61f7-4d58-a67c-19a8f3fe99fd
+		summarizeBy: sum
+		sourceColumn: inactivo_60d
+
+		annotation SummarizationSetBy = Automatic
+
+	column candidato_optimizacion
+		dataType: int64
+		formatString: 0
+		lineageTag: f6e739be-eb58-4e21-8853-196a8a8b05c5
+		summarizeBy: sum
+		sourceColumn: candidato_optimizacion
+
+		annotation SummarizationSetBy = Automatic
+
+	column ahorro_potencial_usd
+		dataType: double
+		formatString: $#,0
+		lineageTag: 4e9c586c-8e46-4f27-97a3-b1c9a5e655ed
+		summarizeBy: sum
+		sourceColumn: ahorro_potencial_usd
+
+		annotation SummarizationSetBy = Automatic
+
+	partition fact_licencias_finops = m
+		mode: import
+		source =
+				let
+				  Origen = Csv.Document(File.Contents(RutaDatos & "\fact_licencias_finops.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				  #"Encabezados promovidos" = Table.PromoteHeaders(Origen, [PromoteAllScalars = true]),
+				  #"Tipos" = Table.TransformColumnTypes(#"Encabezados promovidos", {{"report_refresh_date", type date}, {"user_key", type text}, {"licencia_sku", type text}, {"tiene_suite_colab", Int64.Type}, {"costo_mensual_usd", type number}, {"is_deleted", Int64.Type}, {"activo_global_30d", Int64.Type}, {"inactivo_60d", Int64.Type}, {"candidato_optimizacion", Int64.Type}, {"ahorro_potencial_usd", type number}}, "en-US")
+				in
+				  #"Tipos"
+
+	annotation PBI_ResultType = Table

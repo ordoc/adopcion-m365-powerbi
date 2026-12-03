@@ -1,0 +1,80 @@
+table resumen_gobierno_mes
+	lineageTag: 771a8088-f20a-42cc-8f03-50d951dcfc64
+
+	column report_refresh_date
+		dataType: dateTime
+		isHidden
+		formatString: yyyy-MM-dd
+		lineageTag: fb615cee-c41f-4af4-b663-270f4bbadc3e
+		summarizeBy: none
+		sourceColumn: report_refresh_date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column cuentas_borradas_con_datos
+		dataType: int64
+		formatString: #,0
+		lineageTag: 5270384a-cf7b-4c88-b608-a02c1bbc1696
+		summarizeBy: sum
+		sourceColumn: cuentas_borradas_con_datos
+
+		annotation SummarizationSetBy = Automatic
+
+	column gb_retenidos_borradas
+		dataType: double
+		formatString: #,0.0
+		lineageTag: cdff55ce-231b-4a4b-a8b6-fbec7f7ad986
+		summarizeBy: sum
+		sourceColumn: gb_retenidos_borradas
+
+		annotation SummarizationSetBy = Automatic
+
+	column licencias_e3_subutilizadas
+		dataType: int64
+		formatString: #,0
+		lineageTag: fabeeb70-f7cf-4be3-8ee4-56f24bd23106
+		summarizeBy: sum
+		sourceColumn: licencias_e3_subutilizadas
+
+		annotation SummarizationSetBy = Automatic
+
+	column ahorro_mensual_usd
+		dataType: double
+		formatString: $#,0
+		lineageTag: 828e17dd-71e1-4e63-b338-7ccb00c49760
+		summarizeBy: sum
+		sourceColumn: ahorro_mensual_usd
+
+		annotation SummarizationSetBy = Automatic
+
+	column sitios_huerfanos_90d
+		dataType: int64
+		formatString: #,0
+		lineageTag: 20bfab6d-3e98-4909-8b0d-596e7b6aac57
+		summarizeBy: sum
+		sourceColumn: sitios_huerfanos_90d
+
+		annotation SummarizationSetBy = Automatic
+
+	column archivos_compartidos_externos
+		dataType: int64
+		formatString: #,0
+		lineageTag: 23802d9b-60b4-4656-b369-4161f247ca15
+		summarizeBy: sum
+		sourceColumn: archivos_compartidos_externos
+
+		annotation SummarizationSetBy = Automatic
+
+	partition resumen_gobierno_mes = m
+		mode: import
+		source =
+				let
+				  Origen = Csv.Document(File.Contents(RutaDatos & "\resumen_gobierno_mes.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				  #"Encabezados promovidos" = Table.PromoteHeaders(Origen, [PromoteAllScalars = true]),
+				  #"Tipos" = Table.TransformColumnTypes(#"Encabezados promovidos", {{"report_refresh_date", type date}, {"cuentas_borradas_con_datos", Int64.Type}, {"gb_retenidos_borradas", type number}, {"licencias_e3_subutilizadas", Int64.Type}, {"ahorro_mensual_usd", type number}, {"sitios_huerfanos_90d", Int64.Type}, {"archivos_compartidos_externos", Int64.Type}}, "en-US")
+				in
+				  #"Tipos"
+
+	annotation PBI_ResultType = Table

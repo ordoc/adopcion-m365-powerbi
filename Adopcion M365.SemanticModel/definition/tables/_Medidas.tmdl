@@ -1,0 +1,203 @@
+table _Medidas
+	lineageTag: c1dc5b41-6cca-4a14-aacd-dee5d365f313
+
+	measure 'Usuarios Vigentes' = VAR ult = MAX(dim_calendario[report_refresh_date]) RETURN CALCULATE(COUNTROWS(fact_licencias_finops), dim_calendario[report_refresh_date] = ult, fact_licencias_finops[is_deleted] = 0)
+		formatString: #,0
+		displayFolder: 1 Resumen
+		lineageTag: a2542b61-19d8-451a-8a5f-7dad15137992
+
+	measure 'Usuarios Suite Colab' = VAR ult = MAX(dim_calendario[report_refresh_date]) RETURN CALCULATE(COUNTROWS(fact_licencias_finops), dim_calendario[report_refresh_date] = ult, fact_licencias_finops[is_deleted] = 0, fact_licencias_finops[tiene_suite_colab] = 1)
+		formatString: #,0
+		displayFolder: 1 Resumen
+		lineageTag: d3e0eb12-b146-4a63-8068-fc3ca8acf45a
+
+	measure 'Usuarios Activos Global' = VAR ult = MAX(dim_calendario[report_refresh_date]) RETURN CALCULATE(SUM(fact_licencias_finops[activo_global_30d]), dim_calendario[report_refresh_date] = ult, fact_licencias_finops[is_deleted] = 0)
+		formatString: #,0
+		displayFolder: 1 Resumen
+		lineageTag: c49c2adc-52bb-499d-aa10-8879b2c01128
+
+	measure '% Adopcion Global' = DIVIDE([Usuarios Activos Global], [Usuarios Vigentes])
+		formatString: 0.0%
+		displayFolder: 1 Resumen
+		lineageTag: a3450f7a-4156-4c59-ae47-0cecc356e7ec
+
+	measure 'Barra Adopcion' = VAR p = [% Adopcion Global] VAR n = MAX(1, ROUND(p * 6, 0)) RETURN IF(ISBLANK(p), BLANK(), REPT("■", n))
+		displayFolder: 1 Resumen
+		lineageTag: 6cc3c91d-9d6f-4a67-b386-f27cfd1e85c5
+
+	measure 'Usuarios Activos Teams' = VAR ult = MAX(dim_calendario[report_refresh_date]) RETURN CALCULATE(SUM(fact_teams[activo_30d]), dim_calendario[report_refresh_date] = ult)
+		formatString: #,0
+		displayFolder: 1 Resumen
+		lineageTag: 0e2feaee-ea68-480c-a7ec-53af78accbae
+
+	measure '% Adopcion Teams' = DIVIDE([Usuarios Activos Teams], [Usuarios Suite Colab])
+		formatString: 0.0%
+		displayFolder: 1 Resumen
+		lineageTag: a8470027-8cf0-4508-b971-d0ca1297a719
+
+	measure 'Usuarios Activos OneDrive' = VAR ult = MAX(dim_calendario[report_refresh_date]) RETURN CALCULATE(SUM(fact_onedrive[activo_30d]), dim_calendario[report_refresh_date] = ult, fact_onedrive[is_deleted] = 0)
+		formatString: #,0
+		displayFolder: 1 Resumen
+		lineageTag: 7c17635e-e737-414b-999c-76a954f7b8be
+
+	measure '% Adopcion OneDrive' = DIVIDE([Usuarios Activos OneDrive], [Usuarios Suite Colab])
+		formatString: 0.0%
+		displayFolder: 1 Resumen
+		lineageTag: 718743b4-7131-413a-93c6-4875b324f0b7
+
+	measure 'Sitios SharePoint Total' = VAR ult = MAX(dim_calendario[report_refresh_date]) RETURN CALCULATE(COUNTROWS(fact_sharepoint), dim_calendario[report_refresh_date] = ult)
+		formatString: #,0
+		displayFolder: 1 Resumen
+		lineageTag: 8f92a2ab-bc54-4dec-a405-8984d188651c
+
+	measure 'Sitios SharePoint Activos' = VAR ult = MAX(dim_calendario[report_refresh_date]) RETURN CALCULATE(SUM(fact_sharepoint[activo_30d]), dim_calendario[report_refresh_date] = ult)
+		formatString: #,0
+		displayFolder: 1 Resumen
+		lineageTag: 47ee5890-b0e0-4267-a7c8-ea3d75bd10ce
+
+	measure '% Sitios SP Activos' = DIVIDE([Sitios SharePoint Activos], [Sitios SharePoint Total])
+		formatString: 0.0%
+		displayFolder: 1 Resumen
+		lineageTag: 07a1470b-3c8b-4ed6-81d2-b47a0b7347db
+
+	measure 'Mensajes Canales Teams' = VAR ult = MAX(dim_calendario[report_refresh_date]) RETURN CALCULATE(SUM(fact_teams[team_chat_messages]), dim_calendario[report_refresh_date] = ult)
+		formatString: #,0
+		displayFolder: 2 Colaboracion
+		lineageTag: 31227b5d-39f9-4c45-8356-dbd6816cbea0
+
+	measure 'Chats Privados Teams' = VAR ult = MAX(dim_calendario[report_refresh_date]) RETURN CALCULATE(SUM(fact_teams[private_chat_messages]), dim_calendario[report_refresh_date] = ult)
+		formatString: #,0
+		displayFolder: 2 Colaboracion
+		lineageTag: 3f8ed9d3-3a61-469c-a980-291e96d26d3c
+
+	measure 'Reuniones Teams' = VAR ult = MAX(dim_calendario[report_refresh_date]) RETURN CALCULATE(SUM(fact_teams[meetings]), dim_calendario[report_refresh_date] = ult)
+		formatString: #,0
+		displayFolder: 2 Colaboracion
+		lineageTag: dc7804a5-e760-47f0-9061-f395691cf7a9
+
+	measure 'Llamadas Teams' = VAR ult = MAX(dim_calendario[report_refresh_date]) RETURN CALCULATE(SUM(fact_teams[calls]), dim_calendario[report_refresh_date] = ult)
+		formatString: #,0
+		displayFolder: 2 Colaboracion
+		lineageTag: bfef8e14-59b6-4db1-961e-99c209e93def
+
+	measure '% Madurez Canales' = DIVIDE([Mensajes Canales Teams], [Mensajes Canales Teams] + [Chats Privados Teams])
+		formatString: 0.0%
+		displayFolder: 2 Colaboracion
+		lineageTag: 0c25a306-3f31-4967-8503-9d7d6f21ef93
+
+	measure 'GB SharePoint' = VAR ult = MAX(dim_calendario[report_refresh_date]) RETURN CALCULATE(SUM(fact_sharepoint[storage_used_gb]), dim_calendario[report_refresh_date] = ult)
+		formatString: #,0.0
+		displayFolder: 2 Colaboracion
+		lineageTag: 50450cc7-5287-43f6-a536-09981438251e
+
+	measure 'Archivos Externos SP' = VAR ult = MAX(dim_calendario[report_refresh_date]) RETURN CALCULATE(SUM(fact_sharepoint[external_sharing_files]), dim_calendario[report_refresh_date] = ult)
+		formatString: #,0
+		displayFolder: 2 Colaboracion
+		lineageTag: 610671d2-2d1e-446e-a36f-15458a1adc54
+
+	measure 'Sitios Huerfanos SP' = VAR ult = MAX(dim_calendario[report_refresh_date]) RETURN CALCULATE(SUM(fact_sharepoint[huerfano_90d]), dim_calendario[report_refresh_date] = ult)
+		formatString: #,0
+		displayFolder: 2 Colaboracion
+		lineageTag: 81e85859-dab8-40ca-be3f-707e7941e762
+
+	measure 'GB OneDrive' = VAR ult = MAX(dim_calendario[report_refresh_date]) RETURN CALCULATE(SUM(fact_onedrive[storage_used_gb]), dim_calendario[report_refresh_date] = ult)
+		formatString: #,0.0
+		displayFolder: 3 OneDrive y Licencias
+		lineageTag: 188415a5-3f16-4ccd-b812-4f53fb6b2f80
+
+	measure 'TB OneDrive' = DIVIDE([GB OneDrive], 1024)
+		formatString: 0.00" TB"
+		displayFolder: 3 OneDrive y Licencias
+		lineageTag: a7f2e7d0-9f79-432b-96de-b9f614e81cf7
+
+	measure 'Archivos OneDrive' = VAR ult = MAX(dim_calendario[report_refresh_date]) RETURN CALCULATE(SUM(fact_onedrive[file_count]), dim_calendario[report_refresh_date] = ult, fact_onedrive[is_deleted] = 0)
+		formatString: #,0
+		displayFolder: 3 OneDrive y Licencias
+		lineageTag: daefe05c-664e-4db0-800c-2cb4245a8367
+
+	measure 'Archivos Activos OD' = VAR ult = MAX(dim_calendario[report_refresh_date]) RETURN CALCULATE(SUM(fact_onedrive[active_file_count]), dim_calendario[report_refresh_date] = ult, fact_onedrive[is_deleted] = 0)
+		formatString: #,0
+		displayFolder: 3 OneDrive y Licencias
+		lineageTag: 175cea95-b41e-4f56-8e43-79d63ec02c81
+
+	measure '% Archivos Activos OD' = DIVIDE([Archivos Activos OD], [Archivos OneDrive])
+		formatString: 0.0%
+		displayFolder: 3 OneDrive y Licencias
+		lineageTag: 8a5bf746-671c-4e8b-957f-fcd39c30f8e8
+
+	measure 'Costo Mensual Licencias' = VAR ult = MAX(dim_calendario[report_refresh_date]) RETURN CALCULATE(SUM(fact_licencias_finops[costo_mensual_usd]), dim_calendario[report_refresh_date] = ult)
+		formatString: $#,0
+		displayFolder: 3 OneDrive y Licencias
+		lineageTag: 5021e82a-381d-4a2b-8983-cd9820524eeb
+
+	measure 'E3 Subutilizadas' = VAR ult = MAX(dim_calendario[report_refresh_date]) RETURN CALCULATE(COUNTROWS(fact_licencias_finops), dim_calendario[report_refresh_date] = ult, fact_licencias_finops[is_deleted] = 0, fact_licencias_finops[candidato_optimizacion] = 1)
+		formatString: #,0
+		displayFolder: 3 OneDrive y Licencias
+		lineageTag: 917c3eab-5bf5-4dce-a48b-559d11b5cec4
+
+	measure 'Ahorro Mensual USD' = VAR ult = MAX(dim_calendario[report_refresh_date]) RETURN CALCULATE(SUM(fact_licencias_finops[ahorro_potencial_usd]), dim_calendario[report_refresh_date] = ult)
+		formatString: $#,0
+		displayFolder: 3 OneDrive y Licencias
+		lineageTag: 138ec73c-0237-477f-8888-adfb14ca85ac
+
+	measure 'Ahorro Anual USD' = [Ahorro Mensual USD] * 12
+		formatString: $#,0
+		displayFolder: 3 OneDrive y Licencias
+		lineageTag: ebfd1fdb-6dcb-4f42-a98f-c5ba783b8f3c
+
+	measure 'Cuentas Borradas con Datos' = VAR ult = MAX(dim_calendario[report_refresh_date]) RETURN CALCULATE(COUNTROWS(fact_onedrive), dim_calendario[report_refresh_date] = ult, fact_onedrive[is_deleted] = 1, fact_onedrive[storage_used_gb] > 0)
+		formatString: #,0
+		displayFolder: 4 Gobierno y Calidad
+		lineageTag: 42fdd05c-84d6-4556-9258-7c80e89fd430
+
+	measure 'GB en Cuentas Borradas' = VAR ult = MAX(dim_calendario[report_refresh_date]) RETURN CALCULATE(SUM(fact_onedrive[storage_used_gb]), dim_calendario[report_refresh_date] = ult, fact_onedrive[is_deleted] = 1)
+		formatString: #,0" GB"
+		displayFolder: 4 Gobierno y Calidad
+		lineageTag: be744353-bb2d-4651-8d02-98e722cb0c1b
+
+	measure 'Controles QA' = "29 / 29"
+		displayFolder: 4 Gobierno y Calidad
+		lineageTag: 7af4b366-cbd6-4a87-9ef1-8db522b2c9ab
+
+	measure 'Dominios Unificados' = DISTINCTCOUNT(dim_empresa[dominio])
+		formatString: #,0
+		displayFolder: 4 Gobierno y Calidad
+		lineageTag: 1ac38f23-033e-4da9-9b89-4021a28cf649
+
+	measure 'Mensaje Resumen' = VAR c = FORMAT(MAX(dim_calendario[report_refresh_date]), "mmm yyyy") VAR e = SELECTEDVALUE(dim_empresa[empresa_nombre], "15 empresas") VAR a = SELECTEDVALUE(dim_area[area], "8 áreas") RETURN "Corte: " & c & "  ·  " & e & "  ·  " & a & "  ·  Datos sintéticos (Graph API)"
+		isHidden
+		displayFolder: 5 Contexto
+		lineageTag: 7d1eed1e-69cd-40e0-bec1-faad9b6ebaa2
+
+	measure 'Mensaje Colaboracion' = VAR c = FORMAT(MAX(dim_calendario[report_refresh_date]), "mmm yyyy") VAR a = SELECTEDVALUE(dim_area[area], "8 áreas") RETURN "Corte: " & c & "  ·  " & a & "  ·  Madurez canales: " & FORMAT([% Madurez Canales], "0.0%") & "  ·  Sitios SP activos: " & FORMAT([% Sitios SP Activos], "0.0%")
+		isHidden
+		displayFolder: 5 Contexto
+		lineageTag: 1bde02b1-b149-4874-9222-96c0f39cfdd1
+
+	measure 'Mensaje FinOps' = VAR c = FORMAT(MAX(dim_calendario[report_refresh_date]), "mmm yyyy") RETURN "Corte: " & c & "  ·  Gasto licencias: " & FORMAT([Costo Mensual Licencias], "$#,0") & "/mes  ·  Ahorro potencial: " & FORMAT([Ahorro Anual USD], "$#,0") & "/año"
+		isHidden
+		displayFolder: 5 Contexto
+		lineageTag: 8ef6a1b1-6f9f-4040-9982-8fef20608d3c
+
+	measure 'Mensaje Gobierno' = "Gobierno M365 y Calidad de Datos (29/29 controles) · Migración progresiva 3 meses (licencia al migrar) · 4 planes · 8 áreas"
+		isHidden
+		displayFolder: 5 Contexto
+		lineageTag: 8cf3c332-0899-46ad-b799-0bcad315e9f4
+
+	column _
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 054cf858-2caf-4640-9e03-92419d8a2527
+		summarizeBy: none
+		sourceColumn: _
+
+	partition _Medidas = m
+		mode: import
+		source =
+				let
+				  Origen = #table(type table [_ = Int64.Type], {{1}})
+				in
+				  Origen
+
+	annotation PBI_ResultType = Table

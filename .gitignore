@@ -1,0 +1,12 @@
+*.pbix
+*.pdf
+*.abf
+.pbi/
+**/localSettings.json
+**/diagramLayout.json
+__pycache__/
+*.pyc
+Datos_reales/
+.env
+desktop.ini
+.DS_Store

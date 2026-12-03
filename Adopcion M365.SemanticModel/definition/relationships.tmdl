@@ -1,0 +1,47 @@
+relationship 2a79f181-bb8f-4f59-931d-e60e11cb17b0
+	fromColumn: dim_usuario.empresa_id
+	toColumn: dim_empresa.empresa_id
+
+relationship 65668e37-ab9e-4c23-9f1a-90d946ee7edb
+	fromColumn: dim_usuario.area
+	toColumn: dim_area.area
+
+relationship 876657ea-6b6a-4751-9903-17c8f7487d48
+	fromColumn: fact_onedrive.user_key
+	toColumn: dim_usuario.user_key
+
+relationship fb08bf6d-f171-4577-a54a-47779320657f
+	fromColumn: fact_teams.user_key
+	toColumn: dim_usuario.user_key
+
+relationship 96b17f3a-d357-4e73-9cd4-251b192920a6
+	fromColumn: fact_licencias_finops.user_key
+	toColumn: dim_usuario.user_key
+
+relationship 89290dc0-850e-46f5-8012-aa23bf078bc5
+	fromColumn: fact_sharepoint.empresa_id
+	toColumn: dim_empresa.empresa_id
+
+relationship 548e7035-79f9-42c9-909f-4601d6543b64
+	fromColumn: fact_sharepoint.area
+	toColumn: dim_area.area
+
+relationship 67435217-b283-419c-b0d2-8edb0ed7b93d
+	fromColumn: fact_onedrive.report_refresh_date
+	toColumn: dim_calendario.report_refresh_date
+
+relationship 3c1d632b-4c17-4fea-bcda-3ea16c908d04
+	fromColumn: fact_teams.report_refresh_date
+	toColumn: dim_calendario.report_refresh_date
+
+relationship e15ea11d-84ec-485c-b310-79b9400f4b82
+	fromColumn: fact_sharepoint.report_refresh_date
+	toColumn: dim_calendario.report_refresh_date
+
+relationship ccae99ba-b789-4930-bb9f-5fe116303302
+	fromColumn: fact_licencias_finops.report_refresh_date
+	toColumn: dim_calendario.report_refresh_date
+
+relationship 730bd611-7fa3-447a-b554-e95061ce4db7
+	fromColumn: resumen_gobierno_mes.report_refresh_date
+	toColumn: dim_calendario.report_refresh_date

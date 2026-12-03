@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "Adopcion M365"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "4e78fdb9-ad52-492d-bdc8-39ec39aad1fd"
+  }
+}

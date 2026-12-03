@@ -1,0 +1,1321 @@
+report_refresh_date,site_id,empresa_id,area,tipo_sitio,file_count,active_file_count,page_views,visited_page_count,storage_used_gb,external_sharing_files,activo_30d,huerfano_90d
+2026-01-31,SP-001,EMP-01,Talento Humano,Canal de Área (Teams),473,137,125,12,21.4,15,1,0
+2026-01-31,SP-002,EMP-01,Comercial,Canal de Área (Teams),1166,389,488,27,7.99,26,1,0
+2026-01-31,SP-003,EMP-01,Producción,Canal de Área (Teams),1284,446,278,28,30.32,1,1,0
+2026-01-31,SP-004,EMP-01,Logística,Canal de Área (Teams),1530,575,259,12,41.82,1,1,0
+2026-01-31,SP-005,EMP-01,Calidad,Canal de Área (Teams),469,0,3,2,13.65,0,0,0
+2026-01-31,SP-006,EMP-01,TI & Datos,Proyecto,991,224,483,17,13.57,1,1,0
+2026-01-31,SP-007,EMP-01,Operaciones,Proyecto,656,0,1,2,23.12,0,0,0
+2026-01-31,SP-008,EMP-01,Finanzas,Proyecto,343,0,1,2,3.36,0,0,0
+2026-01-31,SP-009,EMP-02,TI & Datos,Canal de Área (Teams),1052,351,131,36,12.89,2,1,0
+2026-01-31,SP-010,EMP-02,Calidad,Canal de Área (Teams),1830,299,374,21,43.99,2,1,0
+2026-01-31,SP-011,EMP-02,Producción,Canal de Área (Teams),1514,0,4,3,9.08,0,0,0
+2026-01-31,SP-012,EMP-02,Operaciones,Canal de Área (Teams),865,214,71,34,43.95,3,1,0
+2026-01-31,SP-013,EMP-02,Talento Humano,Canal de Área (Teams),1693,648,72,18,29.39,82,1,0
+2026-01-31,SP-014,EMP-02,Logística,Proyecto,831,306,157,26,15.55,1,1,0
+2026-01-31,SP-015,EMP-02,Comercial,Proyecto,599,0,7,3,6.29,0,0,0
+2026-01-31,SP-016,EMP-02,Finanzas,Proyecto,373,0,4,2,16.44,70,0,0
+2026-01-31,SP-017,EMP-03,Producción,Canal de Área (Teams),201,0,3,3,25.37,0,0,0
+2026-01-31,SP-018,EMP-03,Comercial,Canal de Área (Teams),530,0,3,2,7.67,0,0,0
+2026-01-31,SP-019,EMP-03,Calidad,Canal de Área (Teams),1231,416,499,16,17.11,3,1,0
+2026-01-31,SP-020,EMP-03,Talento Humano,Canal de Área (Teams),202,0,4,3,26.36,59,0,0
+2026-01-31,SP-021,EMP-03,Logística,Canal de Área (Teams),136,0,0,0,6.04,0,0,0
+2026-01-31,SP-022,EMP-03,TI & Datos,Proyecto,111,0,1,2,11.86,0,0,0
+2026-01-31,SP-023,EMP-03,Finanzas,Proyecto,783,0,1,1,23.22,0,0,0
+2026-01-31,SP-024,EMP-03,Operaciones,Proyecto,149,0,5,2,15.53,0,0,0
+2026-01-31,SP-025,EMP-04,Calidad,Canal de Área (Teams),674,154,604,14,22.37,1,1,0
+2026-01-31,SP-026,EMP-04,Comercial,Canal de Área (Teams),966,0,2,1,34.07,15,0,0
+2026-01-31,SP-027,EMP-04,Logística,Canal de Área (Teams),567,0,2,1,44.01,0,0,0
+2026-01-31,SP-028,EMP-04,Operaciones,Canal de Área (Teams),507,0,4,3,4.65,83,0,0
+2026-01-31,SP-029,EMP-04,TI & Datos,Canal de Área (Teams),835,250,262,20,42.54,3,1,0
+2026-01-31,SP-030,EMP-04,Producción,Proyecto,622,88,192,11,4.86,2,1,0
+2026-01-31,SP-031,EMP-04,Talento Humano,Proyecto,685,0,3,1,4.88,0,0,0
+2026-01-31,SP-032,EMP-04,Finanzas,Proyecto,942,0,7,2,2.54,0,0,0
+2026-01-31,SP-033,EMP-05,Finanzas,Canal de Área (Teams),363,0,7,1,38.6,0,0,0
+2026-01-31,SP-034,EMP-05,Comercial,Canal de Área (Teams),231,33,100,6,40.42,0,1,0
+2026-01-31,SP-035,EMP-05,Talento Humano,Canal de Área (Teams),225,0,1,1,20.29,0,0,0
+2026-01-31,SP-036,EMP-05,TI & Datos,Canal de Área (Teams),1272,0,1,1,18.27,0,0,0
+2026-01-31,SP-037,EMP-05,Calidad,Canal de Área (Teams),1483,387,508,20,26.84,3,1,0
+2026-01-31,SP-038,EMP-05,Producción,Proyecto,419,0,5,2,5.61,0,0,0
+2026-01-31,SP-039,EMP-05,Logística,Proyecto,1028,401,177,15,7.86,2,1,0
+2026-01-31,SP-040,EMP-05,Operaciones,Proyecto,156,41,491,20,7.76,1,1,0
+2026-02-28,SP-001,EMP-01,Talento Humano,Canal de Área (Teams),523,116,108,11,25.51,62,1,0
+2026-02-28,SP-002,EMP-01,Comercial,Canal de Área (Teams),1210,213,409,5,12.72,48,1,0
+2026-02-28,SP-003,EMP-01,Producción,Canal de Área (Teams),1284,0,6,3,30.32,0,0,0
+2026-02-28,SP-004,EMP-01,Logística,Canal de Área (Teams),1599,657,589,17,45.44,0,1,0
+2026-02-28,SP-005,EMP-01,Calidad,Canal de Área (Teams),494,198,193,5,18.36,1,1,0
+2026-02-28,SP-006,EMP-01,TI & Datos,Proyecto,991,0,1,3,13.57,0,0,0
+2026-02-28,SP-007,EMP-01,Operaciones,Proyecto,656,0,0,0,23.12,0,0,0
+2026-02-28,SP-008,EMP-01,Finanzas,Proyecto,343,0,1,2,3.36,0,0,0
+2026-02-28,SP-009,EMP-02,TI & Datos,Canal de Área (Teams),1143,307,186,43,14.16,3,1,0
+2026-02-28,SP-010,EMP-02,Calidad,Canal de Área (Teams),1912,770,135,6,48.75,1,1,0
+2026-02-28,SP-011,EMP-02,Producción,Canal de Área (Teams),1514,0,4,3,9.08,0,0,0
+2026-02-28,SP-012,EMP-02,Operaciones,Canal de Área (Teams),962,172,194,23,45.15,2,1,0
+2026-02-28,SP-013,EMP-02,Talento Humano,Canal de Área (Teams),1693,0,7,3,29.39,16,0,0
+2026-02-28,SP-014,EMP-02,Logística,Proyecto,963,370,536,29,19.58,1,1,0
+2026-02-28,SP-015,EMP-02,Comercial,Proyecto,667,275,441,38,10.62,2,1,0
+2026-02-28,SP-016,EMP-02,Finanzas,Proyecto,373,0,0,0,16.44,59,0,0
+2026-02-28,SP-017,EMP-03,Producción,Canal de Área (Teams),201,0,0,0,25.37,0,0,0
+2026-02-28,SP-018,EMP-03,Comercial,Canal de Área (Teams),530,0,0,0,7.67,0,0,0
+2026-02-28,SP-019,EMP-03,Calidad,Canal de Área (Teams),1231,0,1,1,17.11,0,0,0
+2026-02-28,SP-020,EMP-03,Talento Humano,Canal de Área (Teams),202,0,1,1,26.36,66,0,0
+2026-02-28,SP-021,EMP-03,Logística,Canal de Área (Teams),257,69,282,42,7.88,1,1,0
+2026-02-28,SP-022,EMP-03,TI & Datos,Proyecto,221,31,290,14,15.59,0,1,0
+2026-02-28,SP-023,EMP-03,Finanzas,Proyecto,783,0,5,2,23.22,0,0,0
+2026-02-28,SP-024,EMP-03,Operaciones,Proyecto,149,0,8,1,15.53,0,0,0
+2026-02-28,SP-025,EMP-04,Calidad,Canal de Área (Teams),719,313,286,39,23.42,1,1,0
+2026-02-28,SP-026,EMP-04,Comercial,Canal de Área (Teams),966,0,3,3,34.07,51,0,0
+2026-02-28,SP-027,EMP-04,Logística,Canal de Área (Teams),682,176,165,38,47.25,2,1,0
+2026-02-28,SP-028,EMP-04,Operaciones,Canal de Área (Teams),507,0,7,2,4.65,31,0,0
+2026-02-28,SP-029,EMP-04,TI & Datos,Canal de Área (Teams),835,0,3,3,42.54,0,0,0
+2026-02-28,SP-030,EMP-04,Producción,Proyecto,767,247,381,5,7.89,1,1,0
+2026-02-28,SP-031,EMP-04,Talento Humano,Proyecto,685,0,2,1,4.88,0,0,0
+2026-02-28,SP-032,EMP-04,Finanzas,Proyecto,942,0,4,2,2.54,0,0,0
+2026-02-28,SP-033,EMP-05,Finanzas,Canal de Área (Teams),363,0,2,1,38.6,0,0,0
+2026-02-28,SP-034,EMP-05,Comercial,Canal de Área (Teams),231,0,5,3,40.42,0,0,0
+2026-02-28,SP-035,EMP-05,Talento Humano,Canal de Área (Teams),225,0,6,2,20.29,0,0,0
+2026-02-28,SP-036,EMP-05,TI & Datos,Canal de Área (Teams),1360,533,152,44,22.98,0,1,0
+2026-02-28,SP-037,EMP-05,Calidad,Canal de Área (Teams),1577,519,393,32,29.58,2,1,0
+2026-02-28,SP-038,EMP-05,Producción,Proyecto,419,0,5,1,5.61,0,0,0
+2026-02-28,SP-039,EMP-05,Logística,Proyecto,1028,0,4,3,7.86,0,0,0
+2026-02-28,SP-040,EMP-05,Operaciones,Proyecto,156,0,5,3,7.76,0,0,0
+2026-02-28,SP-041,EMP-06,Comercial,Canal de Área (Teams),724,253,475,27,20.42,2,1,0
+2026-02-28,SP-042,EMP-06,Finanzas,Canal de Área (Teams),1584,478,521,45,42.31,2,1,0
+2026-02-28,SP-043,EMP-06,Producción,Canal de Área (Teams),251,0,1,2,13.96,0,0,0
+2026-02-28,SP-044,EMP-06,Logística,Canal de Área (Teams),1244,0,4,2,10.66,0,0,0
+2026-02-28,SP-045,EMP-06,Talento Humano,Canal de Área (Teams),913,406,460,30,24.14,1,1,0
+2026-02-28,SP-046,EMP-06,Operaciones,Proyecto,109,0,2,3,16.96,67,0,0
+2026-02-28,SP-047,EMP-06,TI & Datos,Proyecto,610,0,8,2,1.62,42,0,0
+2026-02-28,SP-048,EMP-06,Calidad,Proyecto,631,184,555,20,9.68,0,1,0
+2026-02-28,SP-049,EMP-07,Finanzas,Canal de Área (Teams),573,143,460,30,34.46,1,1,0
+2026-02-28,SP-050,EMP-07,Producción,Canal de Área (Teams),1137,206,411,19,22.35,2,1,0
+2026-02-28,SP-051,EMP-07,TI & Datos,Canal de Área (Teams),669,0,5,1,8.72,0,0,0
+2026-02-28,SP-052,EMP-07,Logística,Canal de Área (Teams),1591,0,8,3,45.67,0,0,0
+2026-02-28,SP-053,EMP-07,Comercial,Canal de Área (Teams),1351,0,1,2,33.83,0,0,0
+2026-02-28,SP-054,EMP-07,Operaciones,Proyecto,594,0,2,3,23.78,0,0,0
+2026-02-28,SP-055,EMP-07,Talento Humano,Proyecto,227,98,65,19,8.0,61,1,0
+2026-02-28,SP-056,EMP-07,Calidad,Proyecto,482,187,572,22,17.72,74,1,0
+2026-02-28,SP-057,EMP-08,Talento Humano,Canal de Área (Teams),895,0,1,2,4.96,0,0,0
+2026-02-28,SP-058,EMP-08,TI & Datos,Canal de Área (Teams),664,0,2,3,9.58,0,0,0
+2026-02-28,SP-059,EMP-08,Finanzas,Canal de Área (Teams),270,117,464,25,41.63,0,1,0
+2026-02-28,SP-060,EMP-08,Producción,Canal de Área (Teams),975,0,4,2,29.26,0,0,0
+2026-02-28,SP-061,EMP-08,Logística,Canal de Área (Teams),1339,0,0,0,3.03,84,0,0
+2026-02-28,SP-062,EMP-08,Operaciones,Proyecto,232,101,462,13,16.57,3,1,0
+2026-02-28,SP-063,EMP-08,Calidad,Proyecto,578,0,2,3,7.33,0,0,0
+2026-02-28,SP-064,EMP-08,Comercial,Proyecto,454,0,6,2,19.86,30,0,0
+2026-02-28,SP-065,EMP-09,Comercial,Canal de Área (Teams),128,0,5,1,15.9,0,0,0
+2026-02-28,SP-066,EMP-09,Operaciones,Canal de Área (Teams),1416,0,0,0,33.76,0,0,0
+2026-02-28,SP-067,EMP-09,Calidad,Canal de Área (Teams),431,127,124,41,34.11,3,1,0
+2026-02-28,SP-068,EMP-09,TI & Datos,Canal de Área (Teams),637,255,518,18,20.65,0,1,0
+2026-02-28,SP-069,EMP-09,Finanzas,Canal de Área (Teams),1742,0,2,3,3.36,0,0,0
+2026-02-28,SP-070,EMP-09,Producción,Proyecto,756,0,4,3,15.9,0,0,0
+2026-02-28,SP-071,EMP-09,Logística,Proyecto,231,101,158,20,5.07,0,1,0
+2026-02-28,SP-072,EMP-09,Talento Humano,Proyecto,943,0,8,1,9.24,0,0,0
+2026-02-28,SP-073,EMP-10,Talento Humano,Canal de Área (Teams),706,0,6,1,3.75,61,0,0
+2026-02-28,SP-074,EMP-10,Finanzas,Canal de Área (Teams),620,0,5,2,37.63,0,0,0
+2026-02-28,SP-075,EMP-10,TI & Datos,Canal de Área (Teams),1884,0,8,2,19.33,45,0,0
+2026-02-28,SP-076,EMP-10,Operaciones,Canal de Área (Teams),1230,0,8,2,7.3,13,0,0
+2026-02-28,SP-077,EMP-10,Comercial,Canal de Área (Teams),1528,0,2,3,6.21,0,0,0
+2026-02-28,SP-078,EMP-10,Calidad,Proyecto,353,112,339,6,21.75,31,1,0
+2026-02-28,SP-079,EMP-10,Producción,Proyecto,240,0,5,2,15.25,0,0,0
+2026-02-28,SP-080,EMP-10,Logística,Proyecto,808,0,8,1,16.04,0,0,0
+2026-03-31,SP-001,EMP-01,Talento Humano,Canal de Área (Teams),668,225,96,34,29.46,34,1,0
+2026-03-31,SP-002,EMP-01,Comercial,Canal de Área (Teams),1210,0,6,1,12.72,61,0,0
+2026-03-31,SP-003,EMP-01,Producción,Canal de Área (Teams),1284,0,5,3,30.32,0,0,0
+2026-03-31,SP-004,EMP-01,Logística,Canal de Área (Teams),1599,0,1,2,45.44,0,0,0
+2026-03-31,SP-005,EMP-01,Calidad,Canal de Área (Teams),494,0,0,0,18.36,0,0,0
+2026-03-31,SP-006,EMP-01,TI & Datos,Proyecto,991,0,0,0,13.57,0,0,0
+2026-03-31,SP-007,EMP-01,Operaciones,Proyecto,656,0,1,3,23.12,0,0,0
+2026-03-31,SP-008,EMP-01,Finanzas,Proyecto,343,0,3,2,3.36,0,0,0
+2026-03-31,SP-009,EMP-02,TI & Datos,Canal de Área (Teams),1143,0,6,2,14.16,0,0,0
+2026-03-31,SP-010,EMP-02,Calidad,Canal de Área (Teams),1912,0,5,2,48.75,0,0,0
+2026-03-31,SP-011,EMP-02,Producción,Canal de Área (Teams),1514,0,5,2,9.08,0,0,0
+2026-03-31,SP-012,EMP-02,Operaciones,Canal de Área (Teams),962,0,0,0,45.15,0,0,0
+2026-03-31,SP-013,EMP-02,Talento Humano,Canal de Área (Teams),1818,260,620,8,33.38,35,1,0
+2026-03-31,SP-014,EMP-02,Logística,Proyecto,963,0,4,3,19.58,0,0,0
+2026-03-31,SP-015,EMP-02,Comercial,Proyecto,736,183,391,15,11.67,0,1,0
+2026-03-31,SP-016,EMP-02,Finanzas,Proyecto,373,0,2,3,16.44,22,0,0
+2026-03-31,SP-017,EMP-03,Producción,Canal de Área (Teams),279,89,344,35,26.24,1,1,0
+2026-03-31,SP-018,EMP-03,Comercial,Canal de Área (Teams),557,125,546,30,10.87,2,1,0
+2026-03-31,SP-019,EMP-03,Calidad,Canal de Área (Teams),1231,0,8,1,17.11,0,0,0
+2026-03-31,SP-020,EMP-03,Talento Humano,Canal de Área (Teams),202,0,6,2,26.36,79,0,0
+2026-03-31,SP-021,EMP-03,Logística,Canal de Área (Teams),341,135,587,9,10.05,3,1,0
+2026-03-31,SP-022,EMP-03,TI & Datos,Proyecto,297,46,42,44,18.82,3,1,0
+2026-03-31,SP-023,EMP-03,Finanzas,Proyecto,783,0,5,3,23.22,0,0,0
+2026-03-31,SP-024,EMP-03,Operaciones,Proyecto,238,48,261,28,20.11,3,1,0
+2026-03-31,SP-025,EMP-04,Calidad,Canal de Área (Teams),804,238,566,15,25.16,2,1,0
+2026-03-31,SP-026,EMP-04,Comercial,Canal de Área (Teams),997,294,583,41,38.53,47,1,0
+2026-03-31,SP-027,EMP-04,Logística,Canal de Área (Teams),682,0,6,2,47.25,0,0,0
+2026-03-31,SP-028,EMP-04,Operaciones,Canal de Área (Teams),533,126,199,22,8.39,18,1,0
+2026-03-31,SP-029,EMP-04,TI & Datos,Canal de Área (Teams),880,233,202,18,47.1,1,1,0
+2026-03-31,SP-030,EMP-04,Producción,Proyecto,797,363,155,38,12.59,3,1,0
+2026-03-31,SP-031,EMP-04,Talento Humano,Proyecto,685,0,3,3,4.88,0,0,0
+2026-03-31,SP-032,EMP-04,Finanzas,Proyecto,1014,376,162,40,5.43,1,1,0
+2026-03-31,SP-033,EMP-05,Finanzas,Canal de Área (Teams),448,130,45,40,41.4,1,1,0
+2026-03-31,SP-034,EMP-05,Comercial,Canal de Área (Teams),279,54,448,30,42.84,1,1,0
+2026-03-31,SP-035,EMP-05,Talento Humano,Canal de Área (Teams),225,0,8,1,20.29,0,0,0
+2026-03-31,SP-036,EMP-05,TI & Datos,Canal de Área (Teams),1379,272,481,42,27.31,1,1,0
+2026-03-31,SP-037,EMP-05,Calidad,Canal de Área (Teams),1661,390,355,20,34.27,3,1,0
+2026-03-31,SP-038,EMP-05,Producción,Proyecto,419,0,4,1,5.61,0,0,0
+2026-03-31,SP-039,EMP-05,Logística,Proyecto,1134,310,606,16,10.66,1,1,0
+2026-03-31,SP-040,EMP-05,Operaciones,Proyecto,293,104,457,28,9.45,2,1,0
+2026-03-31,SP-041,EMP-06,Comercial,Canal de Área (Teams),724,0,6,2,20.42,0,0,0
+2026-03-31,SP-042,EMP-06,Finanzas,Canal de Área (Teams),1703,598,616,10,43.65,2,1,0
+2026-03-31,SP-043,EMP-06,Producción,Canal de Área (Teams),251,0,5,2,13.96,0,0,0
+2026-03-31,SP-044,EMP-06,Logística,Canal de Área (Teams),1244,0,0,0,10.66,0,0,0
+2026-03-31,SP-045,EMP-06,Talento Humano,Canal de Área (Teams),913,0,8,1,24.14,0,0,0
+2026-03-31,SP-046,EMP-06,Operaciones,Proyecto,109,0,3,2,16.96,63,0,0
+2026-03-31,SP-047,EMP-06,TI & Datos,Proyecto,610,0,2,2,1.62,29,0,0
+2026-03-31,SP-048,EMP-06,Calidad,Proyecto,692,104,140,31,13.5,3,1,0
+2026-03-31,SP-049,EMP-07,Finanzas,Canal de Área (Teams),573,0,3,2,34.46,0,0,0
+2026-03-31,SP-050,EMP-07,Producción,Canal de Área (Teams),1270,439,128,20,24.85,0,1,0
+2026-03-31,SP-051,EMP-07,TI & Datos,Canal de Área (Teams),669,0,0,0,8.72,0,0,0
+2026-03-31,SP-052,EMP-07,Logística,Canal de Área (Teams),1715,686,305,7,48.61,1,1,0
+2026-03-31,SP-053,EMP-07,Comercial,Canal de Área (Teams),1351,0,8,2,33.83,0,0,0
+2026-03-31,SP-054,EMP-07,Operaciones,Proyecto,594,0,5,1,23.78,0,0,0
+2026-03-31,SP-055,EMP-07,Talento Humano,Proyecto,227,0,0,0,8.0,73,0,0
+2026-03-31,SP-056,EMP-07,Calidad,Proyecto,482,0,5,3,17.72,35,0,0
+2026-03-31,SP-057,EMP-08,Talento Humano,Canal de Área (Teams),895,0,2,3,4.96,0,0,0
+2026-03-31,SP-058,EMP-08,TI & Datos,Canal de Área (Teams),664,0,4,1,9.58,0,0,0
+2026-03-31,SP-059,EMP-08,Finanzas,Canal de Área (Teams),270,0,6,1,41.63,0,0,0
+2026-03-31,SP-060,EMP-08,Producción,Canal de Área (Teams),975,0,3,1,29.26,0,0,0
+2026-03-31,SP-061,EMP-08,Logística,Canal de Área (Teams),1339,0,5,2,3.03,22,0,0
+2026-03-31,SP-062,EMP-08,Operaciones,Proyecto,232,0,7,1,16.57,0,0,0
+2026-03-31,SP-063,EMP-08,Calidad,Proyecto,578,0,6,2,7.33,0,0,0
+2026-03-31,SP-064,EMP-08,Comercial,Proyecto,454,0,2,2,19.86,77,0,0
+2026-03-31,SP-065,EMP-09,Comercial,Canal de Área (Teams),128,0,6,1,15.9,0,0,0
+2026-03-31,SP-066,EMP-09,Operaciones,Canal de Área (Teams),1416,0,2,1,33.76,0,0,0
+2026-03-31,SP-067,EMP-09,Calidad,Canal de Área (Teams),431,0,4,2,34.11,0,0,0
+2026-03-31,SP-068,EMP-09,TI & Datos,Canal de Área (Teams),637,0,2,3,20.65,0,0,0
+2026-03-31,SP-069,EMP-09,Finanzas,Canal de Área (Teams),1742,0,0,0,3.36,0,0,0
+2026-03-31,SP-070,EMP-09,Producción,Proyecto,756,0,0,0,15.9,0,0,0
+2026-03-31,SP-071,EMP-09,Logística,Proyecto,231,0,3,3,5.07,0,0,0
+2026-03-31,SP-072,EMP-09,Talento Humano,Proyecto,943,0,4,3,9.24,0,0,0
+2026-03-31,SP-073,EMP-10,Talento Humano,Canal de Área (Teams),706,0,0,0,3.75,65,0,0
+2026-03-31,SP-074,EMP-10,Finanzas,Canal de Área (Teams),620,0,2,3,37.63,0,0,0
+2026-03-31,SP-075,EMP-10,TI & Datos,Canal de Área (Teams),1884,0,0,0,19.33,49,0,0
+2026-03-31,SP-076,EMP-10,Operaciones,Canal de Área (Teams),1230,0,4,1,7.3,25,0,0
+2026-03-31,SP-077,EMP-10,Comercial,Canal de Área (Teams),1612,639,292,38,8.16,0,1,0
+2026-03-31,SP-078,EMP-10,Calidad,Proyecto,353,0,8,1,21.75,76,0,0
+2026-03-31,SP-079,EMP-10,Producción,Proyecto,240,0,4,3,15.25,0,0,0
+2026-03-31,SP-080,EMP-10,Logística,Proyecto,808,0,5,1,16.04,0,0,0
+2026-03-31,SP-081,EMP-11,Finanzas,Canal de Área (Teams),412,0,4,3,5.03,30,0,0
+2026-03-31,SP-082,EMP-11,TI & Datos,Canal de Área (Teams),1291,432,164,19,44.65,3,1,0
+2026-03-31,SP-083,EMP-11,Logística,Canal de Área (Teams),515,0,0,0,25.76,0,0,0
+2026-03-31,SP-084,EMP-11,Producción,Canal de Área (Teams),171,0,5,3,37.06,0,0,0
+2026-03-31,SP-085,EMP-11,Talento Humano,Canal de Área (Teams),1604,0,8,3,17.08,0,0,0
+2026-03-31,SP-086,EMP-11,Operaciones,Proyecto,810,0,0,0,22.44,14,0,0
+2026-03-31,SP-087,EMP-11,Comercial,Proyecto,238,0,2,3,22.93,0,0,0
+2026-03-31,SP-088,EMP-11,Calidad,Proyecto,609,186,130,19,24.88,3,1,0
+2026-03-31,SP-089,EMP-12,TI & Datos,Canal de Área (Teams),804,0,2,3,36.81,0,0,0
+2026-03-31,SP-090,EMP-12,Comercial,Canal de Área (Teams),1437,0,1,2,5.15,0,0,0
+2026-03-31,SP-091,EMP-12,Operaciones,Canal de Área (Teams),178,0,3,3,33.74,50,0,0
+2026-03-31,SP-092,EMP-12,Talento Humano,Canal de Área (Teams),1277,416,324,33,34.14,1,1,0
+2026-03-31,SP-093,EMP-12,Finanzas,Canal de Área (Teams),723,127,184,23,11.65,0,1,0
+2026-03-31,SP-094,EMP-12,Producción,Proyecto,897,0,2,1,21.14,0,0,0
+2026-03-31,SP-095,EMP-12,Logística,Proyecto,811,0,1,3,12.96,0,0,0
+2026-03-31,SP-096,EMP-12,Calidad,Proyecto,518,0,3,2,18.61,0,0,0
+2026-03-31,SP-097,EMP-13,Finanzas,Canal de Área (Teams),1140,0,8,3,17.35,0,0,0
+2026-03-31,SP-098,EMP-13,Talento Humano,Canal de Área (Teams),840,0,7,2,14.77,0,0,0
+2026-03-31,SP-099,EMP-13,TI & Datos,Canal de Área (Teams),1179,0,3,2,8.59,0,0,0
+2026-03-31,SP-100,EMP-13,Producción,Canal de Área (Teams),581,0,1,3,23.17,0,0,0
+2026-03-31,SP-101,EMP-13,Logística,Canal de Área (Teams),667,0,7,3,2.71,0,0,0
+2026-03-31,SP-102,EMP-13,Comercial,Proyecto,615,263,132,20,13.12,2,1,0
+2026-03-31,SP-103,EMP-13,Calidad,Proyecto,850,165,343,18,19.6,1,1,0
+2026-03-31,SP-104,EMP-13,Operaciones,Proyecto,590,0,5,1,15.32,0,0,0
+2026-03-31,SP-105,EMP-14,TI & Datos,Canal de Área (Teams),1125,356,288,10,16.24,0,1,0
+2026-03-31,SP-106,EMP-14,Calidad,Canal de Área (Teams),443,0,0,0,20.96,57,0,0
+2026-03-31,SP-107,EMP-14,Producción,Canal de Área (Teams),1427,547,263,43,19.56,3,1,0
+2026-03-31,SP-108,EMP-14,Operaciones,Canal de Área (Teams),1639,282,362,9,44.66,0,1,0
+2026-03-31,SP-109,EMP-14,Comercial,Canal de Área (Teams),698,0,3,3,40.37,0,0,0
+2026-03-31,SP-110,EMP-14,Logística,Proyecto,323,0,4,3,23.69,0,0,0
+2026-03-31,SP-111,EMP-14,Finanzas,Proyecto,750,0,5,3,21.64,0,0,0
+2026-03-31,SP-112,EMP-14,Talento Humano,Proyecto,590,0,7,3,7.42,0,0,0
+2026-03-31,SP-113,EMP-15,TI & Datos,Canal de Área (Teams),1333,0,3,2,36.74,0,0,0
+2026-03-31,SP-114,EMP-15,Operaciones,Canal de Área (Teams),1257,0,3,3,12.62,0,0,0
+2026-03-31,SP-115,EMP-15,Finanzas,Canal de Área (Teams),495,0,2,3,15.21,0,0,0
+2026-03-31,SP-116,EMP-15,Comercial,Canal de Área (Teams),1343,589,125,18,34.37,3,1,0
+2026-03-31,SP-117,EMP-15,Producción,Canal de Área (Teams),1821,260,445,28,11.06,1,1,0
+2026-03-31,SP-118,EMP-15,Logística,Proyecto,250,0,7,3,7.29,0,0,0
+2026-03-31,SP-119,EMP-15,Talento Humano,Proyecto,681,0,6,1,19.88,59,0,0
+2026-03-31,SP-120,EMP-15,Calidad,Proyecto,736,266,524,45,25.22,2,1,0
+2026-04-30,SP-001,EMP-01,Talento Humano,Canal de Área (Teams),813,276,273,22,32.74,50,1,0
+2026-04-30,SP-002,EMP-01,Comercial,Canal de Área (Teams),1292,250,135,28,16.19,73,1,0
+2026-04-30,SP-003,EMP-01,Producción,Canal de Área (Teams),1284,0,2,3,30.32,0,0,1
+2026-04-30,SP-004,EMP-01,Logística,Canal de Área (Teams),1659,258,335,19,48.29,2,1,0
+2026-04-30,SP-005,EMP-01,Calidad,Canal de Área (Teams),510,188,492,31,19.88,2,1,0
+2026-04-30,SP-006,EMP-01,TI & Datos,Proyecto,1048,148,343,38,17.48,3,1,0
+2026-04-30,SP-007,EMP-01,Operaciones,Proyecto,656,0,0,0,23.12,0,0,1
+2026-04-30,SP-008,EMP-01,Finanzas,Proyecto,343,0,3,3,3.36,0,0,1
+2026-04-30,SP-009,EMP-02,TI & Datos,Canal de Área (Teams),1169,376,86,6,18.34,3,1,0
+2026-04-30,SP-010,EMP-02,Calidad,Canal de Área (Teams),2012,817,260,34,52.07,2,1,0
+2026-04-30,SP-011,EMP-02,Producción,Canal de Área (Teams),1607,727,54,23,12.84,3,1,0
+2026-04-30,SP-012,EMP-02,Operaciones,Canal de Área (Teams),962,0,5,2,45.15,0,0,0
+2026-04-30,SP-013,EMP-02,Talento Humano,Canal de Área (Teams),1818,0,4,2,33.38,25,0,0
+2026-04-30,SP-014,EMP-02,Logística,Proyecto,963,0,3,3,19.58,0,0,0
+2026-04-30,SP-015,EMP-02,Comercial,Proyecto,792,132,261,43,14.46,3,1,0
+2026-04-30,SP-016,EMP-02,Finanzas,Proyecto,373,0,5,1,16.44,27,0,0
+2026-04-30,SP-017,EMP-03,Producción,Canal de Área (Teams),279,0,8,2,26.24,0,0,0
+2026-04-30,SP-018,EMP-03,Comercial,Canal de Área (Teams),660,216,602,29,13.73,3,1,0
+2026-04-30,SP-019,EMP-03,Calidad,Canal de Área (Teams),1356,528,604,42,18.18,0,1,0
+2026-04-30,SP-020,EMP-03,Talento Humano,Canal de Área (Teams),317,70,426,28,29.03,53,1,0
+2026-04-30,SP-021,EMP-03,Logística,Canal de Área (Teams),411,86,80,45,11.21,0,1,0
+2026-04-30,SP-022,EMP-03,TI & Datos,Proyecto,372,89,572,12,22.24,1,1,0
+2026-04-30,SP-023,EMP-03,Finanzas,Proyecto,783,0,2,2,23.22,0,0,0
+2026-04-30,SP-024,EMP-03,Operaciones,Proyecto,319,91,233,11,23.86,2,1,0
+2026-04-30,SP-025,EMP-04,Calidad,Canal de Área (Teams),937,340,66,36,27.71,0,1,0
+2026-04-30,SP-026,EMP-04,Comercial,Canal de Área (Teams),997,0,5,2,38.53,22,0,0
+2026-04-30,SP-027,EMP-04,Logística,Canal de Área (Teams),682,0,0,0,47.25,0,0,0
+2026-04-30,SP-028,EMP-04,Operaciones,Canal de Área (Teams),646,107,375,37,10.13,32,1,0
+2026-04-30,SP-029,EMP-04,TI & Datos,Canal de Área (Teams),931,205,602,6,48.28,3,1,0
+2026-04-30,SP-030,EMP-04,Producción,Proyecto,841,165,363,6,16.31,2,1,0
+2026-04-30,SP-031,EMP-04,Talento Humano,Proyecto,757,191,595,18,6.47,3,1,0
+2026-04-30,SP-032,EMP-04,Finanzas,Proyecto,1014,0,4,3,5.43,0,0,0
+2026-04-30,SP-033,EMP-05,Finanzas,Canal de Área (Teams),592,228,363,9,42.85,1,1,0
+2026-04-30,SP-034,EMP-05,Comercial,Canal de Área (Teams),375,85,537,29,44.33,0,1,0
+2026-04-30,SP-035,EMP-05,Talento Humano,Canal de Área (Teams),299,86,538,24,23.31,2,1,0
+2026-04-30,SP-036,EMP-05,TI & Datos,Canal de Área (Teams),1403,210,597,10,31.65,0,1,0
+2026-04-30,SP-037,EMP-05,Calidad,Canal de Área (Teams),1734,572,215,26,38.57,2,1,0
+2026-04-30,SP-038,EMP-05,Producción,Proyecto,419,0,7,1,5.61,0,0,1
+2026-04-30,SP-039,EMP-05,Logística,Proyecto,1134,0,1,3,10.66,0,0,0
+2026-04-30,SP-040,EMP-05,Operaciones,Proyecto,293,0,3,3,9.45,0,0,0
+2026-04-30,SP-041,EMP-06,Comercial,Canal de Área (Teams),724,0,0,0,20.42,0,0,0
+2026-04-30,SP-042,EMP-06,Finanzas,Canal de Área (Teams),1792,420,260,22,47.81,3,1,0
+2026-04-30,SP-043,EMP-06,Producción,Canal de Área (Teams),341,57,538,23,15.04,3,1,0
+2026-04-30,SP-044,EMP-06,Logística,Canal de Área (Teams),1386,603,595,16,15.44,0,1,0
+2026-04-30,SP-045,EMP-06,Talento Humano,Canal de Área (Teams),1054,254,369,8,27.74,1,1,0
+2026-04-30,SP-046,EMP-06,Operaciones,Proyecto,166,53,323,44,19.69,71,1,0
+2026-04-30,SP-047,EMP-06,TI & Datos,Proyecto,687,281,270,17,2.41,60,1,0
+2026-04-30,SP-048,EMP-06,Calidad,Proyecto,692,0,8,2,13.5,0,0,0
+2026-04-30,SP-049,EMP-07,Finanzas,Canal de Área (Teams),605,154,487,38,37.09,0,1,0
+2026-04-30,SP-050,EMP-07,Producción,Canal de Área (Teams),1379,566,255,9,27.66,3,1,0
+2026-04-30,SP-051,EMP-07,TI & Datos,Canal de Área (Teams),669,0,2,1,8.72,0,0,0
+2026-04-30,SP-052,EMP-07,Logística,Canal de Área (Teams),1715,0,1,3,48.61,0,0,0
+2026-04-30,SP-053,EMP-07,Comercial,Canal de Área (Teams),1430,466,551,7,36.32,2,1,0
+2026-04-30,SP-054,EMP-07,Operaciones,Proyecto,726,153,160,13,25.93,3,1,0
+2026-04-30,SP-055,EMP-07,Talento Humano,Proyecto,227,0,4,2,8.0,85,0,1
+2026-04-30,SP-056,EMP-07,Calidad,Proyecto,482,0,7,2,17.72,81,0,0
+2026-04-30,SP-057,EMP-08,Talento Humano,Canal de Área (Teams),895,0,3,1,4.96,0,0,0
+2026-04-30,SP-058,EMP-08,TI & Datos,Canal de Área (Teams),664,0,8,2,9.58,0,0,0
+2026-04-30,SP-059,EMP-08,Finanzas,Canal de Área (Teams),270,0,7,1,41.63,0,0,0
+2026-04-30,SP-060,EMP-08,Producción,Canal de Área (Teams),1016,453,345,31,29.87,3,1,0
+2026-04-30,SP-061,EMP-08,Logística,Canal de Área (Teams),1423,412,87,23,4.34,36,1,0
+2026-04-30,SP-062,EMP-08,Operaciones,Proyecto,282,50,105,22,18.73,1,1,0
+2026-04-30,SP-063,EMP-08,Calidad,Proyecto,578,0,4,1,7.33,0,0,0
+2026-04-30,SP-064,EMP-08,Comercial,Proyecto,454,0,2,3,19.86,33,0,1
+2026-04-30,SP-065,EMP-09,Comercial,Canal de Área (Teams),128,0,3,2,15.9,0,0,0
+2026-04-30,SP-066,EMP-09,Operaciones,Canal de Área (Teams),1416,0,7,1,33.76,0,0,0
+2026-04-30,SP-067,EMP-09,Calidad,Canal de Área (Teams),431,0,5,1,34.11,0,0,0
+2026-04-30,SP-068,EMP-09,TI & Datos,Canal de Área (Teams),679,271,195,21,21.51,3,1,0
+2026-04-30,SP-069,EMP-09,Finanzas,Canal de Área (Teams),1814,441,537,25,7.75,1,1,0
+2026-04-30,SP-070,EMP-09,Producción,Proyecto,756,0,2,2,15.9,0,0,0
+2026-04-30,SP-071,EMP-09,Logística,Proyecto,231,0,3,1,5.07,0,0,0
+2026-04-30,SP-072,EMP-09,Talento Humano,Proyecto,943,0,0,0,9.24,0,0,0
+2026-04-30,SP-073,EMP-10,Talento Humano,Canal de Área (Teams),706,0,6,2,3.75,85,0,0
+2026-04-30,SP-074,EMP-10,Finanzas,Canal de Área (Teams),639,108,128,34,39.07,1,1,0
+2026-04-30,SP-075,EMP-10,TI & Datos,Canal de Área (Teams),2020,793,418,26,23.19,23,1,0
+2026-04-30,SP-076,EMP-10,Operaciones,Canal de Área (Teams),1330,439,352,21,11.57,79,1,0
+2026-04-30,SP-077,EMP-10,Comercial,Canal de Área (Teams),1612,0,2,3,8.16,0,0,0
+2026-04-30,SP-078,EMP-10,Calidad,Proyecto,382,99,93,41,24.96,56,1,0
+2026-04-30,SP-079,EMP-10,Producción,Proyecto,293,101,222,8,17.13,0,1,0
+2026-04-30,SP-080,EMP-10,Logística,Proyecto,808,0,7,3,16.04,0,0,0
+2026-04-30,SP-081,EMP-11,Finanzas,Canal de Área (Teams),412,0,2,1,5.03,73,0,0
+2026-04-30,SP-082,EMP-11,TI & Datos,Canal de Área (Teams),1291,0,0,0,44.65,0,0,0
+2026-04-30,SP-083,EMP-11,Logística,Canal de Área (Teams),515,0,3,3,25.76,0,0,0
+2026-04-30,SP-084,EMP-11,Producción,Canal de Área (Teams),171,0,2,3,37.06,0,0,0
+2026-04-30,SP-085,EMP-11,Talento Humano,Canal de Área (Teams),1604,0,6,2,17.08,0,0,0
+2026-04-30,SP-086,EMP-11,Operaciones,Proyecto,810,0,7,1,22.44,67,0,0
+2026-04-30,SP-087,EMP-11,Comercial,Proyecto,238,0,0,0,22.93,0,0,0
+2026-04-30,SP-088,EMP-11,Calidad,Proyecto,609,0,7,2,24.88,0,0,0
+2026-04-30,SP-089,EMP-12,TI & Datos,Canal de Área (Teams),804,0,6,3,36.81,0,0,0
+2026-04-30,SP-090,EMP-12,Comercial,Canal de Área (Teams),1483,314,530,15,8.96,0,1,0
+2026-04-30,SP-091,EMP-12,Operaciones,Canal de Área (Teams),287,119,494,11,36.5,21,1,0
+2026-04-30,SP-092,EMP-12,Talento Humano,Canal de Área (Teams),1277,0,1,3,34.14,0,0,0
+2026-04-30,SP-093,EMP-12,Finanzas,Canal de Área (Teams),723,0,2,3,11.65,0,0,1
+2026-04-30,SP-094,EMP-12,Producción,Proyecto,897,0,8,1,21.14,0,0,0
+2026-04-30,SP-095,EMP-12,Logística,Proyecto,811,0,8,1,12.96,0,0,1
+2026-04-30,SP-096,EMP-12,Calidad,Proyecto,518,0,3,3,18.61,0,0,1
+2026-04-30,SP-097,EMP-13,Finanzas,Canal de Área (Teams),1140,0,7,2,17.35,0,0,0
+2026-04-30,SP-098,EMP-13,Talento Humano,Canal de Área (Teams),840,0,7,1,14.77,0,0,0
+2026-04-30,SP-099,EMP-13,TI & Datos,Canal de Área (Teams),1236,392,542,37,11.75,0,1,0
+2026-04-30,SP-100,EMP-13,Producción,Canal de Área (Teams),581,0,7,2,23.17,0,0,0
+2026-04-30,SP-101,EMP-13,Logística,Canal de Área (Teams),667,0,2,1,2.71,0,0,0
+2026-04-30,SP-102,EMP-13,Comercial,Proyecto,615,0,1,3,13.12,0,0,0
+2026-04-30,SP-103,EMP-13,Calidad,Proyecto,992,346,158,36,22.24,1,1,0
+2026-04-30,SP-104,EMP-13,Operaciones,Proyecto,730,202,516,6,18.94,3,1,0
+2026-04-30,SP-105,EMP-14,TI & Datos,Canal de Área (Teams),1125,0,0,0,16.24,0,0,0
+2026-04-30,SP-106,EMP-14,Calidad,Canal de Área (Teams),443,0,5,3,20.96,83,0,0
+2026-04-30,SP-107,EMP-14,Producción,Canal de Área (Teams),1427,0,1,1,19.56,0,0,0
+2026-04-30,SP-108,EMP-14,Operaciones,Canal de Área (Teams),1749,337,483,35,48.73,0,1,0
+2026-04-30,SP-109,EMP-14,Comercial,Canal de Área (Teams),698,0,8,3,40.37,0,0,0
+2026-04-30,SP-110,EMP-14,Logística,Proyecto,323,0,6,1,23.69,0,0,0
+2026-04-30,SP-111,EMP-14,Finanzas,Proyecto,750,0,5,1,21.64,0,0,0
+2026-04-30,SP-112,EMP-14,Talento Humano,Proyecto,590,0,2,1,7.42,0,0,0
+2026-04-30,SP-113,EMP-15,TI & Datos,Canal de Área (Teams),1367,485,336,14,40.23,3,1,0
+2026-04-30,SP-114,EMP-15,Operaciones,Canal de Área (Teams),1257,0,1,1,12.62,0,0,0
+2026-04-30,SP-115,EMP-15,Finanzas,Canal de Área (Teams),544,205,268,41,18.16,3,1,0
+2026-04-30,SP-116,EMP-15,Comercial,Canal de Área (Teams),1343,0,7,1,34.37,0,0,1
+2026-04-30,SP-117,EMP-15,Producción,Canal de Área (Teams),1821,0,5,1,11.06,0,0,0
+2026-04-30,SP-118,EMP-15,Logística,Proyecto,250,0,7,3,7.29,0,0,0
+2026-04-30,SP-119,EMP-15,Talento Humano,Proyecto,681,0,3,1,19.88,51,0,0
+2026-04-30,SP-120,EMP-15,Calidad,Proyecto,736,0,6,3,25.22,0,0,1
+2026-05-31,SP-001,EMP-01,Talento Humano,Canal de Área (Teams),932,156,387,36,34.77,61,1,0
+2026-05-31,SP-002,EMP-01,Comercial,Canal de Área (Teams),1292,0,2,1,16.19,12,0,0
+2026-05-31,SP-003,EMP-01,Producción,Canal de Área (Teams),1326,604,261,32,33.42,2,1,0
+2026-05-31,SP-004,EMP-01,Logística,Canal de Área (Teams),1750,561,539,26,49.71,3,1,0
+2026-05-31,SP-005,EMP-01,Calidad,Canal de Área (Teams),510,0,1,1,19.88,0,0,0
+2026-05-31,SP-006,EMP-01,TI & Datos,Proyecto,1067,450,441,29,22.12,0,1,0
+2026-05-31,SP-007,EMP-01,Operaciones,Proyecto,656,0,4,2,23.12,0,0,1
+2026-05-31,SP-008,EMP-01,Finanzas,Proyecto,343,0,5,1,3.36,0,0,1
+2026-05-31,SP-009,EMP-02,TI & Datos,Canal de Área (Teams),1209,190,331,21,19.65,1,1,0
+2026-05-31,SP-010,EMP-02,Calidad,Canal de Área (Teams),2012,0,4,1,52.07,0,0,0
+2026-05-31,SP-011,EMP-02,Producción,Canal de Área (Teams),1607,0,3,1,12.84,0,0,0
+2026-05-31,SP-012,EMP-02,Operaciones,Canal de Área (Teams),1063,445,289,10,49.5,0,1,0
+2026-05-31,SP-013,EMP-02,Talento Humano,Canal de Área (Teams),1955,491,580,27,36.6,34,1,0
+2026-05-31,SP-014,EMP-02,Logística,Proyecto,1011,361,301,21,23.42,1,1,0
+2026-05-31,SP-015,EMP-02,Comercial,Proyecto,809,216,151,6,16.88,2,1,0
+2026-05-31,SP-016,EMP-02,Finanzas,Proyecto,483,182,435,33,18.83,73,1,0
+2026-05-31,SP-017,EMP-03,Producción,Canal de Área (Teams),414,84,60,35,28.96,1,1,0
+2026-05-31,SP-018,EMP-03,Comercial,Canal de Área (Teams),660,0,5,1,13.73,0,0,0
+2026-05-31,SP-019,EMP-03,Calidad,Canal de Área (Teams),1471,255,408,17,19.6,1,1,0
+2026-05-31,SP-020,EMP-03,Talento Humano,Canal de Área (Teams),356,109,341,30,32.63,61,1,0
+2026-05-31,SP-021,EMP-03,Logística,Canal de Área (Teams),411,0,8,3,11.21,0,0,0
+2026-05-31,SP-022,EMP-03,TI & Datos,Proyecto,463,150,317,44,26.39,0,1,0
+2026-05-31,SP-023,EMP-03,Finanzas,Proyecto,835,312,288,40,24.11,0,1,0
+2026-05-31,SP-024,EMP-03,Operaciones,Proyecto,393,124,134,7,25.43,2,1,0
+2026-05-31,SP-025,EMP-04,Calidad,Canal de Área (Teams),937,0,3,1,27.71,0,0,0
+2026-05-31,SP-026,EMP-04,Comercial,Canal de Área (Teams),1044,475,73,14,39.51,71,1,0
+2026-05-31,SP-027,EMP-04,Logística,Canal de Área (Teams),704,280,580,31,49.62,3,1,0
+2026-05-31,SP-028,EMP-04,Operaciones,Canal de Área (Teams),736,288,513,41,14.71,39,1,0
+2026-05-31,SP-029,EMP-04,TI & Datos,Canal de Área (Teams),1058,323,126,17,52.64,1,1,0
+2026-05-31,SP-030,EMP-04,Producción,Proyecto,883,351,509,21,19.44,0,1,0
+2026-05-31,SP-031,EMP-04,Talento Humano,Proyecto,757,0,6,1,6.47,0,0,1
+2026-05-31,SP-032,EMP-04,Finanzas,Proyecto,1014,0,7,2,5.43,0,0,0
+2026-05-31,SP-033,EMP-05,Finanzas,Canal de Área (Teams),671,129,399,18,46.01,2,1,0
+2026-05-31,SP-034,EMP-05,Comercial,Canal de Área (Teams),490,135,485,11,47.45,2,1,0
+2026-05-31,SP-035,EMP-05,Talento Humano,Canal de Área (Teams),375,68,388,29,24.9,1,1,0
+2026-05-31,SP-036,EMP-05,TI & Datos,Canal de Área (Teams),1481,279,256,36,35.67,2,1,0
+2026-05-31,SP-037,EMP-05,Calidad,Canal de Área (Teams),1794,794,303,7,40.28,2,1,0
+2026-05-31,SP-038,EMP-05,Producción,Proyecto,517,81,160,30,8.99,0,1,0
+2026-05-31,SP-039,EMP-05,Logística,Proyecto,1134,0,5,1,10.66,0,0,0
+2026-05-31,SP-040,EMP-05,Operaciones,Proyecto,350,127,192,39,13.49,0,1,0
+2026-05-31,SP-041,EMP-06,Comercial,Canal de Área (Teams),724,0,2,3,20.42,0,0,0
+2026-05-31,SP-042,EMP-06,Finanzas,Canal de Área (Teams),1881,770,386,39,51.06,3,1,0
+2026-05-31,SP-043,EMP-06,Producción,Canal de Área (Teams),341,0,3,1,15.04,0,0,0
+2026-05-31,SP-044,EMP-06,Logística,Canal de Área (Teams),1405,302,487,22,17.04,3,1,0
+2026-05-31,SP-045,EMP-06,Talento Humano,Canal de Área (Teams),1054,0,6,3,27.74,0,0,0
+2026-05-31,SP-046,EMP-06,Operaciones,Proyecto,199,44,215,20,24.47,81,1,0
+2026-05-31,SP-047,EMP-06,TI & Datos,Proyecto,750,154,438,9,3.26,83,1,0
+2026-05-31,SP-048,EMP-06,Calidad,Proyecto,766,191,560,31,17.94,2,1,0
+2026-05-31,SP-049,EMP-07,Finanzas,Canal de Área (Teams),605,0,6,3,37.09,0,0,0
+2026-05-31,SP-050,EMP-07,Producción,Canal de Área (Teams),1496,261,238,31,29.15,2,1,0
+2026-05-31,SP-051,EMP-07,TI & Datos,Canal de Área (Teams),669,0,2,3,8.72,0,0,0
+2026-05-31,SP-052,EMP-07,Logística,Canal de Área (Teams),1832,409,85,6,50.62,2,1,0
+2026-05-31,SP-053,EMP-07,Comercial,Canal de Área (Teams),1430,0,4,1,36.32,0,0,0
+2026-05-31,SP-054,EMP-07,Operaciones,Proyecto,862,203,470,16,29.49,3,1,0
+2026-05-31,SP-055,EMP-07,Talento Humano,Proyecto,227,0,4,2,8.0,57,0,1
+2026-05-31,SP-056,EMP-07,Calidad,Proyecto,603,137,472,39,21.46,60,1,0
+2026-05-31,SP-057,EMP-08,Talento Humano,Canal de Área (Teams),895,0,0,0,4.96,0,0,0
+2026-05-31,SP-058,EMP-08,TI & Datos,Canal de Área (Teams),664,0,8,1,9.58,0,0,0
+2026-05-31,SP-059,EMP-08,Finanzas,Canal de Área (Teams),387,67,342,21,44.11,1,1,0
+2026-05-31,SP-060,EMP-08,Producción,Canal de Área (Teams),1016,0,8,2,29.87,0,0,0
+2026-05-31,SP-061,EMP-08,Logística,Canal de Área (Teams),1423,0,2,3,4.34,66,0,0
+2026-05-31,SP-062,EMP-08,Operaciones,Proyecto,356,121,251,41,22.02,3,1,0
+2026-05-31,SP-063,EMP-08,Calidad,Proyecto,629,253,370,20,9.64,1,1,0
+2026-05-31,SP-064,EMP-08,Comercial,Proyecto,454,0,8,3,19.86,54,0,1
+2026-05-31,SP-065,EMP-09,Comercial,Canal de Área (Teams),252,77,595,35,19.38,3,1,0
+2026-05-31,SP-066,EMP-09,Operaciones,Canal de Área (Teams),1416,0,8,1,33.76,0,0,0
+2026-05-31,SP-067,EMP-09,Calidad,Canal de Área (Teams),492,131,229,21,35.74,2,1,0
+2026-05-31,SP-068,EMP-09,TI & Datos,Canal de Área (Teams),734,232,230,10,22.59,2,1,0
+2026-05-31,SP-069,EMP-09,Finanzas,Canal de Área (Teams),1948,760,164,8,10.99,3,1,0
+2026-05-31,SP-070,EMP-09,Producción,Proyecto,756,0,7,1,15.9,0,0,0
+2026-05-31,SP-071,EMP-09,Logística,Proyecto,231,0,0,0,5.07,0,0,0
+2026-05-31,SP-072,EMP-09,Talento Humano,Proyecto,943,0,5,1,9.24,0,0,0
+2026-05-31,SP-073,EMP-10,Talento Humano,Canal de Área (Teams),706,0,3,3,3.75,46,0,0
+2026-05-31,SP-074,EMP-10,Finanzas,Canal de Área (Teams),676,160,407,44,41.53,0,1,0
+2026-05-31,SP-075,EMP-10,TI & Datos,Canal de Área (Teams),2080,874,371,37,27.65,67,1,0
+2026-05-31,SP-076,EMP-10,Operaciones,Canal de Área (Teams),1330,0,7,2,11.57,31,0,0
+2026-05-31,SP-077,EMP-10,Comercial,Canal de Área (Teams),1639,262,608,26,12.93,1,1,0
+2026-05-31,SP-078,EMP-10,Calidad,Proyecto,382,0,5,2,24.96,32,0,0
+2026-05-31,SP-079,EMP-10,Producción,Proyecto,429,118,357,8,18.72,2,1,0
+2026-05-31,SP-080,EMP-10,Logística,Proyecto,941,266,292,36,17.75,0,1,0
+2026-05-31,SP-081,EMP-11,Finanzas,Canal de Área (Teams),484,163,96,36,7.97,53,1,0
+2026-05-31,SP-082,EMP-11,TI & Datos,Canal de Área (Teams),1291,0,5,2,44.65,0,0,0
+2026-05-31,SP-083,EMP-11,Logística,Canal de Área (Teams),515,0,4,3,25.76,0,0,0
+2026-05-31,SP-084,EMP-11,Producción,Canal de Área (Teams),171,0,6,1,37.06,0,0,0
+2026-05-31,SP-085,EMP-11,Talento Humano,Canal de Área (Teams),1604,0,5,1,17.08,0,0,0
+2026-05-31,SP-086,EMP-11,Operaciones,Proyecto,810,0,6,1,22.44,37,0,0
+2026-05-31,SP-087,EMP-11,Comercial,Proyecto,238,0,8,1,22.93,0,0,0
+2026-05-31,SP-088,EMP-11,Calidad,Proyecto,609,0,6,2,24.88,0,0,0
+2026-05-31,SP-089,EMP-12,TI & Datos,Canal de Área (Teams),804,0,3,2,36.81,0,0,0
+2026-05-31,SP-090,EMP-12,Comercial,Canal de Área (Teams),1543,293,389,36,12.25,0,1,0
+2026-05-31,SP-091,EMP-12,Operaciones,Canal de Área (Teams),287,0,5,2,36.5,55,0,0
+2026-05-31,SP-092,EMP-12,Talento Humano,Canal de Área (Teams),1277,0,7,2,34.14,0,0,0
+2026-05-31,SP-093,EMP-12,Finanzas,Canal de Área (Teams),723,0,3,3,11.65,0,0,1
+2026-05-31,SP-094,EMP-12,Producción,Proyecto,897,0,4,2,21.14,0,0,0
+2026-05-31,SP-095,EMP-12,Logística,Proyecto,811,0,0,0,12.96,0,0,1
+2026-05-31,SP-096,EMP-12,Calidad,Proyecto,518,0,4,2,18.61,0,0,1
+2026-05-31,SP-097,EMP-13,Finanzas,Canal de Área (Teams),1140,0,2,1,17.35,0,0,0
+2026-05-31,SP-098,EMP-13,Talento Humano,Canal de Área (Teams),985,403,169,7,16.41,0,1,0
+2026-05-31,SP-099,EMP-13,TI & Datos,Canal de Área (Teams),1236,0,4,1,11.75,0,0,0
+2026-05-31,SP-100,EMP-13,Producción,Canal de Área (Teams),581,0,3,2,23.17,0,0,0
+2026-05-31,SP-101,EMP-13,Logística,Canal de Área (Teams),667,0,5,1,2.71,0,0,0
+2026-05-31,SP-102,EMP-13,Comercial,Proyecto,615,0,5,1,13.12,0,0,0
+2026-05-31,SP-103,EMP-13,Calidad,Proyecto,1110,222,603,30,25.75,0,1,0
+2026-05-31,SP-104,EMP-13,Operaciones,Proyecto,730,0,3,3,18.94,0,0,0
+2026-05-31,SP-105,EMP-14,TI & Datos,Canal de Área (Teams),1224,403,568,18,19.83,0,1,0
+2026-05-31,SP-106,EMP-14,Calidad,Canal de Área (Teams),443,0,2,1,20.96,29,0,0
+2026-05-31,SP-107,EMP-14,Producción,Canal de Área (Teams),1427,0,0,0,19.56,0,0,0
+2026-05-31,SP-108,EMP-14,Operaciones,Canal de Área (Teams),1749,0,7,2,48.73,0,0,0
+2026-05-31,SP-109,EMP-14,Comercial,Canal de Área (Teams),698,0,6,1,40.37,0,0,0
+2026-05-31,SP-110,EMP-14,Logística,Proyecto,323,0,2,2,23.69,0,0,0
+2026-05-31,SP-111,EMP-14,Finanzas,Proyecto,750,0,2,2,21.64,0,0,0
+2026-05-31,SP-112,EMP-14,Talento Humano,Proyecto,590,0,4,1,7.42,0,0,0
+2026-05-31,SP-113,EMP-15,TI & Datos,Canal de Área (Teams),1367,0,4,2,40.23,0,0,0
+2026-05-31,SP-114,EMP-15,Operaciones,Canal de Área (Teams),1257,0,7,2,12.62,0,0,0
+2026-05-31,SP-115,EMP-15,Finanzas,Canal de Área (Teams),544,0,1,3,18.16,0,0,1
+2026-05-31,SP-116,EMP-15,Comercial,Canal de Área (Teams),1343,0,7,2,34.37,0,0,1
+2026-05-31,SP-117,EMP-15,Producción,Canal de Área (Teams),1821,0,0,0,11.06,0,0,0
+2026-05-31,SP-118,EMP-15,Logística,Proyecto,250,0,2,3,7.29,0,0,0
+2026-05-31,SP-119,EMP-15,Talento Humano,Proyecto,816,169,358,23,20.56,62,1,0
+2026-05-31,SP-120,EMP-15,Calidad,Proyecto,736,0,2,2,25.22,0,0,1
+2026-06-30,SP-001,EMP-01,Talento Humano,Canal de Área (Teams),932,0,3,3,34.77,40,0,0
+2026-06-30,SP-002,EMP-01,Comercial,Canal de Área (Teams),1425,607,536,45,17.65,37,1,0
+2026-06-30,SP-003,EMP-01,Producción,Canal de Área (Teams),1326,0,3,2,33.42,0,0,1
+2026-06-30,SP-004,EMP-01,Logística,Canal de Área (Teams),1775,283,491,36,52.63,0,1,0
+2026-06-30,SP-005,EMP-01,Calidad,Canal de Área (Teams),575,87,510,26,21.94,0,1,0
+2026-06-30,SP-006,EMP-01,TI & Datos,Proyecto,1161,283,556,8,23.48,0,1,0
+2026-06-30,SP-007,EMP-01,Operaciones,Proyecto,656,0,8,3,23.12,0,0,1
+2026-06-30,SP-008,EMP-01,Finanzas,Proyecto,343,0,2,2,3.36,0,0,1
+2026-06-30,SP-009,EMP-02,TI & Datos,Canal de Área (Teams),1209,0,7,3,19.65,0,0,0
+2026-06-30,SP-010,EMP-02,Calidad,Canal de Área (Teams),2012,0,1,1,52.07,0,0,0
+2026-06-30,SP-011,EMP-02,Producción,Canal de Área (Teams),1646,652,68,14,14.59,1,1,0
+2026-06-30,SP-012,EMP-02,Operaciones,Canal de Área (Teams),1161,250,106,18,51.89,3,1,0
+2026-06-30,SP-013,EMP-02,Talento Humano,Canal de Área (Teams),2081,494,602,23,41.2,70,1,0
+2026-06-30,SP-014,EMP-02,Logística,Proyecto,1079,403,564,36,24.26,0,1,0
+2026-06-30,SP-015,EMP-02,Comercial,Proyecto,900,393,424,41,17.83,2,1,0
+2026-06-30,SP-016,EMP-02,Finanzas,Proyecto,518,214,168,7,21.41,18,1,0
+2026-06-30,SP-017,EMP-03,Producción,Canal de Área (Teams),537,214,484,45,33.08,3,1,0
+2026-06-30,SP-018,EMP-03,Comercial,Canal de Área (Teams),770,296,592,12,18.16,2,1,0
+2026-06-30,SP-019,EMP-03,Calidad,Canal de Área (Teams),1514,664,332,6,21.93,3,1,0
+2026-06-30,SP-020,EMP-03,Talento Humano,Canal de Área (Teams),372,79,492,25,33.68,59,1,0
+2026-06-30,SP-021,EMP-03,Logística,Canal de Área (Teams),510,113,70,39,14.24,3,1,0
+2026-06-30,SP-022,EMP-03,TI & Datos,Proyecto,463,0,8,1,26.39,0,0,0
+2026-06-30,SP-023,EMP-03,Finanzas,Proyecto,855,389,338,9,25.8,3,1,0
+2026-06-30,SP-024,EMP-03,Operaciones,Proyecto,393,0,2,2,25.43,0,0,0
+2026-06-30,SP-025,EMP-04,Calidad,Canal de Área (Teams),937,0,4,2,27.71,0,0,0
+2026-06-30,SP-026,EMP-04,Comercial,Canal de Área (Teams),1044,0,7,2,39.51,66,0,0
+2026-06-30,SP-027,EMP-04,Logística,Canal de Área (Teams),782,110,428,29,53.49,0,1,0
+2026-06-30,SP-028,EMP-04,Operaciones,Canal de Área (Teams),736,0,3,2,14.71,21,0,0
+2026-06-30,SP-029,EMP-04,TI & Datos,Canal de Área (Teams),1115,287,407,29,56.17,3,1,0
+2026-06-30,SP-030,EMP-04,Producción,Proyecto,883,0,5,3,19.44,0,0,0
+2026-06-30,SP-031,EMP-04,Talento Humano,Proyecto,870,141,162,15,8.5,3,1,0
+2026-06-30,SP-032,EMP-04,Finanzas,Proyecto,1053,167,521,33,10.17,3,1,0
+2026-06-30,SP-033,EMP-05,Finanzas,Canal de Área (Teams),749,225,468,5,48.58,0,1,0
+2026-06-30,SP-034,EMP-05,Comercial,Canal de Área (Teams),624,164,356,45,49.18,1,1,0
+2026-06-30,SP-035,EMP-05,Talento Humano,Canal de Área (Teams),375,0,2,1,24.9,0,0,0
+2026-06-30,SP-036,EMP-05,TI & Datos,Canal de Área (Teams),1533,291,257,36,37.69,3,1,0
+2026-06-30,SP-037,EMP-05,Calidad,Canal de Área (Teams),1794,0,1,3,40.28,0,0,0
+2026-06-30,SP-038,EMP-05,Producción,Proyecto,517,0,7,3,8.99,0,0,1
+2026-06-30,SP-039,EMP-05,Logística,Proyecto,1256,502,462,22,13.43,0,1,0
+2026-06-30,SP-040,EMP-05,Operaciones,Proyecto,350,0,2,1,13.49,0,0,0
+2026-06-30,SP-041,EMP-06,Comercial,Canal de Área (Teams),839,278,225,6,24.19,3,1,0
+2026-06-30,SP-042,EMP-06,Finanzas,Canal de Área (Teams),2025,477,240,28,55.02,1,1,0
+2026-06-30,SP-043,EMP-06,Producción,Canal de Área (Teams),341,0,0,0,15.04,0,0,0
+2026-06-30,SP-044,EMP-06,Logística,Canal de Área (Teams),1531,617,212,17,21.18,3,1,0
+2026-06-30,SP-045,EMP-06,Talento Humano,Canal de Área (Teams),1097,222,287,33,30.99,1,1,0
+2026-06-30,SP-046,EMP-06,Operaciones,Proyecto,199,0,0,0,24.47,63,0,0
+2026-06-30,SP-047,EMP-06,TI & Datos,Proyecto,809,264,219,6,7.88,80,1,0
+2026-06-30,SP-048,EMP-06,Calidad,Proyecto,766,0,2,1,17.94,0,0,0
+2026-06-30,SP-049,EMP-07,Finanzas,Canal de Área (Teams),721,309,207,27,37.8,3,1,0
+2026-06-30,SP-050,EMP-07,Producción,Canal de Área (Teams),1611,428,589,8,32.51,3,1,0
+2026-06-30,SP-051,EMP-07,TI & Datos,Canal de Área (Teams),807,244,95,40,9.39,1,1,0
+2026-06-30,SP-052,EMP-07,Logística,Canal de Área (Teams),1832,0,5,1,50.62,0,0,0
+2026-06-30,SP-053,EMP-07,Comercial,Canal de Área (Teams),1457,220,463,14,37.73,3,1,0
+2026-06-30,SP-054,EMP-07,Operaciones,Proyecto,929,380,562,14,32.18,1,1,0
+2026-06-30,SP-055,EMP-07,Talento Humano,Proyecto,227,0,4,2,8.0,57,0,1
+2026-06-30,SP-056,EMP-07,Calidad,Proyecto,603,0,1,1,21.46,58,0,0
+2026-06-30,SP-057,EMP-08,Talento Humano,Canal de Área (Teams),1039,214,203,13,8.06,2,1,0
+2026-06-30,SP-058,EMP-08,TI & Datos,Canal de Área (Teams),741,218,529,45,14.09,0,1,0
+2026-06-30,SP-059,EMP-08,Finanzas,Canal de Área (Teams),407,84,270,34,46.31,3,1,0
+2026-06-30,SP-060,EMP-08,Producción,Canal de Área (Teams),1016,0,1,1,29.87,0,0,0
+2026-06-30,SP-061,EMP-08,Logística,Canal de Área (Teams),1549,512,566,42,8.12,15,1,0
+2026-06-30,SP-062,EMP-08,Operaciones,Proyecto,454,166,535,27,23.07,3,1,0
+2026-06-30,SP-063,EMP-08,Calidad,Proyecto,765,128,133,43,13.13,3,1,0
+2026-06-30,SP-064,EMP-08,Comercial,Proyecto,454,0,3,3,19.86,53,0,1
+2026-06-30,SP-065,EMP-09,Comercial,Canal de Área (Teams),252,0,5,3,19.38,0,0,0
+2026-06-30,SP-066,EMP-09,Operaciones,Canal de Área (Teams),1432,400,501,27,36.95,1,1,0
+2026-06-30,SP-067,EMP-09,Calidad,Canal de Área (Teams),572,226,577,16,39.21,1,1,0
+2026-06-30,SP-068,EMP-09,TI & Datos,Canal de Área (Teams),810,130,396,18,25.3,1,1,0
+2026-06-30,SP-069,EMP-09,Finanzas,Canal de Área (Teams),2069,798,596,10,13.54,0,1,0
+2026-06-30,SP-070,EMP-09,Producción,Proyecto,827,214,524,24,17.24,2,1,0
+2026-06-30,SP-071,EMP-09,Logística,Proyecto,250,81,429,21,7.28,3,1,0
+2026-06-30,SP-072,EMP-09,Talento Humano,Proyecto,958,142,251,12,9.95,0,1,0
+2026-06-30,SP-073,EMP-10,Talento Humano,Canal de Área (Teams),833,356,618,21,6.37,12,1,0
+2026-06-30,SP-074,EMP-10,Finanzas,Canal de Área (Teams),797,280,286,16,44.2,0,1,0
+2026-06-30,SP-075,EMP-10,TI & Datos,Canal de Área (Teams),2183,436,181,13,30.55,29,1,0
+2026-06-30,SP-076,EMP-10,Operaciones,Canal de Área (Teams),1330,0,5,1,11.57,84,0,0
+2026-06-30,SP-077,EMP-10,Comercial,Canal de Área (Teams),1639,0,3,1,12.93,0,0,0
+2026-06-30,SP-078,EMP-10,Calidad,Proyecto,496,183,126,31,29.34,77,1,0
+2026-06-30,SP-079,EMP-10,Producción,Proyecto,468,168,400,23,23.5,0,1,0
+2026-06-30,SP-080,EMP-10,Logística,Proyecto,1007,386,511,45,20.2,1,1,0
+2026-06-30,SP-081,EMP-11,Finanzas,Canal de Área (Teams),484,0,3,2,7.97,21,0,0
+2026-06-30,SP-082,EMP-11,TI & Datos,Canal de Área (Teams),1291,0,5,1,44.65,0,0,0
+2026-06-30,SP-083,EMP-11,Logística,Canal de Área (Teams),515,0,5,1,25.76,0,0,0
+2026-06-30,SP-084,EMP-11,Producción,Canal de Área (Teams),171,0,5,2,37.06,0,0,0
+2026-06-30,SP-085,EMP-11,Talento Humano,Canal de Área (Teams),1657,487,542,43,19.03,3,1,0
+2026-06-30,SP-086,EMP-11,Operaciones,Proyecto,952,322,447,34,25.09,57,1,0
+2026-06-30,SP-087,EMP-11,Comercial,Proyecto,238,0,5,1,22.93,0,0,0
+2026-06-30,SP-088,EMP-11,Calidad,Proyecto,656,210,619,8,27.78,0,1,0
+2026-06-30,SP-089,EMP-12,TI & Datos,Canal de Área (Teams),887,344,339,8,37.73,2,1,0
+2026-06-30,SP-090,EMP-12,Comercial,Canal de Área (Teams),1580,375,380,10,15.43,2,1,0
+2026-06-30,SP-091,EMP-12,Operaciones,Canal de Área (Teams),287,0,8,3,36.5,48,0,0
+2026-06-30,SP-092,EMP-12,Talento Humano,Canal de Área (Teams),1277,0,2,3,34.14,0,0,0
+2026-06-30,SP-093,EMP-12,Finanzas,Canal de Área (Teams),723,0,8,3,11.65,0,0,1
+2026-06-30,SP-094,EMP-12,Producción,Proyecto,989,148,529,28,24.86,2,1,0
+2026-06-30,SP-095,EMP-12,Logística,Proyecto,811,0,0,0,12.96,0,0,1
+2026-06-30,SP-096,EMP-12,Calidad,Proyecto,518,0,8,1,18.61,0,0,1
+2026-06-30,SP-097,EMP-13,Finanzas,Canal de Área (Teams),1244,473,335,41,22.12,3,1,0
+2026-06-30,SP-098,EMP-13,Talento Humano,Canal de Área (Teams),1118,403,223,24,17.23,0,1,0
+2026-06-30,SP-099,EMP-13,TI & Datos,Canal de Área (Teams),1281,222,316,11,12.98,2,1,0
+2026-06-30,SP-100,EMP-13,Producción,Canal de Área (Teams),717,118,403,16,25.14,3,1,0
+2026-06-30,SP-101,EMP-13,Logística,Canal de Área (Teams),667,0,0,0,2.71,0,0,0
+2026-06-30,SP-102,EMP-13,Comercial,Proyecto,635,264,543,14,16.2,3,1,0
+2026-06-30,SP-103,EMP-13,Calidad,Proyecto,1193,265,203,17,30.26,2,1,0
+2026-06-30,SP-104,EMP-13,Operaciones,Proyecto,810,153,351,34,20.9,0,1,0
+2026-06-30,SP-105,EMP-14,TI & Datos,Canal de Área (Teams),1241,199,401,41,22.24,0,1,0
+2026-06-30,SP-106,EMP-14,Calidad,Canal de Área (Teams),535,138,579,8,23.4,25,1,0
+2026-06-30,SP-107,EMP-14,Producción,Canal de Área (Teams),1536,591,372,20,22.9,2,1,0
+2026-06-30,SP-108,EMP-14,Operaciones,Canal de Área (Teams),1749,0,7,3,48.73,0,0,0
+2026-06-30,SP-109,EMP-14,Comercial,Canal de Área (Teams),698,0,1,3,40.37,0,0,0
+2026-06-30,SP-110,EMP-14,Logística,Proyecto,323,0,6,1,23.69,0,0,0
+2026-06-30,SP-111,EMP-14,Finanzas,Proyecto,750,0,1,2,21.64,0,0,0
+2026-06-30,SP-112,EMP-14,Talento Humano,Proyecto,613,162,178,41,8.98,2,1,0
+2026-06-30,SP-113,EMP-15,TI & Datos,Canal de Área (Teams),1475,665,193,22,41.48,0,1,0
+2026-06-30,SP-114,EMP-15,Operaciones,Canal de Área (Teams),1257,0,2,2,12.62,0,0,0
+2026-06-30,SP-115,EMP-15,Finanzas,Canal de Área (Teams),544,0,4,1,18.16,0,0,1
+2026-06-30,SP-116,EMP-15,Comercial,Canal de Área (Teams),1474,459,532,11,35.85,2,1,0
+2026-06-30,SP-117,EMP-15,Producción,Canal de Área (Teams),1850,379,276,31,14.71,0,1,0
+2026-06-30,SP-118,EMP-15,Logística,Proyecto,379,124,599,33,8.27,1,1,0
+2026-06-30,SP-119,EMP-15,Talento Humano,Proyecto,816,0,2,1,20.56,45,0,0
+2026-06-30,SP-120,EMP-15,Calidad,Proyecto,736,0,6,3,25.22,0,0,1
+2026-07-31,SP-001,EMP-01,Talento Humano,Canal de Área (Teams),1045,363,465,30,38.06,23,1,0
+2026-07-31,SP-002,EMP-01,Comercial,Canal de Área (Teams),1502,636,295,23,18.84,27,1,0
+2026-07-31,SP-003,EMP-01,Producción,Canal de Área (Teams),1326,0,0,0,33.42,0,0,1
+2026-07-31,SP-004,EMP-01,Logística,Canal de Área (Teams),1874,670,75,12,53.42,3,1,0
+2026-07-31,SP-005,EMP-01,Calidad,Canal de Área (Teams),649,265,400,14,25.59,0,1,0
+2026-07-31,SP-006,EMP-01,TI & Datos,Proyecto,1244,494,510,32,24.64,1,1,0
+2026-07-31,SP-007,EMP-01,Operaciones,Proyecto,719,278,127,5,25.95,0,1,0
+2026-07-31,SP-008,EMP-01,Finanzas,Proyecto,366,85,146,5,7.73,1,1,0
+2026-07-31,SP-009,EMP-02,TI & Datos,Canal de Área (Teams),1244,270,329,32,22.44,1,1,0
+2026-07-31,SP-010,EMP-02,Calidad,Canal de Área (Teams),2139,405,377,7,53.62,2,1,0
+2026-07-31,SP-011,EMP-02,Producción,Canal de Área (Teams),1694,341,132,10,15.86,0,1,0
+2026-07-31,SP-012,EMP-02,Operaciones,Canal de Área (Teams),1161,0,1,1,51.89,0,0,0
+2026-07-31,SP-013,EMP-02,Talento Humano,Canal de Área (Teams),2110,707,295,13,44.1,12,1,0
+2026-07-31,SP-014,EMP-02,Logística,Proyecto,1127,200,202,8,27.62,2,1,0
+2026-07-31,SP-015,EMP-02,Comercial,Proyecto,900,0,3,2,17.83,0,0,0
+2026-07-31,SP-016,EMP-02,Finanzas,Proyecto,591,120,540,34,23.43,23,1,0
+2026-07-31,SP-017,EMP-03,Producción,Canal de Área (Teams),574,171,344,19,34.29,1,1,0
+2026-07-31,SP-018,EMP-03,Comercial,Canal de Área (Teams),806,233,77,6,21.44,0,1,0
+2026-07-31,SP-019,EMP-03,Calidad,Canal de Área (Teams),1547,340,272,42,25.64,1,1,0
+2026-07-31,SP-020,EMP-03,Talento Humano,Canal de Área (Teams),372,0,4,1,33.68,76,0,0
+2026-07-31,SP-021,EMP-03,Logística,Canal de Área (Teams),572,124,389,16,15.8,0,1,0
+2026-07-31,SP-022,EMP-03,TI & Datos,Proyecto,463,0,4,2,26.39,0,0,0
+2026-07-31,SP-023,EMP-03,Finanzas,Proyecto,894,136,251,39,30.07,1,1,0
+2026-07-31,SP-024,EMP-03,Operaciones,Proyecto,393,0,1,3,25.43,0,0,0
+2026-07-31,SP-025,EMP-04,Calidad,Canal de Área (Teams),1048,404,225,33,30.52,2,1,0
+2026-07-31,SP-026,EMP-04,Comercial,Canal de Área (Teams),1079,350,353,45,42.48,31,1,0
+2026-07-31,SP-027,EMP-04,Logística,Canal de Área (Teams),782,0,4,3,53.49,0,0,0
+2026-07-31,SP-028,EMP-04,Operaciones,Canal de Área (Teams),859,302,580,43,18.5,23,1,0
+2026-07-31,SP-029,EMP-04,TI & Datos,Canal de Área (Teams),1141,288,323,30,57.29,1,1,0
+2026-07-31,SP-030,EMP-04,Producción,Proyecto,900,281,244,35,22.3,0,1,0
+2026-07-31,SP-031,EMP-04,Talento Humano,Proyecto,870,0,7,1,8.5,0,0,1
+2026-07-31,SP-032,EMP-04,Finanzas,Proyecto,1161,238,397,6,13.22,0,1,0
+2026-07-31,SP-033,EMP-05,Finanzas,Canal de Área (Teams),860,304,482,19,51.78,0,1,0
+2026-07-31,SP-034,EMP-05,Comercial,Canal de Área (Teams),624,0,8,1,49.18,0,0,0
+2026-07-31,SP-035,EMP-05,Talento Humano,Canal de Área (Teams),417,165,169,28,27.06,2,1,0
+2026-07-31,SP-036,EMP-05,TI & Datos,Canal de Área (Teams),1619,534,609,16,41.43,0,1,0
+2026-07-31,SP-037,EMP-05,Calidad,Canal de Área (Teams),1893,584,371,16,42.96,3,1,0
+2026-07-31,SP-038,EMP-05,Producción,Proyecto,517,0,6,3,8.99,0,0,1
+2026-07-31,SP-039,EMP-05,Logística,Proyecto,1363,499,306,44,14.24,3,1,0
+2026-07-31,SP-040,EMP-05,Operaciones,Proyecto,350,0,0,0,13.49,0,0,0
+2026-07-31,SP-041,EMP-06,Comercial,Canal de Área (Teams),965,312,514,39,28.56,1,1,0
+2026-07-31,SP-042,EMP-06,Finanzas,Canal de Área (Teams),2061,690,449,6,57.67,3,1,0
+2026-07-31,SP-043,EMP-06,Producción,Canal de Área (Teams),467,70,63,28,17.81,1,1,0
+2026-07-31,SP-044,EMP-06,Logística,Canal de Área (Teams),1620,463,425,32,22.14,3,1,0
+2026-07-31,SP-045,EMP-06,Talento Humano,Canal de Área (Teams),1210,359,191,42,31.81,1,1,0
+2026-07-31,SP-046,EMP-06,Operaciones,Proyecto,252,93,515,24,26.33,77,1,0
+2026-07-31,SP-047,EMP-06,TI & Datos,Proyecto,922,342,487,12,11.71,19,1,0
+2026-07-31,SP-048,EMP-06,Calidad,Proyecto,824,249,93,19,20.8,2,1,0
+2026-07-31,SP-049,EMP-07,Finanzas,Canal de Área (Teams),721,0,0,0,37.8,0,0,0
+2026-07-31,SP-050,EMP-07,Producción,Canal de Área (Teams),1611,0,8,2,32.51,0,0,0
+2026-07-31,SP-051,EMP-07,TI & Datos,Canal de Área (Teams),932,282,478,27,13.05,3,1,0
+2026-07-31,SP-052,EMP-07,Logística,Canal de Área (Teams),1832,0,4,1,50.62,0,0,0
+2026-07-31,SP-053,EMP-07,Comercial,Canal de Área (Teams),1594,292,79,45,39.6,2,1,0
+2026-07-31,SP-054,EMP-07,Operaciones,Proyecto,929,0,2,3,32.18,0,0,0
+2026-07-31,SP-055,EMP-07,Talento Humano,Proyecto,227,0,7,2,8.0,64,0,1
+2026-07-31,SP-056,EMP-07,Calidad,Proyecto,734,133,87,34,25.95,31,1,0
+2026-07-31,SP-057,EMP-08,Talento Humano,Canal de Área (Teams),1122,251,487,26,11.27,1,1,0
+2026-07-31,SP-058,EMP-08,TI & Datos,Canal de Área (Teams),776,282,418,34,16.83,3,1,0
+2026-07-31,SP-059,EMP-08,Finanzas,Canal de Área (Teams),439,152,367,33,47.25,0,1,0
+2026-07-31,SP-060,EMP-08,Producción,Canal de Área (Teams),1016,0,5,3,29.87,0,0,0
+2026-07-31,SP-061,EMP-08,Logística,Canal de Área (Teams),1632,600,85,27,9.67,56,1,0
+2026-07-31,SP-062,EMP-08,Operaciones,Proyecto,538,203,333,36,23.86,3,1,0
+2026-07-31,SP-063,EMP-08,Calidad,Proyecto,765,0,2,1,13.13,0,0,0
+2026-07-31,SP-064,EMP-08,Comercial,Proyecto,454,0,6,1,19.86,46,0,1
+2026-07-31,SP-065,EMP-09,Comercial,Canal de Área (Teams),306,125,121,12,22.13,3,1,0
+2026-07-31,SP-066,EMP-09,Operaciones,Canal de Área (Teams),1432,0,7,2,36.95,0,0,0
+2026-07-31,SP-067,EMP-09,Calidad,Canal de Área (Teams),678,305,316,12,43.63,1,1,0
+2026-07-31,SP-068,EMP-09,TI & Datos,Canal de Área (Teams),909,139,524,24,27.45,2,1,0
+2026-07-31,SP-069,EMP-09,Finanzas,Canal de Área (Teams),2113,657,565,20,17.8,3,1,0
+2026-07-31,SP-070,EMP-09,Producción,Proyecto,921,354,154,30,19.05,3,1,0
+2026-07-31,SP-071,EMP-09,Logística,Proyecto,381,133,304,33,9.59,1,1,0
+2026-07-31,SP-072,EMP-09,Talento Humano,Proyecto,958,0,3,3,9.95,0,0,0
+2026-07-31,SP-073,EMP-10,Talento Humano,Canal de Área (Teams),925,421,171,9,7.77,53,1,0
+2026-07-31,SP-074,EMP-10,Finanzas,Canal de Área (Teams),909,175,165,41,45.64,2,1,0
+2026-07-31,SP-075,EMP-10,TI & Datos,Canal de Área (Teams),2249,372,205,14,33.81,43,1,0
+2026-07-31,SP-076,EMP-10,Operaciones,Canal de Área (Teams),1330,0,7,3,11.57,70,0,0
+2026-07-31,SP-077,EMP-10,Comercial,Canal de Área (Teams),1675,649,362,11,14.78,0,1,0
+2026-07-31,SP-078,EMP-10,Calidad,Proyecto,640,168,472,15,30.62,64,1,0
+2026-07-31,SP-079,EMP-10,Producción,Proyecto,551,192,168,19,26.13,2,1,0
+2026-07-31,SP-080,EMP-10,Logística,Proyecto,1082,214,124,42,22.54,2,1,0
+2026-07-31,SP-081,EMP-11,Finanzas,Canal de Área (Teams),484,0,4,2,7.97,69,0,0
+2026-07-31,SP-082,EMP-11,TI & Datos,Canal de Área (Teams),1291,0,7,1,44.65,0,0,0
+2026-07-31,SP-083,EMP-11,Logística,Canal de Área (Teams),553,241,369,45,28.49,0,1,0
+2026-07-31,SP-084,EMP-11,Producción,Canal de Área (Teams),171,0,3,3,37.06,0,0,0
+2026-07-31,SP-085,EMP-11,Talento Humano,Canal de Área (Teams),1686,719,434,40,23.05,3,1,0
+2026-07-31,SP-086,EMP-11,Operaciones,Proyecto,952,0,5,2,25.09,26,0,0
+2026-07-31,SP-087,EMP-11,Comercial,Proyecto,298,99,556,14,24.36,0,1,0
+2026-07-31,SP-088,EMP-11,Calidad,Proyecto,656,0,2,1,27.78,0,0,0
+2026-07-31,SP-089,EMP-12,TI & Datos,Canal de Área (Teams),887,0,3,3,37.73,0,0,0
+2026-07-31,SP-090,EMP-12,Comercial,Canal de Área (Teams),1580,0,6,3,15.43,0,0,0
+2026-07-31,SP-091,EMP-12,Operaciones,Canal de Área (Teams),432,104,264,6,38.84,49,1,0
+2026-07-31,SP-092,EMP-12,Talento Humano,Canal de Área (Teams),1326,502,283,39,37.37,2,1,0
+2026-07-31,SP-093,EMP-12,Finanzas,Canal de Área (Teams),723,0,4,1,11.65,0,0,1
+2026-07-31,SP-094,EMP-12,Producción,Proyecto,989,0,5,2,24.86,0,0,0
+2026-07-31,SP-095,EMP-12,Logística,Proyecto,811,0,0,0,12.96,0,0,1
+2026-07-31,SP-096,EMP-12,Calidad,Proyecto,565,137,192,43,19.69,1,1,0
+2026-07-31,SP-097,EMP-13,Finanzas,Canal de Área (Teams),1338,498,427,6,25.16,1,1,0
+2026-07-31,SP-098,EMP-13,Talento Humano,Canal de Área (Teams),1207,449,540,16,20.86,0,1,0
+2026-07-31,SP-099,EMP-13,TI & Datos,Canal de Área (Teams),1281,0,4,2,12.98,0,0,0
+2026-07-31,SP-100,EMP-13,Producción,Canal de Área (Teams),717,0,7,1,25.14,0,0,0
+2026-07-31,SP-101,EMP-13,Logística,Canal de Área (Teams),688,165,550,30,4.92,1,1,0
+2026-07-31,SP-102,EMP-13,Comercial,Proyecto,635,0,5,1,16.2,0,0,0
+2026-07-31,SP-103,EMP-13,Calidad,Proyecto,1259,471,130,14,33.93,0,1,0
+2026-07-31,SP-104,EMP-13,Operaciones,Proyecto,877,396,616,17,23.77,3,1,0
+2026-07-31,SP-105,EMP-14,TI & Datos,Canal de Área (Teams),1386,580,459,36,23.12,0,1,0
+2026-07-31,SP-106,EMP-14,Calidad,Canal de Área (Teams),671,155,479,18,26.02,61,1,0
+2026-07-31,SP-107,EMP-14,Producción,Canal de Área (Teams),1669,235,282,45,27.0,3,1,0
+2026-07-31,SP-108,EMP-14,Operaciones,Canal de Área (Teams),1749,0,7,2,48.73,0,0,0
+2026-07-31,SP-109,EMP-14,Comercial,Canal de Área (Teams),814,210,512,30,43.6,3,1,0
+2026-07-31,SP-110,EMP-14,Logística,Proyecto,377,167,541,14,28.11,2,1,0
+2026-07-31,SP-111,EMP-14,Finanzas,Proyecto,750,0,2,2,21.64,0,0,0
+2026-07-31,SP-112,EMP-14,Talento Humano,Proyecto,613,0,5,2,8.98,0,0,0
+2026-07-31,SP-113,EMP-15,TI & Datos,Canal de Área (Teams),1475,0,0,0,41.48,0,0,0
+2026-07-31,SP-114,EMP-15,Operaciones,Canal de Área (Teams),1393,214,465,11,15.44,0,1,0
+2026-07-31,SP-115,EMP-15,Finanzas,Canal de Área (Teams),544,0,7,2,18.16,0,0,1
+2026-07-31,SP-116,EMP-15,Comercial,Canal de Área (Teams),1580,635,620,25,38.06,1,1,0
+2026-07-31,SP-117,EMP-15,Producción,Canal de Área (Teams),1974,863,365,22,16.62,1,1,0
+2026-07-31,SP-118,EMP-15,Logística,Proyecto,466,127,258,35,10.48,2,1,0
+2026-07-31,SP-119,EMP-15,Talento Humano,Proyecto,816,0,1,3,20.56,81,0,0
+2026-07-31,SP-120,EMP-15,Calidad,Proyecto,736,0,4,3,25.22,0,0,1
+2026-08-31,SP-001,EMP-01,Talento Humano,Canal de Área (Teams),1045,0,5,1,38.06,75,0,0
+2026-08-31,SP-002,EMP-01,Comercial,Canal de Área (Teams),1502,0,8,1,18.84,12,0,0
+2026-08-31,SP-003,EMP-01,Producción,Canal de Área (Teams),1326,0,7,1,33.42,0,0,1
+2026-08-31,SP-004,EMP-01,Logística,Canal de Área (Teams),1993,875,273,28,57.44,3,1,0
+2026-08-31,SP-005,EMP-01,Calidad,Canal de Área (Teams),737,189,555,7,28.58,0,1,0
+2026-08-31,SP-006,EMP-01,TI & Datos,Proyecto,1265,179,298,38,28.26,1,1,0
+2026-08-31,SP-007,EMP-01,Operaciones,Proyecto,782,318,418,18,29.92,0,1,0
+2026-08-31,SP-008,EMP-01,Finanzas,Proyecto,478,92,395,41,11.16,3,1,0
+2026-08-31,SP-009,EMP-02,TI & Datos,Canal de Área (Teams),1329,313,180,32,24.33,0,1,0
+2026-08-31,SP-010,EMP-02,Calidad,Canal de Área (Teams),2139,0,4,1,53.62,0,0,0
+2026-08-31,SP-011,EMP-02,Producción,Canal de Área (Teams),1791,417,110,33,16.7,1,1,0
+2026-08-31,SP-012,EMP-02,Operaciones,Canal de Área (Teams),1303,556,440,26,56.15,3,1,0
+2026-08-31,SP-013,EMP-02,Talento Humano,Canal de Área (Teams),2215,381,460,26,48.07,64,1,0
+2026-08-31,SP-014,EMP-02,Logística,Proyecto,1127,0,7,2,27.62,0,0,0
+2026-08-31,SP-015,EMP-02,Comercial,Proyecto,1035,229,165,21,19.54,1,1,0
+2026-08-31,SP-016,EMP-02,Finanzas,Proyecto,692,315,188,18,24.7,80,1,0
+2026-08-31,SP-017,EMP-03,Producción,Canal de Área (Teams),590,214,345,41,37.13,0,1,0
+2026-08-31,SP-018,EMP-03,Comercial,Canal de Área (Teams),928,152,50,18,25.88,3,1,0
+2026-08-31,SP-019,EMP-03,Calidad,Canal de Área (Teams),1665,730,71,39,28.91,3,1,0
+2026-08-31,SP-020,EMP-03,Talento Humano,Canal de Área (Teams),509,224,302,30,36.07,28,1,0
+2026-08-31,SP-021,EMP-03,Logística,Canal de Área (Teams),572,0,7,1,15.8,0,0,0
+2026-08-31,SP-022,EMP-03,TI & Datos,Proyecto,463,0,3,2,26.39,0,0,0
+2026-08-31,SP-023,EMP-03,Finanzas,Proyecto,1037,352,458,8,33.09,1,1,0
+2026-08-31,SP-024,EMP-03,Operaciones,Proyecto,498,117,413,26,28.05,2,1,0
+2026-08-31,SP-025,EMP-04,Calidad,Canal de Área (Teams),1138,274,534,17,33.72,0,1,0
+2026-08-31,SP-026,EMP-04,Comercial,Canal de Área (Teams),1198,445,251,25,45.27,53,1,0
+2026-08-31,SP-027,EMP-04,Logística,Canal de Área (Teams),863,282,537,28,56.21,0,1,0
+2026-08-31,SP-028,EMP-04,Operaciones,Canal de Área (Teams),859,0,7,3,18.5,57,0,0
+2026-08-31,SP-029,EMP-04,TI & Datos,Canal de Área (Teams),1195,439,435,34,60.83,0,1,0
+2026-08-31,SP-030,EMP-04,Producción,Proyecto,1044,344,262,15,23.07,3,1,0
+2026-08-31,SP-031,EMP-04,Talento Humano,Proyecto,870,0,0,0,8.5,0,0,1
+2026-08-31,SP-032,EMP-04,Finanzas,Proyecto,1254,330,598,23,17.83,1,1,0
+2026-08-31,SP-033,EMP-05,Finanzas,Canal de Área (Teams),949,224,340,10,55.92,0,1,0
+2026-08-31,SP-034,EMP-05,Comercial,Canal de Área (Teams),651,249,212,23,51.77,1,1,0
+2026-08-31,SP-035,EMP-05,Talento Humano,Canal de Área (Teams),459,140,598,28,29.05,2,1,0
+2026-08-31,SP-036,EMP-05,TI & Datos,Canal de Área (Teams),1640,559,100,30,42.76,1,1,0
+2026-08-31,SP-037,EMP-05,Calidad,Canal de Área (Teams),2011,337,248,15,44.75,0,1,0
+2026-08-31,SP-038,EMP-05,Producción,Proyecto,517,0,5,2,8.99,0,0,1
+2026-08-31,SP-039,EMP-05,Logística,Proyecto,1487,315,432,6,16.03,1,1,0
+2026-08-31,SP-040,EMP-05,Operaciones,Proyecto,493,217,536,15,16.42,0,1,0
+2026-08-31,SP-041,EMP-06,Comercial,Canal de Área (Teams),1092,349,615,11,33.05,0,1,0
+2026-08-31,SP-042,EMP-06,Finanzas,Canal de Área (Teams),2061,0,6,1,57.67,0,0,0
+2026-08-31,SP-043,EMP-06,Producción,Canal de Área (Teams),522,115,63,19,20.83,0,1,0
+2026-08-31,SP-044,EMP-06,Logística,Canal de Área (Teams),1649,737,460,14,24.04,2,1,0
+2026-08-31,SP-045,EMP-06,Talento Humano,Canal de Área (Teams),1303,295,567,24,35.18,0,1,0
+2026-08-31,SP-046,EMP-06,Operaciones,Proyecto,252,0,0,0,26.33,52,0,0
+2026-08-31,SP-047,EMP-06,TI & Datos,Proyecto,922,0,0,0,11.71,33,0,0
+2026-08-31,SP-048,EMP-06,Calidad,Proyecto,947,401,188,12,22.4,0,1,0
+2026-08-31,SP-049,EMP-07,Finanzas,Canal de Área (Teams),721,0,5,1,37.8,0,0,0
+2026-08-31,SP-050,EMP-07,Producción,Canal de Área (Teams),1611,0,1,3,32.51,0,0,0
+2026-08-31,SP-051,EMP-07,TI & Datos,Canal de Área (Teams),1004,320,215,14,14.9,2,1,0
+2026-08-31,SP-052,EMP-07,Logística,Canal de Área (Teams),1832,0,8,3,50.62,0,0,0
+2026-08-31,SP-053,EMP-07,Comercial,Canal de Área (Teams),1681,761,554,24,42.12,0,1,0
+2026-08-31,SP-054,EMP-07,Operaciones,Proyecto,956,189,337,13,36.33,2,1,0
+2026-08-31,SP-055,EMP-07,Talento Humano,Proyecto,227,0,5,3,8.0,49,0,1
+2026-08-31,SP-056,EMP-07,Calidad,Proyecto,795,305,421,44,29.64,31,1,0
+2026-08-31,SP-057,EMP-08,Talento Humano,Canal de Área (Teams),1122,0,2,1,11.27,0,0,0
+2026-08-31,SP-058,EMP-08,TI & Datos,Canal de Área (Teams),776,0,5,1,16.83,0,0,0
+2026-08-31,SP-059,EMP-08,Finanzas,Canal de Área (Teams),477,161,484,21,51.36,1,1,0
+2026-08-31,SP-060,EMP-08,Producción,Canal de Área (Teams),1016,0,0,0,29.87,0,0,0
+2026-08-31,SP-061,EMP-08,Logística,Canal de Área (Teams),1736,564,516,18,13.6,21,1,0
+2026-08-31,SP-062,EMP-08,Operaciones,Proyecto,633,203,591,12,25.81,0,1,0
+2026-08-31,SP-063,EMP-08,Calidad,Proyecto,905,345,260,6,14.45,1,1,0
+2026-08-31,SP-064,EMP-08,Comercial,Proyecto,580,224,505,41,21.77,38,1,0
+2026-08-31,SP-065,EMP-09,Comercial,Canal de Área (Teams),306,0,6,3,22.13,0,0,0
+2026-08-31,SP-066,EMP-09,Operaciones,Canal de Área (Teams),1553,600,400,41,40.85,0,1,0
+2026-08-31,SP-067,EMP-09,Calidad,Canal de Área (Teams),678,0,1,2,43.63,0,0,0
+2026-08-31,SP-068,EMP-09,TI & Datos,Canal de Área (Teams),1013,421,497,27,30.34,3,1,0
+2026-08-31,SP-069,EMP-09,Finanzas,Canal de Área (Teams),2153,522,343,23,19.98,3,1,0
+2026-08-31,SP-070,EMP-09,Producción,Proyecto,921,0,8,3,19.05,0,0,0
+2026-08-31,SP-071,EMP-09,Logística,Proyecto,381,0,3,1,9.59,0,0,0
+2026-08-31,SP-072,EMP-09,Talento Humano,Proyecto,1093,315,312,30,13.61,1,1,0
+2026-08-31,SP-073,EMP-10,Talento Humano,Canal de Área (Teams),925,0,0,0,7.77,31,0,0
+2026-08-31,SP-074,EMP-10,Finanzas,Canal de Área (Teams),1035,394,543,45,47.35,0,1,0
+2026-08-31,SP-075,EMP-10,TI & Datos,Canal de Área (Teams),2265,505,580,27,36.2,44,1,0
+2026-08-31,SP-076,EMP-10,Operaciones,Canal de Área (Teams),1330,0,3,3,11.57,54,0,0
+2026-08-31,SP-077,EMP-10,Comercial,Canal de Área (Teams),1725,427,46,35,18.95,0,1,0
+2026-08-31,SP-078,EMP-10,Calidad,Proyecto,640,0,0,0,30.62,70,0,0
+2026-08-31,SP-079,EMP-10,Producción,Proyecto,595,162,436,14,30.38,2,1,0
+2026-08-31,SP-080,EMP-10,Logística,Proyecto,1113,174,278,16,25.01,3,1,0
+2026-08-31,SP-081,EMP-11,Finanzas,Canal de Área (Teams),484,0,1,1,7.97,53,0,0
+2026-08-31,SP-082,EMP-11,TI & Datos,Canal de Área (Teams),1315,254,270,19,48.83,1,1,0
+2026-08-31,SP-083,EMP-11,Logística,Canal de Área (Teams),553,0,2,1,28.49,0,0,0
+2026-08-31,SP-084,EMP-11,Producción,Canal de Área (Teams),195,40,537,30,38.03,2,1,0
+2026-08-31,SP-085,EMP-11,Talento Humano,Canal de Área (Teams),1686,0,5,3,23.05,0,0,0
+2026-08-31,SP-086,EMP-11,Operaciones,Proyecto,952,0,8,3,25.09,41,0,0
+2026-08-31,SP-087,EMP-11,Comercial,Proyecto,298,0,0,0,24.36,0,0,0
+2026-08-31,SP-088,EMP-11,Calidad,Proyecto,719,306,414,15,31.81,0,1,0
+2026-08-31,SP-089,EMP-12,TI & Datos,Canal de Área (Teams),955,196,240,20,38.6,1,1,0
+2026-08-31,SP-090,EMP-12,Comercial,Canal de Área (Teams),1676,509,600,29,18.88,2,1,0
+2026-08-31,SP-091,EMP-12,Operaciones,Canal de Área (Teams),458,66,118,24,40.36,79,1,0
+2026-08-31,SP-092,EMP-12,Talento Humano,Canal de Área (Teams),1360,287,318,32,39.39,3,1,0
+2026-08-31,SP-093,EMP-12,Finanzas,Canal de Área (Teams),723,0,1,2,11.65,0,0,1
+2026-08-31,SP-094,EMP-12,Producción,Proyecto,989,0,8,3,24.86,0,0,0
+2026-08-31,SP-095,EMP-12,Logística,Proyecto,811,0,0,0,12.96,0,0,1
+2026-08-31,SP-096,EMP-12,Calidad,Proyecto,565,0,4,2,19.69,0,0,1
+2026-08-31,SP-097,EMP-13,Finanzas,Canal de Área (Teams),1469,399,105,40,28.5,3,1,0
+2026-08-31,SP-098,EMP-13,Talento Humano,Canal de Área (Teams),1207,0,8,1,20.86,0,0,0
+2026-08-31,SP-099,EMP-13,TI & Datos,Canal de Área (Teams),1281,0,3,1,12.98,0,0,0
+2026-08-31,SP-100,EMP-13,Producción,Canal de Área (Teams),717,0,5,3,25.14,0,0,0
+2026-08-31,SP-101,EMP-13,Logística,Canal de Área (Teams),746,144,610,12,6.78,1,1,0
+2026-08-31,SP-102,EMP-13,Comercial,Proyecto,727,148,49,5,19.2,3,1,0
+2026-08-31,SP-103,EMP-13,Calidad,Proyecto,1259,0,3,1,33.93,0,0,0
+2026-08-31,SP-104,EMP-13,Operaciones,Proyecto,877,0,8,3,23.77,0,0,0
+2026-08-31,SP-105,EMP-14,TI & Datos,Canal de Área (Teams),1482,235,289,6,26.69,1,1,0
+2026-08-31,SP-106,EMP-14,Calidad,Canal de Área (Teams),765,190,198,35,30.24,18,1,0
+2026-08-31,SP-107,EMP-14,Producción,Canal de Área (Teams),1669,0,8,1,27.0,0,0,0
+2026-08-31,SP-108,EMP-14,Operaciones,Canal de Área (Teams),1820,393,615,27,50.65,3,1,0
+2026-08-31,SP-109,EMP-14,Comercial,Canal de Área (Teams),852,181,223,27,46.58,1,1,0
+2026-08-31,SP-110,EMP-14,Logística,Proyecto,426,75,296,34,32.56,3,1,0
+2026-08-31,SP-111,EMP-14,Finanzas,Proyecto,795,255,541,38,25.86,3,1,0
+2026-08-31,SP-112,EMP-14,Talento Humano,Proyecto,613,0,1,2,8.98,0,0,0
+2026-08-31,SP-113,EMP-15,TI & Datos,Canal de Área (Teams),1475,0,7,1,41.48,0,0,0
+2026-08-31,SP-114,EMP-15,Operaciones,Canal de Área (Teams),1425,436,48,30,19.9,1,1,0
+2026-08-31,SP-115,EMP-15,Finanzas,Canal de Área (Teams),575,226,447,17,20.58,3,1,0
+2026-08-31,SP-116,EMP-15,Comercial,Canal de Área (Teams),1580,0,3,3,38.06,0,0,1
+2026-08-31,SP-117,EMP-15,Producción,Canal de Área (Teams),2100,355,588,10,18.79,0,1,0
+2026-08-31,SP-118,EMP-15,Logística,Proyecto,466,0,7,1,10.48,0,0,0
+2026-08-31,SP-119,EMP-15,Talento Humano,Proyecto,882,380,383,44,24.8,48,1,0
+2026-08-31,SP-120,EMP-15,Calidad,Proyecto,843,377,411,33,28.34,3,1,0
+2026-09-30,SP-001,EMP-01,Talento Humano,Canal de Área (Teams),1124,423,97,16,39.22,49,1,0
+2026-09-30,SP-002,EMP-01,Comercial,Canal de Área (Teams),1622,242,542,41,22.77,71,1,0
+2026-09-30,SP-003,EMP-01,Producción,Canal de Área (Teams),1326,0,3,2,33.42,0,0,1
+2026-09-30,SP-004,EMP-01,Logística,Canal de Área (Teams),2128,857,261,37,61.14,0,1,0
+2026-09-30,SP-005,EMP-01,Calidad,Canal de Área (Teams),867,127,93,33,31.58,2,1,0
+2026-09-30,SP-006,EMP-01,TI & Datos,Proyecto,1316,545,441,25,28.9,0,1,0
+2026-09-30,SP-007,EMP-01,Operaciones,Proyecto,896,277,332,9,32.83,0,1,0
+2026-09-30,SP-008,EMP-01,Finanzas,Proyecto,553,164,286,17,13.18,1,1,0
+2026-09-30,SP-009,EMP-02,TI & Datos,Canal de Área (Teams),1437,534,337,27,25.93,0,1,0
+2026-09-30,SP-010,EMP-02,Calidad,Canal de Área (Teams),2223,423,522,32,56.67,2,1,0
+2026-09-30,SP-011,EMP-02,Producción,Canal de Área (Teams),1892,278,135,17,20.36,0,1,0
+2026-09-30,SP-012,EMP-02,Operaciones,Canal de Área (Teams),1342,474,230,19,60.4,0,1,0
+2026-09-30,SP-013,EMP-02,Talento Humano,Canal de Área (Teams),2332,823,70,35,52.33,12,1,0
+2026-09-30,SP-014,EMP-02,Logística,Proyecto,1238,199,148,19,31.62,1,1,0
+2026-09-30,SP-015,EMP-02,Comercial,Proyecto,1171,343,270,24,20.76,0,1,0
+2026-09-30,SP-016,EMP-02,Finanzas,Proyecto,718,319,165,5,26.94,34,1,0
+2026-09-30,SP-017,EMP-03,Producción,Canal de Área (Teams),612,227,552,45,40.97,3,1,0
+2026-09-30,SP-018,EMP-03,Comercial,Canal de Área (Teams),970,264,317,36,28.93,3,1,0
+2026-09-30,SP-019,EMP-03,Calidad,Canal de Área (Teams),1789,410,525,26,30.58,1,1,0
+2026-09-30,SP-020,EMP-03,Talento Humano,Canal de Área (Teams),604,102,549,19,37.68,24,1,0
+2026-09-30,SP-021,EMP-03,Logística,Canal de Área (Teams),673,123,144,7,18.66,3,1,0
+2026-09-30,SP-022,EMP-03,TI & Datos,Proyecto,605,120,312,29,31.12,2,1,0
+2026-09-30,SP-023,EMP-03,Finanzas,Proyecto,1084,321,595,35,34.89,0,1,0
+2026-09-30,SP-024,EMP-03,Operaciones,Proyecto,622,170,103,19,30.25,2,1,0
+2026-09-30,SP-025,EMP-04,Calidad,Canal de Área (Teams),1249,317,436,17,38.2,3,1,0
+2026-09-30,SP-026,EMP-04,Comercial,Canal de Área (Teams),1238,477,531,11,48.04,54,1,0
+2026-09-30,SP-027,EMP-04,Logística,Canal de Área (Teams),880,142,500,29,58.59,0,1,0
+2026-09-30,SP-028,EMP-04,Operaciones,Canal de Área (Teams),859,0,7,3,18.5,10,0,0
+2026-09-30,SP-029,EMP-04,TI & Datos,Canal de Área (Teams),1312,296,601,31,61.47,2,1,0
+2026-09-30,SP-030,EMP-04,Producción,Proyecto,1117,415,410,20,27.5,1,1,0
+2026-09-30,SP-031,EMP-04,Talento Humano,Proyecto,870,0,8,1,8.5,0,0,1
+2026-09-30,SP-032,EMP-04,Finanzas,Proyecto,1375,563,529,9,20.67,3,1,0
+2026-09-30,SP-033,EMP-05,Finanzas,Canal de Área (Teams),989,238,256,17,57.39,0,1,0
+2026-09-30,SP-034,EMP-05,Comercial,Canal de Área (Teams),725,125,91,16,53.54,2,1,0
+2026-09-30,SP-035,EMP-05,Talento Humano,Canal de Área (Teams),562,182,603,25,32.13,0,1,0
+2026-09-30,SP-036,EMP-05,TI & Datos,Canal de Área (Teams),1664,521,277,11,46.38,1,1,0
+2026-09-30,SP-037,EMP-05,Calidad,Canal de Área (Teams),2089,683,55,44,48.27,3,1,0
+2026-09-30,SP-038,EMP-05,Producción,Proyecto,517,0,6,3,8.99,0,0,1
+2026-09-30,SP-039,EMP-05,Logística,Proyecto,1599,432,401,39,16.73,3,1,0
+2026-09-30,SP-040,EMP-05,Operaciones,Proyecto,528,168,355,28,20.64,3,1,0
+2026-09-30,SP-041,EMP-06,Comercial,Canal de Área (Teams),1092,0,5,1,33.05,0,0,0
+2026-09-30,SP-042,EMP-06,Finanzas,Canal de Área (Teams),2061,0,2,1,57.67,0,0,0
+2026-09-30,SP-043,EMP-06,Producción,Canal de Área (Teams),575,122,220,9,22.53,0,1,0
+2026-09-30,SP-044,EMP-06,Logística,Canal de Área (Teams),1710,249,552,9,28.47,1,1,0
+2026-09-30,SP-045,EMP-06,Talento Humano,Canal de Área (Teams),1303,0,3,3,35.18,0,0,0
+2026-09-30,SP-046,EMP-06,Operaciones,Proyecto,252,0,4,3,26.33,25,0,0
+2026-09-30,SP-047,EMP-06,TI & Datos,Proyecto,1063,247,328,9,12.88,43,1,0
+2026-09-30,SP-048,EMP-06,Calidad,Proyecto,1024,295,489,12,23.14,1,1,0
+2026-09-30,SP-049,EMP-07,Finanzas,Canal de Área (Teams),759,130,368,14,38.62,3,1,0
+2026-09-30,SP-050,EMP-07,Producción,Canal de Área (Teams),1712,765,253,17,33.9,3,1,0
+2026-09-30,SP-051,EMP-07,TI & Datos,Canal de Área (Teams),1066,289,415,10,17.68,3,1,0
+2026-09-30,SP-052,EMP-07,Logística,Canal de Área (Teams),1832,0,4,3,50.62,0,0,0
+2026-09-30,SP-053,EMP-07,Comercial,Canal de Área (Teams),1764,644,572,29,46.45,3,1,0
+2026-09-30,SP-054,EMP-07,Operaciones,Proyecto,956,0,2,1,36.33,0,0,0
+2026-09-30,SP-055,EMP-07,Talento Humano,Proyecto,227,0,6,2,8.0,13,0,1
+2026-09-30,SP-056,EMP-07,Calidad,Proyecto,940,298,514,35,33.45,41,1,0
+2026-09-30,SP-057,EMP-08,Talento Humano,Canal de Área (Teams),1166,258,264,35,11.94,2,1,0
+2026-09-30,SP-058,EMP-08,TI & Datos,Canal de Área (Teams),864,314,77,23,21.35,0,1,0
+2026-09-30,SP-059,EMP-08,Finanzas,Canal de Área (Teams),477,0,7,3,51.36,0,0,0
+2026-09-30,SP-060,EMP-08,Producción,Canal de Área (Teams),1113,487,355,15,31.95,1,1,0
+2026-09-30,SP-061,EMP-08,Logística,Canal de Área (Teams),1736,0,5,1,13.6,12,0,0
+2026-09-30,SP-062,EMP-08,Operaciones,Proyecto,733,220,420,43,29.0,1,1,0
+2026-09-30,SP-063,EMP-08,Calidad,Proyecto,938,183,408,28,18.98,2,1,0
+2026-09-30,SP-064,EMP-08,Comercial,Proyecto,670,170,182,14,25.71,10,1,0
+2026-09-30,SP-065,EMP-09,Comercial,Canal de Área (Teams),435,170,479,43,24.32,2,1,0
+2026-09-30,SP-066,EMP-09,Operaciones,Canal de Área (Teams),1678,239,597,44,42.89,0,1,0
+2026-09-30,SP-067,EMP-09,Calidad,Canal de Área (Teams),799,325,565,34,47.14,0,1,0
+2026-09-30,SP-068,EMP-09,TI & Datos,Canal de Área (Teams),1139,303,494,17,32.55,3,1,0
+2026-09-30,SP-069,EMP-09,Finanzas,Canal de Área (Teams),2208,645,327,11,23.63,1,1,0
+2026-09-30,SP-070,EMP-09,Producción,Proyecto,921,0,4,3,19.05,0,0,0
+2026-09-30,SP-071,EMP-09,Logística,Proyecto,458,175,367,5,11.57,1,1,0
+2026-09-30,SP-072,EMP-09,Talento Humano,Proyecto,1108,408,68,40,14.83,0,1,0
+2026-09-30,SP-073,EMP-10,Talento Humano,Canal de Área (Teams),956,397,417,26,10.97,38,1,0
+2026-09-30,SP-074,EMP-10,Finanzas,Canal de Área (Teams),1141,467,591,21,51.02,1,1,0
+2026-09-30,SP-075,EMP-10,TI & Datos,Canal de Área (Teams),2350,834,96,29,40.35,62,1,0
+2026-09-30,SP-076,EMP-10,Operaciones,Canal de Área (Teams),1330,0,2,2,11.57,39,0,0
+2026-09-30,SP-077,EMP-10,Comercial,Canal de Área (Teams),1844,459,324,10,21.84,2,1,0
+2026-09-30,SP-078,EMP-10,Calidad,Proyecto,781,279,310,12,32.16,33,1,0
+2026-09-30,SP-079,EMP-10,Producción,Proyecto,653,250,566,35,34.9,0,1,0
+2026-09-30,SP-080,EMP-10,Logística,Proyecto,1113,0,7,3,25.01,0,0,0
+2026-09-30,SP-081,EMP-11,Finanzas,Canal de Área (Teams),624,218,417,31,9.76,60,1,0
+2026-09-30,SP-082,EMP-11,TI & Datos,Canal de Área (Teams),1419,516,109,32,49.71,1,1,0
+2026-09-30,SP-083,EMP-11,Logística,Canal de Área (Teams),644,271,61,10,31.96,1,1,0
+2026-09-30,SP-084,EMP-11,Producción,Canal de Área (Teams),195,0,1,3,38.03,0,0,0
+2026-09-30,SP-085,EMP-11,Talento Humano,Canal de Área (Teams),1686,0,5,1,23.05,0,0,0
+2026-09-30,SP-086,EMP-11,Operaciones,Proyecto,990,364,105,19,29.05,59,1,0
+2026-09-30,SP-087,EMP-11,Comercial,Proyecto,298,0,8,3,24.36,0,0,0
+2026-09-30,SP-088,EMP-11,Calidad,Proyecto,783,145,63,42,36.31,1,1,0
+2026-09-30,SP-089,EMP-12,TI & Datos,Canal de Área (Teams),988,439,67,26,40.63,3,1,0
+2026-09-30,SP-090,EMP-12,Comercial,Canal de Área (Teams),1676,0,5,3,18.88,0,0,0
+2026-09-30,SP-091,EMP-12,Operaciones,Canal de Área (Teams),522,104,373,32,44.05,66,1,0
+2026-09-30,SP-092,EMP-12,Talento Humano,Canal de Área (Teams),1443,535,328,26,41.65,2,1,0
+2026-09-30,SP-093,EMP-12,Finanzas,Canal de Área (Teams),723,0,5,1,11.65,0,0,1
+2026-09-30,SP-094,EMP-12,Producción,Proyecto,1095,250,349,12,26.53,1,1,0
+2026-09-30,SP-095,EMP-12,Logística,Proyecto,811,0,8,3,12.96,0,0,1
+2026-09-30,SP-096,EMP-12,Calidad,Proyecto,565,0,6,2,19.69,0,0,1
+2026-09-30,SP-097,EMP-13,Finanzas,Canal de Área (Teams),1550,418,383,33,31.97,2,1,0
+2026-09-30,SP-098,EMP-13,Talento Humano,Canal de Área (Teams),1338,200,510,43,25.3,3,1,0
+2026-09-30,SP-099,EMP-13,TI & Datos,Canal de Área (Teams),1414,352,478,37,16.02,1,1,0
+2026-09-30,SP-100,EMP-13,Producción,Canal de Área (Teams),717,0,0,0,25.14,0,0,0
+2026-09-30,SP-101,EMP-13,Logística,Canal de Área (Teams),851,304,593,26,8.04,0,1,0
+2026-09-30,SP-102,EMP-13,Comercial,Proyecto,727,0,1,3,19.2,0,0,0
+2026-09-30,SP-103,EMP-13,Calidad,Proyecto,1363,417,200,33,35.16,1,1,0
+2026-09-30,SP-104,EMP-13,Operaciones,Proyecto,980,310,516,34,27.57,3,1,0
+2026-09-30,SP-105,EMP-14,TI & Datos,Canal de Área (Teams),1520,404,57,14,29.5,2,1,0
+2026-09-30,SP-106,EMP-14,Calidad,Canal de Área (Teams),765,0,7,2,30.24,42,0,0
+2026-09-30,SP-107,EMP-14,Producción,Canal de Área (Teams),1750,336,566,24,29.48,3,1,0
+2026-09-30,SP-108,EMP-14,Operaciones,Canal de Área (Teams),1954,398,377,23,51.33,3,1,0
+2026-09-30,SP-109,EMP-14,Comercial,Canal de Área (Teams),852,0,8,3,46.58,0,0,0
+2026-09-30,SP-110,EMP-14,Logística,Proyecto,442,170,183,36,34.75,1,1,0
+2026-09-30,SP-111,EMP-14,Finanzas,Proyecto,869,279,238,7,27.88,2,1,0
+2026-09-30,SP-112,EMP-14,Talento Humano,Proyecto,703,192,546,18,9.85,2,1,0
+2026-09-30,SP-113,EMP-15,TI & Datos,Canal de Área (Teams),1594,311,137,22,43.93,3,1,0
+2026-09-30,SP-114,EMP-15,Operaciones,Canal de Área (Teams),1425,0,0,0,19.9,0,0,0
+2026-09-30,SP-115,EMP-15,Finanzas,Canal de Área (Teams),575,0,8,3,20.58,0,0,1
+2026-09-30,SP-116,EMP-15,Comercial,Canal de Área (Teams),1580,0,1,2,38.06,0,0,1
+2026-09-30,SP-117,EMP-15,Producción,Canal de Área (Teams),2100,0,7,2,18.79,0,0,0
+2026-09-30,SP-118,EMP-15,Logística,Proyecto,534,137,312,39,14.46,1,1,0
+2026-09-30,SP-119,EMP-15,Talento Humano,Proyecto,882,0,2,3,24.8,29,0,0
+2026-09-30,SP-120,EMP-15,Calidad,Proyecto,843,0,1,1,28.34,0,0,1
+2026-10-31,SP-001,EMP-01,Talento Humano,Canal de Área (Teams),1165,341,252,39,40.6,32,1,0
+2026-10-31,SP-002,EMP-01,Comercial,Canal de Área (Teams),1721,718,349,32,25.17,33,1,0
+2026-10-31,SP-003,EMP-01,Producción,Canal de Área (Teams),1326,0,6,3,33.42,0,0,1
+2026-10-31,SP-004,EMP-01,Logística,Canal de Área (Teams),2201,702,438,18,62.22,0,1,0
+2026-10-31,SP-005,EMP-01,Calidad,Canal de Área (Teams),867,0,0,0,31.58,0,0,0
+2026-10-31,SP-006,EMP-01,TI & Datos,Proyecto,1381,326,560,26,29.99,0,1,0
+2026-10-31,SP-007,EMP-01,Operaciones,Proyecto,1040,396,141,34,34.75,2,1,0
+2026-10-31,SP-008,EMP-01,Finanzas,Proyecto,553,0,3,3,13.18,0,0,1
+2026-10-31,SP-009,EMP-02,TI & Datos,Canal de Área (Teams),1474,343,264,33,30.37,3,1,0
+2026-10-31,SP-010,EMP-02,Calidad,Canal de Área (Teams),2274,673,168,21,61.05,1,1,0
+2026-10-31,SP-011,EMP-02,Producción,Canal de Área (Teams),1963,744,572,21,22.94,1,1,0
+2026-10-31,SP-012,EMP-02,Operaciones,Canal de Área (Teams),1406,617,180,19,64.12,0,1,0
+2026-10-31,SP-013,EMP-02,Talento Humano,Canal de Área (Teams),2421,925,86,17,55.18,29,1,0
+2026-10-31,SP-014,EMP-02,Logística,Proyecto,1238,0,4,3,31.62,0,0,0
+2026-10-31,SP-015,EMP-02,Comercial,Proyecto,1308,571,526,32,24.64,0,1,0
+2026-10-31,SP-016,EMP-02,Finanzas,Proyecto,753,148,270,20,28.46,9,1,0
+2026-10-31,SP-017,EMP-03,Producción,Canal de Área (Teams),672,241,546,32,43.72,1,1,0
+2026-10-31,SP-018,EMP-03,Comercial,Canal de Área (Teams),1047,476,426,12,32.97,1,1,0
+2026-10-31,SP-019,EMP-03,Calidad,Canal de Área (Teams),1826,804,272,40,34.4,3,1,0
+2026-10-31,SP-020,EMP-03,Talento Humano,Canal de Área (Teams),639,92,324,32,39.78,20,1,0
+2026-10-31,SP-021,EMP-03,Logística,Canal de Área (Teams),801,328,563,16,22.91,2,1,0
+2026-10-31,SP-022,EMP-03,TI & Datos,Proyecto,674,183,90,35,32.41,0,1,0
+2026-10-31,SP-023,EMP-03,Finanzas,Proyecto,1190,218,447,20,37.98,2,1,0
+2026-10-31,SP-024,EMP-03,Operaciones,Proyecto,714,143,72,43,31.98,0,1,0
+2026-10-31,SP-025,EMP-04,Calidad,Canal de Área (Teams),1306,311,526,44,41.94,0,1,0
+2026-10-31,SP-026,EMP-04,Comercial,Canal de Área (Teams),1259,179,600,7,50.73,29,1,0
+2026-10-31,SP-027,EMP-04,Logística,Canal de Área (Teams),922,401,429,24,62.76,0,1,0
+2026-10-31,SP-028,EMP-04,Operaciones,Canal de Área (Teams),859,0,7,1,18.5,50,0,0
+2026-10-31,SP-029,EMP-04,TI & Datos,Canal de Área (Teams),1389,475,367,37,63.65,1,1,0
+2026-10-31,SP-030,EMP-04,Producción,Proyecto,1117,0,3,3,27.5,0,0,0
+2026-10-31,SP-031,EMP-04,Talento Humano,Proyecto,870,0,6,3,8.5,0,0,1
+2026-10-31,SP-032,EMP-04,Finanzas,Proyecto,1485,364,256,40,24.19,0,1,0
+2026-10-31,SP-033,EMP-05,Finanzas,Canal de Área (Teams),1102,481,80,42,58.14,3,1,0
+2026-10-31,SP-034,EMP-05,Comercial,Canal de Área (Teams),725,0,5,2,53.54,0,0,0
+2026-10-31,SP-035,EMP-05,Talento Humano,Canal de Área (Teams),585,128,509,9,33.67,0,1,0
+2026-10-31,SP-036,EMP-05,TI & Datos,Canal de Área (Teams),1705,669,262,43,49.26,1,1,0
+2026-10-31,SP-037,EMP-05,Calidad,Canal de Área (Teams),2164,323,369,35,51.53,0,1,0
+2026-10-31,SP-038,EMP-05,Producción,Proyecto,517,0,4,1,8.99,0,0,1
+2026-10-31,SP-039,EMP-05,Logística,Proyecto,1638,747,337,27,20.49,2,1,0
+2026-10-31,SP-040,EMP-05,Operaciones,Proyecto,528,0,4,3,20.64,0,0,0
+2026-10-31,SP-041,EMP-06,Comercial,Canal de Área (Teams),1112,312,432,28,33.96,1,1,0
+2026-10-31,SP-042,EMP-06,Finanzas,Canal de Área (Teams),2146,960,507,16,58.8,3,1,0
+2026-10-31,SP-043,EMP-06,Producción,Canal de Área (Teams),667,299,418,25,23.28,2,1,0
+2026-10-31,SP-044,EMP-06,Logística,Canal de Área (Teams),1853,846,307,15,29.31,0,1,0
+2026-10-31,SP-045,EMP-06,Talento Humano,Canal de Área (Teams),1340,318,323,25,36.1,3,1,0
+2026-10-31,SP-046,EMP-06,Operaciones,Proyecto,391,91,323,21,27.3,10,1,0
+2026-10-31,SP-047,EMP-06,TI & Datos,Proyecto,1088,155,246,35,15.49,43,1,0
+2026-10-31,SP-048,EMP-06,Calidad,Proyecto,1113,371,128,43,24.15,3,1,0
+2026-10-31,SP-049,EMP-07,Finanzas,Canal de Área (Teams),774,348,285,13,41.88,1,1,0
+2026-10-31,SP-050,EMP-07,Producción,Canal de Área (Teams),1712,0,1,2,33.9,0,0,0
+2026-10-31,SP-051,EMP-07,TI & Datos,Canal de Área (Teams),1166,198,592,21,22.26,1,1,0
+2026-10-31,SP-052,EMP-07,Logística,Canal de Área (Teams),1898,591,543,19,51.37,0,1,0
+2026-10-31,SP-053,EMP-07,Comercial,Canal de Área (Teams),1872,266,567,21,47.74,2,1,0
+2026-10-31,SP-054,EMP-07,Operaciones,Proyecto,956,0,4,2,36.33,0,0,0
+2026-10-31,SP-055,EMP-07,Talento Humano,Proyecto,248,79,427,39,10.01,42,1,0
+2026-10-31,SP-056,EMP-07,Calidad,Proyecto,1042,450,585,18,38.0,18,1,0
+2026-10-31,SP-057,EMP-08,Talento Humano,Canal de Área (Teams),1166,0,7,1,11.94,0,0,0
+2026-10-31,SP-058,EMP-08,TI & Datos,Canal de Área (Teams),936,277,470,24,21.96,2,1,0
+2026-10-31,SP-059,EMP-08,Finanzas,Canal de Área (Teams),492,213,304,14,52.72,3,1,0
+2026-10-31,SP-060,EMP-08,Producción,Canal de Área (Teams),1185,320,335,25,34.31,1,1,0
+2026-10-31,SP-061,EMP-08,Logística,Canal de Área (Teams),1761,300,283,29,16.59,54,1,0
+2026-10-31,SP-062,EMP-08,Operaciones,Proyecto,733,0,1,2,29.0,0,0,0
+2026-10-31,SP-063,EMP-08,Calidad,Proyecto,1006,209,459,36,21.32,0,1,0
+2026-10-31,SP-064,EMP-08,Comercial,Proyecto,670,0,0,0,25.71,38,0,1
+2026-10-31,SP-065,EMP-09,Comercial,Canal de Área (Teams),435,0,3,1,24.32,0,0,0
+2026-10-31,SP-066,EMP-09,Operaciones,Canal de Área (Teams),1817,401,216,18,45.49,1,1,0
+2026-10-31,SP-067,EMP-09,Calidad,Canal de Área (Teams),799,0,4,2,47.14,0,0,0
+2026-10-31,SP-068,EMP-09,TI & Datos,Canal de Área (Teams),1171,238,329,19,34.47,1,1,0
+2026-10-31,SP-069,EMP-09,Finanzas,Canal de Área (Teams),2208,0,2,1,23.63,0,0,0
+2026-10-31,SP-070,EMP-09,Producción,Proyecto,921,0,7,1,19.05,0,0,0
+2026-10-31,SP-071,EMP-09,Logística,Proyecto,458,0,0,0,11.57,0,0,0
+2026-10-31,SP-072,EMP-09,Talento Humano,Proyecto,1123,173,383,41,19.16,3,1,0
+2026-10-31,SP-073,EMP-10,Talento Humano,Canal de Área (Teams),956,0,0,0,10.97,12,0,0
+2026-10-31,SP-074,EMP-10,Finanzas,Canal de Área (Teams),1264,570,106,6,51.98,0,1,0
+2026-10-31,SP-075,EMP-10,TI & Datos,Canal de Área (Teams),2439,764,211,9,43.86,31,1,0
+2026-10-31,SP-076,EMP-10,Operaciones,Canal de Área (Teams),1330,0,8,1,11.57,48,0,0
+2026-10-31,SP-077,EMP-10,Comercial,Canal de Área (Teams),1844,0,0,0,21.84,0,0,0
+2026-10-31,SP-078,EMP-10,Calidad,Proyecto,841,373,146,13,36.78,57,1,0
+2026-10-31,SP-079,EMP-10,Producción,Proyecto,728,292,445,16,38.49,1,1,0
+2026-10-31,SP-080,EMP-10,Logística,Proyecto,1175,236,571,9,27.55,0,1,0
+2026-10-31,SP-081,EMP-11,Finanzas,Canal de Área (Teams),750,287,401,9,11.84,10,1,0
+2026-10-31,SP-082,EMP-11,TI & Datos,Canal de Área (Teams),1512,611,448,40,50.81,2,1,0
+2026-10-31,SP-083,EMP-11,Logística,Canal de Área (Teams),644,0,3,1,31.96,0,0,0
+2026-10-31,SP-084,EMP-11,Producción,Canal de Área (Teams),282,71,594,9,40.39,2,1,0
+2026-10-31,SP-085,EMP-11,Talento Humano,Canal de Área (Teams),1686,0,2,3,23.05,0,0,0
+2026-10-31,SP-086,EMP-11,Operaciones,Proyecto,990,0,0,0,29.05,27,0,0
+2026-10-31,SP-087,EMP-11,Comercial,Proyecto,370,133,138,21,27.39,2,1,0
+2026-10-31,SP-088,EMP-11,Calidad,Proyecto,823,132,124,16,37.36,1,1,0
+2026-10-31,SP-089,EMP-12,TI & Datos,Canal de Área (Teams),1039,248,170,34,43.44,2,1,0
+2026-10-31,SP-090,EMP-12,Comercial,Canal de Área (Teams),1772,403,263,17,20.03,3,1,0
+2026-10-31,SP-091,EMP-12,Operaciones,Canal de Área (Teams),522,0,6,1,44.05,46,0,0
+2026-10-31,SP-092,EMP-12,Talento Humano,Canal de Área (Teams),1443,0,4,3,41.65,0,0,0
+2026-10-31,SP-093,EMP-12,Finanzas,Canal de Área (Teams),723,0,1,1,11.65,0,0,1
+2026-10-31,SP-094,EMP-12,Producción,Proyecto,1201,452,422,7,29.42,1,1,0
+2026-10-31,SP-095,EMP-12,Logística,Proyecto,811,0,5,3,12.96,0,0,1
+2026-10-31,SP-096,EMP-12,Calidad,Proyecto,565,0,6,2,19.69,0,0,1
+2026-10-31,SP-097,EMP-13,Finanzas,Canal de Área (Teams),1550,0,1,2,31.97,0,0,0
+2026-10-31,SP-098,EMP-13,Talento Humano,Canal de Área (Teams),1338,0,1,3,25.3,0,0,0
+2026-10-31,SP-099,EMP-13,TI & Datos,Canal de Área (Teams),1496,477,257,11,20.66,1,1,0
+2026-10-31,SP-100,EMP-13,Producción,Canal de Área (Teams),807,201,115,17,27.24,2,1,0
+2026-10-31,SP-101,EMP-13,Logística,Canal de Área (Teams),960,210,478,13,9.4,1,1,0
+2026-10-31,SP-102,EMP-13,Comercial,Proyecto,727,0,6,3,19.2,0,0,0
+2026-10-31,SP-103,EMP-13,Calidad,Proyecto,1436,529,341,6,39.29,0,1,0
+2026-10-31,SP-104,EMP-13,Operaciones,Proyecto,980,0,6,2,27.57,0,0,0
+2026-10-31,SP-105,EMP-14,TI & Datos,Canal de Área (Teams),1520,0,7,2,29.5,0,0,0
+2026-10-31,SP-106,EMP-14,Calidad,Canal de Área (Teams),889,191,541,38,32.52,31,1,0
+2026-10-31,SP-107,EMP-14,Producción,Canal de Área (Teams),1770,418,75,39,34.08,1,1,0
+2026-10-31,SP-108,EMP-14,Operaciones,Canal de Área (Teams),1994,333,355,36,53.8,3,1,0
+2026-10-31,SP-109,EMP-14,Comercial,Canal de Área (Teams),852,0,3,2,46.58,0,0,0
+2026-10-31,SP-110,EMP-14,Logística,Proyecto,516,131,453,27,39.41,0,1,0
+2026-10-31,SP-111,EMP-14,Finanzas,Proyecto,904,322,501,19,30.92,0,1,0
+2026-10-31,SP-112,EMP-14,Talento Humano,Proyecto,804,117,264,21,11.44,2,1,0
+2026-10-31,SP-113,EMP-15,TI & Datos,Canal de Área (Teams),1692,647,501,28,48.45,3,1,0
+2026-10-31,SP-114,EMP-15,Operaciones,Canal de Área (Teams),1425,0,0,0,19.9,0,0,0
+2026-10-31,SP-115,EMP-15,Finanzas,Canal de Área (Teams),606,230,357,7,23.62,1,1,0
+2026-10-31,SP-116,EMP-15,Comercial,Canal de Área (Teams),1580,0,6,3,38.06,0,0,1
+2026-10-31,SP-117,EMP-15,Producción,Canal de Área (Teams),2100,0,7,1,18.79,0,0,0
+2026-10-31,SP-118,EMP-15,Logística,Proyecto,605,261,361,29,18.41,3,1,0
+2026-10-31,SP-119,EMP-15,Talento Humano,Proyecto,906,165,234,45,28.4,14,1,0
+2026-10-31,SP-120,EMP-15,Calidad,Proyecto,843,0,5,1,28.34,0,0,1
+2026-11-30,SP-001,EMP-01,Talento Humano,Canal de Área (Teams),1231,344,158,36,45.1,14,1,0
+2026-11-30,SP-002,EMP-01,Comercial,Canal de Área (Teams),1721,0,6,1,25.17,9,0,0
+2026-11-30,SP-003,EMP-01,Producción,Canal de Área (Teams),1326,0,3,1,33.42,0,0,1
+2026-11-30,SP-004,EMP-01,Logística,Canal de Área (Teams),2201,0,1,3,62.22,0,0,0
+2026-11-30,SP-005,EMP-01,Calidad,Canal de Área (Teams),941,411,248,36,35.58,3,1,0
+2026-11-30,SP-006,EMP-01,TI & Datos,Proyecto,1459,218,206,40,32.73,0,1,0
+2026-11-30,SP-007,EMP-01,Operaciones,Proyecto,1040,0,6,2,34.75,0,0,1
+2026-11-30,SP-008,EMP-01,Finanzas,Proyecto,656,165,570,11,17.28,0,1,0
+2026-11-30,SP-009,EMP-02,TI & Datos,Canal de Área (Teams),1506,285,153,44,34.52,2,1,0
+2026-11-30,SP-010,EMP-02,Calidad,Canal de Área (Teams),2322,480,416,35,63.77,1,1,0
+2026-11-30,SP-011,EMP-02,Producción,Canal de Área (Teams),2057,877,338,30,27.1,3,1,0
+2026-11-30,SP-012,EMP-02,Operaciones,Canal de Área (Teams),1530,362,340,19,67.01,2,1,0
+2026-11-30,SP-013,EMP-02,Talento Humano,Canal de Área (Teams),2450,452,603,42,56.31,12,1,0
+2026-11-30,SP-014,EMP-02,Logística,Proyecto,1335,540,498,34,32.47,2,1,0
+2026-11-30,SP-015,EMP-02,Comercial,Proyecto,1387,500,405,32,27.15,2,1,0
+2026-11-30,SP-016,EMP-02,Finanzas,Proyecto,885,223,57,23,30.64,42,1,0
+2026-11-30,SP-017,EMP-03,Producción,Canal de Área (Teams),774,266,252,18,48.1,0,1,0
+2026-11-30,SP-018,EMP-03,Comercial,Canal de Área (Teams),1068,157,261,20,36.18,2,1,0
+2026-11-30,SP-019,EMP-03,Calidad,Canal de Área (Teams),1841,347,148,20,37.92,2,1,0
+2026-11-30,SP-020,EMP-03,Talento Humano,Canal de Área (Teams),719,247,195,5,41.76,21,1,0
+2026-11-30,SP-021,EMP-03,Logística,Canal de Área (Teams),824,370,129,27,27.29,3,1,0
+2026-11-30,SP-022,EMP-03,TI & Datos,Proyecto,798,125,500,23,35.21,2,1,0
+2026-11-30,SP-023,EMP-03,Finanzas,Proyecto,1252,180,380,42,41.81,0,1,0
+2026-11-30,SP-024,EMP-03,Operaciones,Proyecto,754,109,161,26,36.28,1,1,0
+2026-11-30,SP-025,EMP-04,Calidad,Canal de Área (Teams),1431,419,315,41,44.37,0,1,0
+2026-11-30,SP-026,EMP-04,Comercial,Canal de Área (Teams),1374,557,178,34,55.46,7,1,0
+2026-11-30,SP-027,EMP-04,Logística,Canal de Área (Teams),1022,460,159,42,64.85,2,1,0
+2026-11-30,SP-028,EMP-04,Operaciones,Canal de Área (Teams),966,283,219,30,19.8,29,1,0
+2026-11-30,SP-029,EMP-04,TI & Datos,Canal de Área (Teams),1484,238,348,34,65.89,3,1,0
+2026-11-30,SP-030,EMP-04,Producción,Proyecto,1261,518,612,36,31.59,0,1,0
+2026-11-30,SP-031,EMP-04,Talento Humano,Proyecto,870,0,1,2,8.5,0,0,1
+2026-11-30,SP-032,EMP-04,Finanzas,Proyecto,1554,659,359,15,25.79,1,1,0
+2026-11-30,SP-033,EMP-05,Finanzas,Canal de Área (Teams),1202,182,613,18,61.45,2,1,0
+2026-11-30,SP-034,EMP-05,Comercial,Canal de Área (Teams),725,0,2,3,53.54,0,0,0
+2026-11-30,SP-035,EMP-05,Talento Humano,Canal de Área (Teams),653,210,420,33,35.4,1,1,0
+2026-11-30,SP-036,EMP-05,TI & Datos,Canal de Área (Teams),1752,575,52,8,49.88,3,1,0
+2026-11-30,SP-037,EMP-05,Calidad,Canal de Área (Teams),2266,648,236,17,52.41,1,1,0
+2026-11-30,SP-038,EMP-05,Producción,Proyecto,517,0,3,3,8.99,0,0,1
+2026-11-30,SP-039,EMP-05,Logística,Proyecto,1725,763,507,6,22.69,0,1,0
+2026-11-30,SP-040,EMP-05,Operaciones,Proyecto,635,172,174,8,24.75,1,1,0
+2026-11-30,SP-041,EMP-06,Comercial,Canal de Área (Teams),1247,435,510,37,37.42,1,1,0
+2026-11-30,SP-042,EMP-06,Finanzas,Canal de Área (Teams),2275,1030,285,10,62.01,0,1,0
+2026-11-30,SP-043,EMP-06,Producción,Canal de Área (Teams),667,0,7,2,23.28,0,0,0
+2026-11-30,SP-044,EMP-06,Logística,Canal de Área (Teams),1875,673,506,16,32.12,1,1,0
+2026-11-30,SP-045,EMP-06,Talento Humano,Canal de Área (Teams),1340,0,7,3,36.1,0,0,0
+2026-11-30,SP-046,EMP-06,Operaciones,Proyecto,480,149,79,36,30.74,36,1,0
+2026-11-30,SP-047,EMP-06,TI & Datos,Proyecto,1189,387,589,20,18.44,22,1,0
+2026-11-30,SP-048,EMP-06,Calidad,Proyecto,1220,344,58,12,25.46,2,1,0
+2026-11-30,SP-049,EMP-07,Finanzas,Canal de Área (Teams),887,402,118,6,44.6,2,1,0
+2026-11-30,SP-050,EMP-07,Producción,Canal de Área (Teams),1712,0,8,2,33.9,0,0,0
+2026-11-30,SP-051,EMP-07,TI & Datos,Canal de Área (Teams),1188,413,256,33,23.28,3,1,0
+2026-11-30,SP-052,EMP-07,Logística,Canal de Área (Teams),1898,0,0,0,51.37,0,0,0
+2026-11-30,SP-053,EMP-07,Comercial,Canal de Área (Teams),1989,798,388,34,51.53,3,1,0
+2026-11-30,SP-054,EMP-07,Operaciones,Proyecto,956,0,2,1,36.33,0,0,0
+2026-11-30,SP-055,EMP-07,Talento Humano,Proyecto,248,0,0,0,10.01,24,0,1
+2026-11-30,SP-056,EMP-07,Calidad,Proyecto,1102,476,543,13,41.38,19,1,0
+2026-11-30,SP-057,EMP-08,Talento Humano,Canal de Área (Teams),1245,322,407,11,16.41,0,1,0
+2026-11-30,SP-058,EMP-08,TI & Datos,Canal de Área (Teams),1065,419,95,42,26.62,1,1,0
+2026-11-30,SP-059,EMP-08,Finanzas,Canal de Área (Teams),620,230,136,34,54.97,3,1,0
+2026-11-30,SP-060,EMP-08,Producción,Canal de Área (Teams),1185,0,7,2,34.31,0,0,0
+2026-11-30,SP-061,EMP-08,Logística,Canal de Área (Teams),1812,383,135,31,18.83,38,1,0
+2026-11-30,SP-062,EMP-08,Operaciones,Proyecto,849,341,342,40,30.57,2,1,0
+2026-11-30,SP-063,EMP-08,Calidad,Proyecto,1102,320,248,12,23.78,3,1,0
+2026-11-30,SP-064,EMP-08,Comercial,Proyecto,741,120,463,25,26.75,18,1,0
+2026-11-30,SP-065,EMP-09,Comercial,Canal de Área (Teams),511,230,331,31,25.77,0,1,0
+2026-11-30,SP-066,EMP-09,Operaciones,Canal de Área (Teams),1843,773,306,25,48.88,3,1,0
+2026-11-30,SP-067,EMP-09,Calidad,Canal de Área (Teams),799,0,8,3,47.14,0,0,0
+2026-11-30,SP-068,EMP-09,TI & Datos,Canal de Área (Teams),1193,517,561,9,37.88,0,1,0
+2026-11-30,SP-069,EMP-09,Finanzas,Canal de Área (Teams),2236,741,218,23,26.72,1,1,0
+2026-11-30,SP-070,EMP-09,Producción,Proyecto,989,422,594,33,22.79,1,1,0
+2026-11-30,SP-071,EMP-09,Logística,Proyecto,570,175,544,36,15.69,2,1,0
+2026-11-30,SP-072,EMP-09,Talento Humano,Proyecto,1262,382,148,29,20.23,1,1,0
+2026-11-30,SP-073,EMP-10,Talento Humano,Canal de Área (Teams),987,453,557,39,15.61,38,1,0
+2026-11-30,SP-074,EMP-10,Finanzas,Canal de Área (Teams),1380,352,140,21,56.64,2,1,0
+2026-11-30,SP-075,EMP-10,TI & Datos,Canal de Área (Teams),2549,981,464,37,45.91,18,1,0
+2026-11-30,SP-076,EMP-10,Operaciones,Canal de Área (Teams),1447,265,579,24,12.99,25,1,0
+2026-11-30,SP-077,EMP-10,Comercial,Canal de Área (Teams),1953,370,448,11,24.6,1,1,0
+2026-11-30,SP-078,EMP-10,Calidad,Proyecto,920,143,201,42,40.16,19,1,0
+2026-11-30,SP-079,EMP-10,Producción,Proyecto,728,0,5,2,38.49,0,0,0
+2026-11-30,SP-080,EMP-10,Logística,Proyecto,1276,219,472,9,28.95,1,1,0
+2026-11-30,SP-081,EMP-11,Finanzas,Canal de Área (Teams),769,285,366,28,12.74,23,1,0
+2026-11-30,SP-082,EMP-11,TI & Datos,Canal de Área (Teams),1642,739,122,19,54.28,1,1,0
+2026-11-30,SP-083,EMP-11,Logística,Canal de Área (Teams),644,0,7,2,31.96,0,0,0
+2026-11-30,SP-084,EMP-11,Producción,Canal de Área (Teams),306,50,231,43,42.65,2,1,0
+2026-11-30,SP-085,EMP-11,Talento Humano,Canal de Área (Teams),1752,666,421,24,26.94,3,1,0
+2026-11-30,SP-086,EMP-11,Operaciones,Proyecto,1021,461,588,6,31.25,16,1,0
+2026-11-30,SP-087,EMP-11,Comercial,Proyecto,447,172,436,36,31.59,0,1,0
+2026-11-30,SP-088,EMP-11,Calidad,Proyecto,854,251,74,30,40.98,2,1,0
+2026-11-30,SP-089,EMP-12,TI & Datos,Canal de Área (Teams),1070,306,157,44,44.83,0,1,0
+2026-11-30,SP-090,EMP-12,Comercial,Canal de Área (Teams),1772,0,4,2,20.03,0,0,0
+2026-11-30,SP-091,EMP-12,Operaciones,Canal de Área (Teams),522,0,6,3,44.05,40,0,0
+2026-11-30,SP-092,EMP-12,Talento Humano,Canal de Área (Teams),1544,341,550,35,44.02,2,1,0
+2026-11-30,SP-093,EMP-12,Finanzas,Canal de Área (Teams),723,0,8,1,11.65,0,0,1
+2026-11-30,SP-094,EMP-12,Producción,Proyecto,1287,528,496,31,30.73,1,1,0
+2026-11-30,SP-095,EMP-12,Logística,Proyecto,811,0,8,2,12.96,0,0,1
+2026-11-30,SP-096,EMP-12,Calidad,Proyecto,618,175,431,5,24.23,0,1,0
+2026-11-30,SP-097,EMP-13,Finanzas,Canal de Área (Teams),1550,0,0,0,31.97,0,0,0
+2026-11-30,SP-098,EMP-13,Talento Humano,Canal de Área (Teams),1338,0,0,0,25.3,0,0,0
+2026-11-30,SP-099,EMP-13,TI & Datos,Canal de Área (Teams),1496,0,8,2,20.66,0,0,0
+2026-11-30,SP-100,EMP-13,Producción,Canal de Área (Teams),870,240,289,34,28.78,1,1,0
+2026-11-30,SP-101,EMP-13,Logística,Canal de Área (Teams),1077,214,530,32,12.16,3,1,0
+2026-11-30,SP-102,EMP-13,Comercial,Proyecto,776,277,269,14,21.64,1,1,0
+2026-11-30,SP-103,EMP-13,Calidad,Proyecto,1436,0,1,2,39.29,0,0,0
+2026-11-30,SP-104,EMP-13,Operaciones,Proyecto,980,0,5,3,27.57,0,0,0
+2026-11-30,SP-105,EMP-14,TI & Datos,Canal de Área (Teams),1635,712,313,42,31.39,2,1,0
+2026-11-30,SP-106,EMP-14,Calidad,Canal de Área (Teams),1022,318,364,5,36.98,14,1,0
+2026-11-30,SP-107,EMP-14,Producción,Canal de Área (Teams),1770,0,8,1,34.08,0,0,0
+2026-11-30,SP-108,EMP-14,Operaciones,Canal de Área (Teams),2017,612,590,40,56.66,2,1,0
+2026-11-30,SP-109,EMP-14,Comercial,Canal de Área (Teams),852,0,1,1,46.58,0,0,0
+2026-11-30,SP-110,EMP-14,Logística,Proyecto,607,242,394,41,40.04,2,1,0
+2026-11-30,SP-111,EMP-14,Finanzas,Proyecto,945,203,235,18,33.24,3,1,0
+2026-11-30,SP-112,EMP-14,Talento Humano,Proyecto,804,0,8,3,11.44,0,0,0
+2026-11-30,SP-113,EMP-15,TI & Datos,Canal de Área (Teams),1811,455,200,13,52.43,2,1,0
+2026-11-30,SP-114,EMP-15,Operaciones,Canal de Área (Teams),1505,378,474,27,22.72,3,1,0
+2026-11-30,SP-115,EMP-15,Finanzas,Canal de Área (Teams),675,235,357,32,27.81,1,1,0
+2026-11-30,SP-116,EMP-15,Comercial,Canal de Área (Teams),1580,0,6,3,38.06,0,0,1
+2026-11-30,SP-117,EMP-15,Producción,Canal de Área (Teams),2115,819,519,22,21.77,0,1,0
+2026-11-30,SP-118,EMP-15,Logística,Proyecto,605,0,3,3,18.41,0,0,0
+2026-11-30,SP-119,EMP-15,Talento Humano,Proyecto,1016,193,353,12,29.69,29,1,0
+2026-11-30,SP-120,EMP-15,Calidad,Proyecto,843,0,0,0,28.34,0,0,1
+2026-12-31,SP-001,EMP-01,Talento Humano,Canal de Área (Teams),1287,384,145,39,45.8,19,1,0
+2026-12-31,SP-002,EMP-01,Comercial,Canal de Área (Teams),1824,579,315,42,26.74,8,1,0
+2026-12-31,SP-003,EMP-01,Producción,Canal de Área (Teams),1326,0,7,2,33.42,0,0,1
+2026-12-31,SP-004,EMP-01,Logística,Canal de Área (Teams),2239,440,346,32,66.33,0,1,0
+2026-12-31,SP-005,EMP-01,Calidad,Canal de Área (Teams),1016,176,453,30,38.22,1,1,0
+2026-12-31,SP-006,EMP-01,TI & Datos,Proyecto,1496,373,443,5,33.58,1,1,0
+2026-12-31,SP-007,EMP-01,Operaciones,Proyecto,1040,0,6,1,34.75,0,0,1
+2026-12-31,SP-008,EMP-01,Finanzas,Proyecto,656,0,5,3,17.28,0,0,1
+2026-12-31,SP-009,EMP-02,TI & Datos,Canal de Área (Teams),1534,635,492,24,35.43,2,1,0
+2026-12-31,SP-010,EMP-02,Calidad,Canal de Área (Teams),2347,709,245,39,65.13,3,1,0
+2026-12-31,SP-011,EMP-02,Producción,Canal de Área (Teams),2057,0,5,3,27.1,0,0,0
+2026-12-31,SP-012,EMP-02,Operaciones,Canal de Área (Teams),1649,267,342,21,69.29,1,1,0
+2026-12-31,SP-013,EMP-02,Talento Humano,Canal de Área (Teams),2480,1101,528,32,59.45,17,1,0
+2026-12-31,SP-014,EMP-02,Logística,Proyecto,1355,568,158,44,34.56,3,1,0
+2026-12-31,SP-015,EMP-02,Comercial,Proyecto,1514,419,521,27,28.19,2,1,0
+2026-12-31,SP-016,EMP-02,Finanzas,Proyecto,885,0,0,0,30.64,14,0,0
+2026-12-31,SP-017,EMP-03,Producción,Canal de Área (Teams),919,405,162,5,51.39,3,1,0
+2026-12-31,SP-018,EMP-03,Comercial,Canal de Área (Teams),1207,188,134,8,38.5,3,1,0
+2026-12-31,SP-019,EMP-03,Calidad,Canal de Área (Teams),1954,578,49,37,41.69,2,1,0
+2026-12-31,SP-020,EMP-03,Talento Humano,Canal de Área (Teams),834,168,532,29,43.28,29,1,0
+2026-12-31,SP-021,EMP-03,Logística,Canal de Área (Teams),941,161,541,33,30.08,0,1,0
+2026-12-31,SP-022,EMP-03,TI & Datos,Proyecto,897,143,596,22,38.56,0,1,0
+2026-12-31,SP-023,EMP-03,Finanzas,Proyecto,1371,407,485,23,43.78,0,1,0
+2026-12-31,SP-024,EMP-03,Operaciones,Proyecto,754,0,6,2,36.28,0,0,0
+2026-12-31,SP-025,EMP-04,Calidad,Canal de Área (Teams),1431,0,0,0,44.37,0,0,0
+2026-12-31,SP-026,EMP-04,Comercial,Canal de Área (Teams),1443,202,499,45,56.08,5,1,0
+2026-12-31,SP-027,EMP-04,Logística,Canal de Área (Teams),1143,168,76,40,66.0,1,1,0
+2026-12-31,SP-028,EMP-04,Operaciones,Canal de Área (Teams),1084,304,43,26,20.48,10,1,0
+2026-12-31,SP-029,EMP-04,TI & Datos,Canal de Área (Teams),1626,274,447,11,66.68,0,1,0
+2026-12-31,SP-030,EMP-04,Producción,Proyecto,1333,442,42,25,36.3,2,1,0
+2026-12-31,SP-031,EMP-04,Talento Humano,Proyecto,870,0,4,1,8.5,0,0,1
+2026-12-31,SP-032,EMP-04,Finanzas,Proyecto,1637,618,435,39,27.67,3,1,0
+2026-12-31,SP-033,EMP-05,Finanzas,Canal de Área (Teams),1304,218,203,35,64.17,1,1,0
+2026-12-31,SP-034,EMP-05,Comercial,Canal de Área (Teams),725,0,7,2,53.54,0,0,0
+2026-12-31,SP-035,EMP-05,Talento Humano,Canal de Área (Teams),746,174,584,19,37.58,0,1,0
+2026-12-31,SP-036,EMP-05,TI & Datos,Canal de Área (Teams),1819,531,218,14,52.5,0,1,0
+2026-12-31,SP-037,EMP-05,Calidad,Canal de Área (Teams),2379,720,95,7,55.18,0,1,0
+2026-12-31,SP-038,EMP-05,Producción,Proyecto,517,0,0,0,8.99,0,0,1
+2026-12-31,SP-039,EMP-05,Logística,Proyecto,1746,741,363,43,23.54,2,1,0
+2026-12-31,SP-040,EMP-05,Operaciones,Proyecto,765,283,398,35,26.7,2,1,0
+2026-12-31,SP-041,EMP-06,Comercial,Canal de Área (Teams),1359,557,122,34,38.77,0,1,0
+2026-12-31,SP-042,EMP-06,Finanzas,Canal de Área (Teams),2304,953,369,20,66.19,0,1,0
+2026-12-31,SP-043,EMP-06,Producción,Canal de Área (Teams),780,328,437,19,25.58,3,1,0
+2026-12-31,SP-044,EMP-06,Logística,Canal de Área (Teams),1875,0,5,1,32.12,0,0,0
+2026-12-31,SP-045,EMP-06,Talento Humano,Canal de Área (Teams),1442,360,302,5,39.09,0,1,0
+2026-12-31,SP-046,EMP-06,Operaciones,Proyecto,480,0,7,1,30.74,30,0,0
+2026-12-31,SP-047,EMP-06,TI & Datos,Proyecto,1302,552,481,38,23.11,20,1,0
+2026-12-31,SP-048,EMP-06,Calidad,Proyecto,1314,269,286,25,29.46,1,1,0
+2026-12-31,SP-049,EMP-07,Finanzas,Canal de Área (Teams),1022,252,511,25,48.91,0,1,0
+2026-12-31,SP-050,EMP-07,Producción,Canal de Área (Teams),1768,737,321,17,36.27,2,1,0
+2026-12-31,SP-051,EMP-07,TI & Datos,Canal de Área (Teams),1320,333,132,28,24.76,0,1,0
+2026-12-31,SP-052,EMP-07,Logística,Canal de Área (Teams),1915,846,487,23,55.16,3,1,0
+2026-12-31,SP-053,EMP-07,Comercial,Canal de Área (Teams),2089,363,426,24,56.07,1,1,0
+2026-12-31,SP-054,EMP-07,Operaciones,Proyecto,1041,344,175,21,40.6,1,1,0
+2026-12-31,SP-055,EMP-07,Talento Humano,Proyecto,289,70,64,8,13.49,11,1,0
+2026-12-31,SP-056,EMP-07,Calidad,Proyecto,1198,459,260,17,43.03,21,1,0
+2026-12-31,SP-057,EMP-08,Talento Humano,Canal de Área (Teams),1245,0,7,2,16.41,0,0,0
+2026-12-31,SP-058,EMP-08,TI & Datos,Canal de Área (Teams),1172,453,591,45,28.75,2,1,0
+2026-12-31,SP-059,EMP-08,Finanzas,Canal de Área (Teams),705,176,219,23,58.98,3,1,0
+2026-12-31,SP-060,EMP-08,Producción,Canal de Área (Teams),1185,0,4,3,34.31,0,0,0
+2026-12-31,SP-061,EMP-08,Logística,Canal de Área (Teams),1947,586,508,21,21.74,9,1,0
+2026-12-31,SP-062,EMP-08,Operaciones,Proyecto,849,0,5,2,30.57,0,0,0
+2026-12-31,SP-063,EMP-08,Calidad,Proyecto,1102,0,3,2,23.78,0,0,0
+2026-12-31,SP-064,EMP-08,Comercial,Proyecto,741,0,6,2,26.75,16,0,1
+2026-12-31,SP-065,EMP-09,Comercial,Canal de Área (Teams),567,182,464,31,29.41,0,1,0
+2026-12-31,SP-066,EMP-09,Operaciones,Canal de Área (Teams),1843,0,1,1,48.88,0,0,0
+2026-12-31,SP-067,EMP-09,Calidad,Canal de Área (Teams),912,161,493,17,51.04,0,1,0
+2026-12-31,SP-068,EMP-09,TI & Datos,Canal de Área (Teams),1193,0,0,0,37.88,0,0,0
+2026-12-31,SP-069,EMP-09,Finanzas,Canal de Área (Teams),2236,0,0,0,26.72,0,0,0
+2026-12-31,SP-070,EMP-09,Producción,Proyecto,989,0,7,1,22.79,0,0,0
+2026-12-31,SP-071,EMP-09,Logística,Proyecto,570,0,2,2,15.69,0,0,0
+2026-12-31,SP-072,EMP-09,Talento Humano,Proyecto,1400,399,494,27,24.59,3,1,0
+2026-12-31,SP-073,EMP-10,Talento Humano,Canal de Área (Teams),1007,419,366,23,17.43,8,1,0
+2026-12-31,SP-074,EMP-10,Finanzas,Canal de Área (Teams),1509,662,294,13,59.39,2,1,0
+2026-12-31,SP-075,EMP-10,TI & Datos,Canal de Área (Teams),2680,637,481,28,47.37,13,1,0
+2026-12-31,SP-076,EMP-10,Operaciones,Canal de Área (Teams),1447,0,3,2,12.99,15,0,0
+2026-12-31,SP-077,EMP-10,Comercial,Canal de Área (Teams),2055,771,188,45,28.74,2,1,0
+2026-12-31,SP-078,EMP-10,Calidad,Proyecto,1041,299,383,8,42.53,27,1,0
+2026-12-31,SP-079,EMP-10,Producción,Proyecto,756,254,568,38,41.81,3,1,0
+2026-12-31,SP-080,EMP-10,Logística,Proyecto,1276,0,5,3,28.95,0,0,0
+2026-12-31,SP-081,EMP-11,Finanzas,Canal de Área (Teams),769,0,1,3,12.74,25,0,0
+2026-12-31,SP-082,EMP-11,TI & Datos,Canal de Área (Teams),1669,523,409,17,56.18,3,1,0
+2026-12-31,SP-083,EMP-11,Logística,Canal de Área (Teams),714,150,382,33,34.6,0,1,0
+2026-12-31,SP-084,EMP-11,Producción,Canal de Área (Teams),395,63,238,21,44.57,2,1,0
+2026-12-31,SP-085,EMP-11,Talento Humano,Canal de Área (Teams),1825,821,502,25,31.5,1,1,0
+2026-12-31,SP-086,EMP-11,Operaciones,Proyecto,1021,0,7,2,31.25,14,0,0
+2026-12-31,SP-087,EMP-11,Comercial,Proyecto,505,188,587,25,35.09,2,1,0
+2026-12-31,SP-088,EMP-11,Calidad,Proyecto,854,0,8,2,40.98,0,0,0
+2026-12-31,SP-089,EMP-12,TI & Datos,Canal de Área (Teams),1070,0,6,1,44.83,0,0,0
+2026-12-31,SP-090,EMP-12,Comercial,Canal de Área (Teams),1772,0,3,2,20.03,0,0,0
+2026-12-31,SP-091,EMP-12,Operaciones,Canal de Área (Teams),544,217,265,22,47.4,13,1,0
+2026-12-31,SP-092,EMP-12,Talento Humano,Canal de Área (Teams),1544,0,7,1,44.02,0,0,0
+2026-12-31,SP-093,EMP-12,Finanzas,Canal de Área (Teams),723,0,8,3,11.65,0,0,1
+2026-12-31,SP-094,EMP-12,Producción,Proyecto,1423,212,575,8,33.24,2,1,0
+2026-12-31,SP-095,EMP-12,Logística,Proyecto,811,0,2,2,12.96,0,0,1
+2026-12-31,SP-096,EMP-12,Calidad,Proyecto,652,194,429,17,27.16,3,1,0
+2026-12-31,SP-097,EMP-13,Finanzas,Canal de Área (Teams),1596,465,198,31,34.23,0,1,0
+2026-12-31,SP-098,EMP-13,Talento Humano,Canal de Área (Teams),1338,0,6,3,25.3,0,0,0
+2026-12-31,SP-099,EMP-13,TI & Datos,Canal de Área (Teams),1496,0,7,1,20.66,0,0,0
+2026-12-31,SP-100,EMP-13,Producción,Canal de Área (Teams),870,0,6,3,28.78,0,0,0
+2026-12-31,SP-101,EMP-13,Logística,Canal de Área (Teams),1206,230,347,6,15.26,1,1,0
+2026-12-31,SP-102,EMP-13,Comercial,Proyecto,837,225,540,44,24.15,2,1,0
+2026-12-31,SP-103,EMP-13,Calidad,Proyecto,1436,0,3,3,39.29,0,0,0
+2026-12-31,SP-104,EMP-13,Operaciones,Proyecto,1081,265,506,24,28.56,2,1,0
+2026-12-31,SP-105,EMP-14,TI & Datos,Canal de Área (Teams),1678,420,77,24,34.58,1,1,0
+2026-12-31,SP-106,EMP-14,Calidad,Canal de Área (Teams),1022,0,8,3,36.98,22,0,0
+2026-12-31,SP-107,EMP-14,Producción,Canal de Área (Teams),1770,0,8,2,34.08,0,0,0
+2026-12-31,SP-108,EMP-14,Operaciones,Canal de Área (Teams),2092,741,532,15,58.84,1,1,0
+2026-12-31,SP-109,EMP-14,Comercial,Canal de Área (Teams),852,0,1,1,46.58,0,0,0
+2026-12-31,SP-110,EMP-14,Logística,Proyecto,607,0,4,3,40.04,0,0,0
+2026-12-31,SP-111,EMP-14,Finanzas,Proyecto,945,0,0,0,33.24,0,0,0
+2026-12-31,SP-112,EMP-14,Talento Humano,Proyecto,804,0,0,0,11.44,0,0,0
+2026-12-31,SP-113,EMP-15,TI & Datos,Canal de Área (Teams),1829,525,232,25,56.14,1,1,0
+2026-12-31,SP-114,EMP-15,Operaciones,Canal de Área (Teams),1505,0,0,0,22.72,0,0,0
+2026-12-31,SP-115,EMP-15,Finanzas,Canal de Área (Teams),675,0,2,2,27.81,0,0,1
+2026-12-31,SP-116,EMP-15,Comercial,Canal de Área (Teams),1580,0,1,2,38.06,0,0,1
+2026-12-31,SP-117,EMP-15,Producción,Canal de Área (Teams),2202,677,141,13,23.77,0,1,0
+2026-12-31,SP-118,EMP-15,Logística,Proyecto,605,0,8,1,18.41,0,0,0
+2026-12-31,SP-119,EMP-15,Talento Humano,Proyecto,1156,274,430,39,33.63,6,1,0
+2026-12-31,SP-120,EMP-15,Calidad,Proyecto,882,171,424,39,32.81,0,1,0
